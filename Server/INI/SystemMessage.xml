@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="GB-2312" standalone="yes"?>
+<SystemMessage>
+	<BattleGround>
+		<Notice_01 Color="0x00ffdc">%d 分钟后，战场就要开始了。从战斗开始前一分钟起，所有怪物都将被移出战场.</Notice_01>
+		<Notice_02 Color="0xff1493">战场开始了。 种族堡垒将开始召唤玩家。 一分钟后，战场中心会生成boss怪物，同时显示各个种族的英雄.</Notice_02>
+		<Notice_03 Color="0x00ffdc">%d 分钟后,战场即将结束.</Notice_03>
+		<Notice_04 Color="0xff1493">战场活动已经结束了.</Notice_04>
+		<Notice_05 Color="0x00ffdc">战场的怪物已经消灭殆尽</Notice_05>
+		<Notice_06 Color="0xff0000">第1个 Boss 怪物已在战场中心生成.</Notice_06>
+		<Notice_07 Color="0x00ffdc">第2个 Boss 怪物已在战场中心生成.</Notice_07>
+		<Notice_08 Color="0xff0000">第3个 Boss 怪物已在战场中心生成.</Notice_08>
+		<Notice_09 Color="0x00ffdc">第4个 Boss 怪物已在战场中心生成.</Notice_09>
+		<Notice_10 Color="0xff0000">第5个 Boss 怪物已在战场中心生成.</Notice_10>
+		<Notice_11 Color="0x00ffdc">第6个 Boss 怪物已在战场中心生成.</Notice_11>
+		<Notice_12 Color="0xc8ffc8">英雄和他的守护者已经在混沌中心生成.</Notice_12>
+		<Notice_13 Color="0x00ffdc">%s 已被终止 %s. </Notice_13>
+		<Notice_14 Color="0x00ffdc">此 %s 种族赢得了 %s 战场胜利.</Notice_14>
+	</BattleGround>
+	<Event>
+		<Notice_01 Color="0x00ffdc">无限怪物狩猎活动还有 %分钟开始.</Notice_01>
+		<Notice_02 Color="0xff1493">无限怪物狩猎活动已经开始.</Notice_02>
+		<Notice_03 Color="0x00ffdc">无限怪物狩猎活动还有 %分钟结束.</Notice_03>
+		<Notice_04 Color="0xff1493">无限怪物狩猎活动已经结束.</Notice_04>
+		<Notice_05 Color="0x00ffdc">无限怪物狩猎活动已经开始.</Notice_05>
+		<Notice_06 Color="0xff0000">无限怪物狩猎活动已经开始.</Notice_06>
+		<Notice_07 Color="0x00ffdc">无限怪物狩猎活动已经结束.</Notice_07>
+		<Notice_08 Color="0xff0000">第1 阶段怪物被召唤</Notice_08>
+		<Notice_09 Color="0xff0000">第2 阶段怪物被召唤</Notice_09>
+		<Notice_10 Color="0xff0000">第3 阶段怪物被召唤</Notice_10>
+		<Notice_11 Color="0xff0000">第4 阶段怪物被召唤</Notice_11>
+		<Notice_12 Color="0xff0000">第5 阶段怪物被召唤</Notice_12>
+		<Notice_13 Color="0x00ffdc">%s 被打败了 %s</Notice_13>
+		<Notice_14 Color="0x00ffdc">%s 种族赢得了与 %种族的斗争</Notice_14>
+		<Notice_15 Color="0xff0000">第6 阶段怪物被召唤</Notice_15>
+		<Notice_16 Color="0xff0000">第7 阶段怪物被召唤</Notice_16>
+		<Notice_17 Color="0xff0000">第8 阶段怪物被召唤</Notice_17>
+		<Notice_18 Color="0xff0000">第9 阶段怪物被召唤</Notice_18>
+		<Notice_19 Color="0xff0000">第10 阶段怪物被召唤</Notice_19>
+		<Notice_20 Color="0xff0000">第11 阶段怪物被召唤</Notice_20>
+		<Notice_21 Color="0xff0000">第12 阶段怪物被召唤</Notice_21>
+		<Notice_22 Color="0xff0000">第13 阶段怪物被召唤</Notice_22>
+		<Notice_23 Color="0xff0000">第14 阶段怪物被召唤</Notice_23>
+		<Notice_24 Color="0xff0000">第15 阶段怪物被召唤</Notice_24>
+		<Notice_25 Color="0xff0000">第16 阶段怪物被召唤</Notice_25>
+		<Notice_26 Color="0xff0000">第17 阶段怪物被召唤</Notice_26>
+		<Notice_27 Color="0xff0000">最终 阶段怪物被召唤</Notice_27>
+		<Notice_28 Color="0xff0000">无限怪物狩猎活动已完成.</Notice_28>
+	</Event>
+	<WorldChampionship>
+		<Notice_01>您现在已经完成了世界锦标申请.</Notice_01>
+		<Notice_02>你申请世界锦标赛失败了.</Notice_02>
+		<Notice_03>Guild Master of the World Championship Registration is not impossible.</Notice_03>
+		<Notice_04>世界锦标赛的报名工作尚未开始.</Notice_04>
+		<Notice_05>申请世界锦标赛项目的副本是一个错误.</Notice_05>
+		<Notice_06>你已经申请了.</Notice_06>
+	</WorldChampionship>
+	<DoubleEvent>
+		<EventMessage>
+			<EventNumber>1</EventNumber>
+			<MessageNumber>1</MessageNumber>
+			<Message>"阿克洛德双日活动开始了"</Message>
+		</EventMessage>
+		<EventMessage>
+			<EventNumber>1</EventNumber>
+			<MessageNumber>2</MessageNumber>
+			<Message>"阿克洛德双日活动已结束"</Message>
+		</EventMessage>
+		<EventMessage>
+			<EventNumber>1</EventNumber>
+			<MessageNumber>3</MessageNumber>
+			<Message>"阿克洛德双日正在进行中。"</Message>
+		</EventMessage>
+	</DoubleEvent>
+	<ClassSociety>
+		<Notice_01>另一玩家拒绝了.</Notice_01>
+		<Notice_02>无法提升该玩家.</Notice_02>
+		<Notice_03>提升了玩家.</Notice_03>
+		<Notice_04>接受行会管理.</Notice_04>	
+		<Notice_05>无法使用该功能.</Notice_05>
+	</ClassSociety>
+	<Epic>
+		<Notice_01 Color="0xff0000">%d 剩余最少任务时间.</Notice_01>
+		<Notice_02 Color="0xff0000">愤怒之声已经被召唤出来了.</Notice_02>
+		<Notice_03 Color="0xff0000">沉默之声已经被召唤出来了.</Notice_03>
+		<Notice_04 Color="0xff0000">痛苦之声已经被召唤出来了.</Notice_04>
+		<Notice_05 Color="0xff0000">天堂的地狱之主已经被召唤出来了.</Notice_05>
+		<Notice_06 Color="0xff0000">恶魔领主大恶魔已经被召唤出来了.</Notice_06>
+		<Notice_07 Color="0xff0000">征服天堂地狱的宝座已经完成.</Notice_07>
+	</Epic>	
+</SystemMessage>

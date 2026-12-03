@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="ks_c_5601-1987"?>
+<World>Chantra Continent
+  <Camp>Human Zone
+    <Region>Anchorville</Region>
+	<Region>Delfaras</Region>
+	<Region>Tullan</Region>
+	<Region>Ellore</Region>
+	<Region>Inflame Castle</Region>
+	<Region>Limelight Northern</Region>
+	<Region>Limelight Southern</Region>
+    <Region>Membreathen Western</Region>
+	<Region>Membreathen Southern</Region>
+	<Region>Membreathen Eastern</Region>
+    <Region>Shinewood</Region>
+    <Region>Triboots</Region>
+	<Region>Triangle Village</Region>
+	<Region>Inflame Castle Vicinity</Region>
+  </Camp>
+  <Camp>Orc Zone
+    <Region>Golundo</Region>
+    <Region>Kuhn</Region>
+    <Region>Trilgard</Region>
+    <Region>Zylok</Region>
+	<Region>Arthian Castle</Region>
+    <Region>Grimlore</Region>
+	<Region>Grimlore Eastern</Region>
+	<Region>Grimlore Western</Region>
+    <Region>Ezerock</Region>
+	<Region>Ezerock Southern</Region>
+	<Region>Dark Wave Village</Region>
+	<Region>Nortop Village</Region>
+	<Region>Arthian Castle Vicinity</Region>
+  </Camp>
+  <Camp>Moon Elf Zone
+    <Region>Norine</Region>
+    <Region>Laflesia</Region>
+    <Region>Deribelle</Region>
+    <Region>Tor Fortress</Region>
+	<Region>Traqua Castle</Region>
+    <Region>Bardother Eastern</Region>
+	<Region>Bardother Western</Region>
+	<Region>Bardother Southern</Region>
+	<Region>Bardother Northern</Region>
+    <Region>Vigorore Eastern</Region>
+	<Region>Vigorore Western</Region>
+	<Region>Vigorore Southern</Region>
+	<Region>Vigorore South Western</Region>
+	<Region>Traqua Castle Vicinity</Region>
+	<Region>Rainreich</Region>
+	<Region>Karebun Road</Region>
+	<Region>Sky Bridge</Region>
+	<Region>Spores of Joy</Region>
+    <Region>Sky Prison</Region>
+</Camp>
+  <Camp>Dragonscion Zone
+    <Region>Cien</Region>
+    <Region>Sariend</Region>
+    <Region>Stull</Region>
+    <Region>Halien</Region>
+	<Region>Drayger Castle</Region>
+    <Region>Elyscion</Region>
+    <Region>Zenclier Waterfall</Region>
+    <Region>Madagar Pipe</Region> 
+    <Region>Elyscion Southern Area</Region>
+    <Region>Lungfei Dojo</Region>
+	<Region>Karma Barrier</Region>
+	<Region>Amunesia</Region>
+	<Region>Lucious</Region>
+	<Region>Wild Bone Temple</Region>
+	<Region>Mementonium</Region>
+	<Region>Trebain</Region>
+	<Region>Drakaro Church</Region>
+	<Region>Ranfa</Region>
+	<Region>Poscrack</Region>
+	<Region>Tonfa</Region>
+	<Region>Battleground of the Dead</Region>
+	<Region>Blood Swamp</Region>
+	<Region>Golem Territory</Region>
+	<Region>Blood Mountain</Region>
+	<Region>Execution Ground</Region>
+	<Region>Glendestine Forest</Region>
+	<Region>Treasure Valley</Region>
+	<Region>Nest of the Forsaken</Region>
+	<Region>Srilkil</Region>
+    <Region>Belzeruk</Region>
+    <Region>Meltline</Region>
+    <Region>Fortune Road</Region>
+    <Region>Drayger Castle Vicinity</Region>	
+  </Camp>
+  <Camp>Dead Zone
+    <Region>Silancium</Region>
+    <Region>Windrill</Region>
+	<Region>Windrill Northern</Region>
+	<Region>Latria</Region>
+	<Region>Latria Southern</Region>
+    <Region>Hideback Village</Region>
+    <Region>Contra House</Region>
+	<Region>Terranoa</Region>
+  </Camp>
+  <Camp>Rensphere Castle</Camp>
+  <Camp>Rensphere Castle Vicinity</Camp>
+  <Camp>Asylum</Camp>
+  <Camp>Audience Chamber</Camp>
+  <Camp>Asylum 1st Floor Entrance</Camp>
+  <Camp>Chapel of The Dead</Camp>
+  <Camp>Chamber of Oath</Camp>
+  <Camp>Cevent's Nest</Camp>
+  <Camp>Chamber of Time</Camp>
+  <Camp>Old Storehouse</Camp>
+  <Camp>Asylum Ground Floor Entrance</Camp>
+  <Camp>Asylum 1st Floor</Camp>
+  <Camp>Tyranny's Throne</Camp>
+  <Camp>Asylum 2nd Floor</Camp>
+  <Camp>Chamber of Ruin</Camp>
+  <Camp>Asylum 3rd Floor</Camp>
+  <Camp>Balor's Throne</Camp>
+  <Camp>Forest of Pain</Camp>
+  <Camp>Tower of Despair</Camp>
+  <Camp>Land of Ice</Camp>
+  <Camp>Dungeon 1F</Camp>
+  <Camp>Dungeon 2F</Camp>
+  <Camp>Forest of Scream</Camp>
+  <Camp>Battle Ground</Camp>
+  <Camp>Center of Chaos</Camp>
+  <Camp>Battle Ground Human Zone</Camp>
+  <Camp>Battle Ground Orc Zone</Camp>
+  <Camp>Battle Ground Moon Elf Zone</Camp>
+  <Camp>Battle Ground DragonScion Territory</Camp> 
+  <Camp>The Frozen Infinity</Camp>
+  <Camp>Teslon Outpost</Camp>		  
+  <Camp>Evergreen Paradise</Camp>
+  <Camp>Human Fortress</Camp>
+  <Camp>Orc Fortress</Camp>
+  <Camp>Moon Elf Fortress</Camp>
+  <Camp>Dragonscion Fortress</Camp>  
+  <Camp>Battle Royal Arena</Camp>
+  <Camp>Battle Royal Bleachers</Camp>
+  <Camp>Guild Battle Square</Camp>
+  <Camp>Around Guild Battle Arena</Camp>
+  <Camp>Corrosion Cave Ground Floor</Camp>
+  <Camp>Corrosion Cave 1st Floor</Camp>
+  <Camp>Miasma Cave Ground Floor</Camp>
+  <Camp>Miasma Cave 1st Floor</Camp>
+  <Camp>Cave of Trials Ground Floor</Camp>
+  <Camp>Cave of Trials 1st Floor</Camp>
+  <Camp>Forbidden Mine Ground Floor</Camp>
+  <Camp>Forbidden Mine 1st Floor</Camp>
+  <Camp>Forbidden Mine 2nd Floor</Camp>
+  <Camp>Abandoned Mine Ground Floor</Camp>
+  <Camp>Abandoned Mine 1st Floor</Camp>
+  <Camp>Abandoned Mine 2nd Floor</Camp>
+  <Camp>Sealed Mine Ground Floor</Camp>
+  <Camp>Sealed Mine 1st Floor </Camp>
+  <Camp>Sealed Mine 2nd Floor</Camp>
+  <Camp>Closed Mine Ground Floor</Camp>
+  <Camp>Closed Mine 1st Floor</Camp>
+  <Camp>Closed Mine 2nd Floor</Camp>
+  <Camp>Forgotten Grave Ground Floor</Camp>
+  <Camp>Forgotten Grave 1st Floor </Camp>
+  <Camp>Forgotten Grave 2nd Floor </Camp>
+  <Camp>Tomb of the Dead Ground Floor</Camp>
+  <Camp>Tomb of the Dead 1st Floor</Camp>
+  <Camp>Tomb of the Dead 2nd Floor</Camp>
+  <Camp>Unmarked Grave Ground Floor</Camp>
+  <Camp>Unmarked Grave 1st Floor</Camp>
+  <Camp>Unmarked Grave 2nd Floor</Camp>
+  <Camp>Tomb of Greed Ground Floor</Camp>
+  <Camp>Tomb of Greed 1st Floor</Camp>
+  <Camp>Tomb of Greed 2nd Floor</Camp>
+  <Camp>Flame Cave Ground Floor</Camp>
+  <Camp>Flame Cave 1st Floor</Camp>
+  <Camp>Flames of Zone</Camp> 
+  <Camp>Bloodline of Life</Camp> 
+  <Camp>Blade Storm Mountain</Camp> 
+  <Camp>Throne of Heaven's Hell</Camp> 
+  <Camp>Inflame Secret Dungeon</Camp> 
+  <Camp>Inflame Secret Dungeon Entrance</Camp> 
+  <Camp>Hero's Reception</Camp> 
+  <Camp>Arthian Secret Dungeon</Camp> 
+  <Camp>Arthian Secret Dungeon Entrance</Camp> 
+  <Camp>Hero's Reception</Camp> 
+  <Camp>Traqua Secret Dungeon</Camp> 
+  <Camp>Traqua Secret Dungeon Entrance</Camp> 
+  <Camp>Hero's Reception</Camp> 
+  <Camp>Drayger Secret Dungeon</Camp> 
+  <Camp>Drayger Secret Dungeon Entrance</Camp> 
+  <Camp>Chamber of Agony</Camp> 
+  <Camp>Rensphere Secret Dungeon</Camp> 
+  <Camp>Rensphere Secret Dungeon Entrance</Camp> 
+  <Camp>Chamber of Atone</Camp> 
+  <Camp>Gate of Rage</Camp> 
+  <Camp>Vengeance Chamber</Camp> 
+  <Camp>Gate of Greed</Camp> 
+  <Camp>Chamber of Obsession</Camp> 
+  <Camp>Gate of Sadness</Camp> 
+  <Camp>Chamber of Wailing</Camp> 
+  <Camp>Gate of Division</Camp> 
+  <Camp>Chamber of Enmity</Camp> 
+  <Camp>Core Arena</Camp> 
+  <Camp>Battlesquare</Camp> 
+  <Camp>2 Gate of Rage</Camp> 
+  <Camp>Vengeance 2 Chamber</Camp> 
+  <Camp>2 Gate of Greed</Camp> 
+  <Camp>2 Chamber of Obsession</Camp> 
+  <Camp>2 Gate of Sadness</Camp> 
+  <Camp>2 Chamber of Wailing</Camp> 
+  <Camp>2 Gate of Division</Camp> 
+  <Camp>2 Chamber of Enmity</Camp> 
+  <Camp>Core Arena 2F</Camp> 
+  <Camp>Battle Square 2nd Floor</Camp> 
+  <Camp>Battle Square 3rd Floor</Camp> 
+  <Camp>3 Gate of Rage</Camp> 
+  <Camp>3 Gate of Division</Camp> 
+  <Camp>3 Gate of Greed</Camp> 
+  <Camp>3 Gate of Sadness</Camp> 
+  <Camp>Core Arena 3F</Camp> 
+  <Camp>Battle Square 4th Floor</Camp> 
+  <Camp>4 Gate of Rage</Camp> 
+  <Camp>Vengeance 4 Chamber</Camp> 
+  <Camp>4 Gate of Division</Camp> 
+  <Camp>Core Arena 4F</Camp> 
+  <Camp>4 Gate of Greed</Camp> 
+  <Camp>4 Chamber of Wailing</Camp> 
+  <Camp>4 Gate of Sadness</Camp> 
+  <Camp>Battle Square 5th Floor</Camp> 
+  <Camp>5 Gate of Rage</Camp> 
+  <Camp>5 Gate of Division</Camp> 
+  <Camp>5 Gate of Greed</Camp> 
+  <Camp>5 Gate of Sadness</Camp> 
+  <Camp>Core Arena 5F</Camp> 
+  <Camp>Battle Square 6th Floor</Camp> 
+  <Camp>6 Gate of Rage</Camp> 
+  <Camp>6 Gate of Division</Camp> 
+  <Camp>6 Gate of Greed</Camp> 
+  <Camp>6 Gate of Sadness</Camp> 
+  <Camp>Core Arena 6F</Camp> 
+</World>

@@ -1,0 +1,85 @@
+<!--Shrine Reward-->
+<!--Common  : 공통으로 참가자에게 보상해줘야하는 (스킬 : <Skill>), (아이템 : <Item>), (카리스마 : <Charisma>) 가 들어간다. 없으면 비워둔다-->
+<!--WinRace : 승리 종족에게 보상해줘야하는 (스킬 : <Skill>), (아이템 : <Item>), (카리스마 : <Charisma>) 가 들어간다. 없으면 비워둔다-->
+<!--Carving : 최종 각인자에게 보상해줘야하는 (스킬 : <Skill>), (아이템 : <Item>), (카리스마 : <Charisma>) 가 들어간다. 없으면 비워둔다-->
+<!--Dungeon : 승리 종족이 이용할 수 있는 던전에 관한 설정 (리전 번호 : <Region>), (인덱스 : <Index>), (최소레벨 : <MinLevel>), (최대레벨 : <MaxLevel>)-->
+
+<ShrineReward>
+	<Common>
+	</Common>
+	<WinRace>
+		<Skill>
+			<ShrineCharacter TID = "">
+				<TID></TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "">
+				<TID></TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "">
+				<TID></TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "">
+				<TID></TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "">
+				<TID></TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "">
+				<TID></TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "">
+				<TID></TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "">
+				<TID></TID>
+			</ShrineCharacter>
+		</Skill>
+		<Item>
+			<TID Count = "" TimeLimit = ""></TID>
+			<TID Count = "2">53000</TID>			
+		</Item>
+		<Charisma>
+			<Point>2000</Point>
+		</Charisma>
+	</WinRace>
+	<Carving>
+		<Skill>
+			<ShrineCharacter TID = "5185">
+				<TID>7013</TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "5186">
+				<TID>7014</TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "5187">
+				<TID>7008</TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "5188">
+				<TID>7009</TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "5189">
+				<TID>7011</TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "5190">
+				<TID>7010</TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "5191">
+				<TID>7012</TID>
+			</ShrineCharacter>
+			<ShrineCharacter TID = "5192">
+				<TID>7015</TID>
+			</ShrineCharacter>
+		</Skill>
+		<Item>
+			<TID Count = "1">53000</TID>			
+		</Item>
+		<Charisma>
+			<Point>1000</Point>
+		</Charisma>
+	</Carving>
+	<Dungeon>
+		<Region Index = "49" MinLevel = "1" MaxLevel = "19">49</Region>
+		<Region Index = "50" MinLevel = "20" MaxLevel = "29">50</Region>
+		<Region Index = "51" MinLevel = "30" MaxLevel = "39">51</Region>
+		<Region Index = "52" MinLevel = "40" MaxLevel = "50">52</Region>
+	</Dungeon>
+</ShrineReward>

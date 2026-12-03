@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="euc-kr" standalone="no" ?>
+<Benefit>
+	<Item>
+		<TID Count = 10>3911</TID>
+		<TID Count = 100>3906</TID>
+		<TID Count = 100>4568</TID>
+		<TID Count = 100>1174</TID>
+		<TID Count = 100>1830</TID>
+		<TID Count = 100>1832</TID>
+		<TID Count = 100>1834</TID>
+		<TID Count = 100>40117</TID>
+		<TID Count = 100>42075</TID>
+		<TID Count = 100>42076</TID>
+	</Item>
+</Benefit>

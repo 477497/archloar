@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="EUC-KR" standalone="yes"?>
+<!--
+MessageShowType : 메시지가 보여지는 방식
+	0 : 채팅창과 중앙 메시지 모두 출력
+	1 : 중앙 메시지만 출력
+	2 : 채팅창에만 출력
+
+MessageShowTarget : 메시지가 보여지는 대상 (현재 위치)
+	0 : 전체 유저에게 표시되는 메시지
+	1 : 쉬라인 지역에서만 표시되는 메시지
+	2 : 비쉬라인 지역에서만 표시되는 메시지
+
+MessageShowTarget : 메시지가 보여지는 대상 (종족)
+	0 : 전체 유저에게 표시되는 메시지
+	1 : 각인자와 같은 종족
+	2 : 각인자와 다른 종족
+-->
+<ShrineMessage>
+	<RaceCode>
+  	<Race>
+  		<RaceTid>1</RaceTid>
+			<RaceName>Human</RaceName>
+			<Color r="0" g="0" b="255" />
+		</Race>
+		<Race>
+			<RaceTid>2</RaceTid>
+			<RaceName>Orc</RaceName>
+			<Color r="0" g="255" b="0" />
+		</Race>
+		<Race>
+			<RaceTid>3</RaceTid>
+			<RaceName>MoonElf</RaceName>
+			<Color r="255" g="255" b="255" />
+		</Race>
+		<Race>
+			<RaceTid>4</RaceTid>
+			<RaceName>DragonScion</RaceName>
+			<Color r="255" g="0" b="0" />
+		</Race>
+	</RaceCode>
+	<MessageCode>
+	  <Message>
+		<MessageTid>1</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>Shrine Fight starts in 10 minutes.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>2</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>Shrine Fight starts in 5 minutes.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>3</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>Move to Shrine icon has been activated. "Move to Shrine" icon is only activated for 10 minutes. It is activated 5 minutes before the Shrine begins.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>4</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>Shrine Fight starts in 1 minutes.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>5</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>Shrine Fight has started.</MessageContent>
+		<Color r="0" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>6</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>The door of [%s] has opened.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>7</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>You can take over the Shrine if you keep the Soul for [%d] minutes.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>8</MessageTid>
+		<MessageShowType>1</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>You cannot use the 'Move to Shrine" icon.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>9</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>[%s] of [%s] is carving on the door of [%s].</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>10</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>[%s] of [%s] has failed to carve on the door of [%s].</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>11</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>[%s] of [%s] is taking over the door of [%s].</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>12</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>[%s] of [%s] has succeeded in carving on the door of [%s].</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>13</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+		<MessageContent>If you're not inside the carving area, the carving will be cancelled.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>14</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>1</MessageShowTargetRace>
+		<MessageContent>[%s] must protect the carver, [%s].</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+		<MessageTid>15</MessageTid>
+		<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>2</MessageShowTargetRace>
+		<MessageContent>[%s] must kill the carver, [%s].</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>16</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>[%s] of [%s] has failed to carve on the door of [%s].</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>17</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>[%s] of [%s] has successfully taken over the Shrine and has won the battle.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>18</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>You have obtained [%d] Charisma Points.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>19</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>You have obtained [%d] Shrine Coins.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>20</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>The gate of [%s] has closed.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>21</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>Shrine Fight has ended.</MessageContent>
+		<Color r="0" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>22</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>[%s] race has taken over the Shrine.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>23</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>Charisma Points and Rewards have been distributed according to the Shrine Fight result.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>24</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>Shrine Fight ends in 10 minutes.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>25</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>1</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>Shrine Fight ends in 5 minutes.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>26</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>Shrine Fight has ended.</MessageContent>
+		<Color r="255" g="0" b="0" />
+	  </Message>
+	  <Message>
+	  	<MessageTid>27</MessageTid>
+	  	<MessageShowType>0</MessageShowType>
+		<MessageShowTarget>0</MessageShowTarget>
+		<MessageShowTargetRace>0</MessageShowTargetRace>
+	  	<MessageContent>Shrine Fight has ended. you will be moved to the Town immediately.</MessageContent>
+		<Color r="255" g="255" b="0" />
+	  </Message>
+	</MessageCode>
+	<MessagePos>
+	  <Offset>150</Offset>
+	</MessagePos>
+  <HPUIPos>
+    <Offset>50</Offset>
+  </HPUIPos>
+</ShrineMessage>

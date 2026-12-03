@@ -1,0 +1,113 @@
+<FlagImoticon>
+	<FlagList>
+		<Flag Name="Ribbon" EventCode="2" FileName="Mark_black_ribbon.PNG"/>
+		<Flag Name="Korea" EventCode="3" FileName="Mark_taeguk.PNG"/>
+		<Flag Name="Algeria" EventCode="4" FileName="Mark_worldcup_Algeria.PNG"/>
+		<Flag Name="Argentina" EventCode="5" FileName="Mark_worldcup_Argentina.PNG"/>
+		<Flag Name="Australia" EventCode="6" FileName="Mark_worldcup_Australia.PNG"/>
+		<Flag Name="Brazil" EventCode="7" FileName="Mark_worldcup_Brazil.PNG"/>
+		<Flag Name="Cameroon" EventCode="8" FileName="Mark_worldcup_Cameroon.PNG"/>
+		<Flag Name="Chile" EventCode="9" FileName="Mark_worldcup_Chile.PNG"/>
+		<Flag Name="Ivorycoast" EventCode="10" FileName="Mark_worldcup_Cote dIvoire.PNG"/>
+		<Flag Name="Denmark" EventCode="11" FileName="Mark_worldcup_Denmark.PNG"/>
+		<Flag Name="England" EventCode="12" FileName="Mark_worldcup_England.PNG"/>
+		<Flag Name="France" EventCode="13" FileName="Mark_worldcup_France.PNG"/>
+		<Flag Name="Germany" EventCode="14" FileName="Mark_worldcup_Germany.PNG"/>
+		<Flag Name="Ghana" EventCode="15" FileName="Mark_worldcup_Ghana.PNG"/>
+		<Flag Name="Greece" EventCode="16" FileName="Mark_worldcup_Greece.PNG"/>
+		<Flag Name="Honduras" EventCode="17" FileName="Mark_worldcup_Honduras.PNG"/>
+		<Flag Name="Italy" EventCode="18" FileName="Mark_worldcup_Italy.PNG"/>
+		<Flag Name="Japan" EventCode="19" FileName="Mark_worldcup_Japan.PNG"/>
+		<Flag Name="Korearepublic" EventCode="20" FileName="Mark_worldcup_Korea Republic.PNG"/>
+		<Flag Name="Mexico" EventCode="21" FileName="Mark_worldcup_Mexico.PNG"/>
+		<Flag Name="Netherlands" EventCode="22" FileName="Mark_worldcup_Netherlands.PNG"/>
+		<Flag Name="Newzealand" EventCode="23" FileName="Mark_worldcup_New Zealand.PNG"/>
+		<Flag Name="Nigeria" EventCode="24" FileName="Mark_worldcup_Nigeria.PNG"/>
+		<Flag Name="Paraguay" EventCode="25" FileName="Mark_worldcup_Paraguay.PNG"/>
+		<Flag Name="Portugal" EventCode="26" FileName="Mark_worldcup_Portugal.PNG"/>
+		<Flag Name="Serbia" EventCode="27" FileName="Mark_worldcup_Serbia.PNG"/>
+		<Flag Name="Slovakia" EventCode="28" FileName="Mark_worldcup_Slovakia.PNG"/>
+		<Flag Name="Slovenia" EventCode="29" FileName="Mark_worldcup_Slovenia.PNG"/>
+		<Flag Name="Southafrica" EventCode="30" FileName="Mark_worldcup_South Africa.PNG"/>
+		<Flag Name="Spain" EventCode="31" FileName="Mark_worldcup_Spain.PNG"/>
+		<Flag Name="Switzerland" EventCode="32" FileName="Mark_worldcup_Switzerland.PNG"/>
+		<Flag Name="Uruguay" EventCode="33" FileName="Mark_worldcup_Uruguay.PNG"/>
+		<Flag Name="Usa" EventCode="34" FileName="Mark_worldcup_USA.PNG"/>
+		<Flag Name="Belgium" EventCode="35" FileName="Mark_worldcup_Belgium.png"/>
+		<Flag Name="Unitedkingdom" EventCode="36" FileName="Mark_worldcup_Unitedkingdom.png"/>
+		<Flag Name="Peru" EventCode="37" FileName="Mark_worldcup_Peru.png"/>
+		<Flag Name="Poland" EventCode="38" FileName="Mark_worldcup_Poland.png"/>
+		<Flag Name="Canada" EventCode="39" FileName="Mark_worldcup_Canada.png"/>
+		<Flag Name="Singapore" EventCode="40" FileName="Mark_worldcup_Singapore.png"/>
+		<Flag Name="Turkey" EventCode="41" FileName="Mark_worldcup_Turkey.png"/>
+		<Flag Name="Romania" EventCode="42" FileName="Mark_worldcup_Romania.png"/>
+		<Flag Name="Austria" EventCode="43" FileName="Mark_worldcup_Austria.png"/>
+		<Flag Name="Sweden" EventCode="44" FileName="Mark_worldcup_Sweden.png"/>
+		<Flag Name="Venezuela" EventCode="45" FileName="Mark_worldcup_Venezuela.png"/>
+		<Flag Name="Czech" EventCode="46" FileName="Mark_worldcup_Czech.png"/>
+		<Flag Name="Hungary" EventCode="47" FileName="Mark_worldcup_Hungary.png"/>
+		<Flag Name="Vietnam" EventCode="48" FileName="Mark_worldcup_Vietnam.png"/>
+		<Flag Name="Norway" EventCode="49" FileName="Mark_worldcup_Norway.png"/>
+		<Flag Name="Luxembourg" EventCode="50" FileName="Mark_worldcup_Luxembourg.png"/>
+		<Flag Name="Ireland" EventCode="51" FileName="Mark_worldcup_Ireland.png"/>
+		<Flag Name="Arabemirates" EventCode="52" FileName="Mark_worldcup_Arabemirates.png"/>
+		<Flag Name="Lithuania" EventCode="53" FileName="Mark_worldcup_Lithuania.png"/>
+		<Flag Name="Malaysia" EventCode="54" FileName="Mark_worldcup_Malaysia.png"/>
+		<Flag Name="Egypt" EventCode="55" FileName="Mark_worldcup_Egypt.png"/>
+		<Flag Name="Israel" EventCode="56" FileName="Mark_worldcup_Israel.png"/>
+		<Flag Name="Russia" EventCode="57" FileName="Mark_worldcup_Russia.png"/>
+		<Flag Name="Colombia" EventCode="58" FileName="Mark_worldcup_Colombia.png"/>
+		<Flag Name="Finland" EventCode="59" FileName="Mark_worldcup_Finland.png"/>
+		<Flag Name="Indonesia" EventCode="60" FileName="Mark_worldcup_Indonesia.png"/>
+		<Flag Name="Philippines" EventCode="61" FileName="Mark_worldcup_Philippines.png"/>
+		<Flag Name="Thailand" EventCode="62" FileName="Mark_worldcup_Thailand.png"/>
+		<Flag Name="Croatia" EventCode="63" FileName="Mark_worldcup_Croatia.png"/>
+		<Flag Name="Saudiarabia" EventCode="64" FileName="Mark_worldcup_Saudiarabia.png"/>
+		<Flag Name="Dominicanrepublic" EventCode="65" FileName="Mark_worldcup_Dominicanrepublic.PNG"/>
+		<Flag Name="New Caledonia" EventCode="66" FileName="Mark_worldcup_New Caledonia.PNG"/>
+		<Flag Name="Estonia" EventCode="67" FileName="Mark_worldcup_Estonia.PNG"/>
+		<Flag Name="Latvia" EventCode="68" FileName="Mark_worldcup_Latvia.PNG"/>
+		<Flag Name="Montenegro" EventCode="69" FileName="Mark_worldcup_Montenegro.PNG"/>
+		<Flag Name="Cyprus" EventCode="70" FileName="Mark_worldcup_Cyprus.PNG"/>
+		<Flag Name="Bolivia" EventCode="71" FileName="Mark_worldcup_Bolivia.PNG"/>
+		<Flag Name="Bulgaria" EventCode="72" FileName="Mark_worldcup_Bulgaria.PNG"/>
+		<Flag Name="Ecuador" EventCode="73" FileName="Mark_worldcup_Ecuador.PNG"/>
+		<Flag Name="Faroeislands" EventCode="74" FileName="Mark_worldcup_Faroeislands.PNG"/>
+		<Flag Name="Puerto Rico" EventCode="75" FileName="Mark_worldcup_Puerto Rico.PNG"/>
+		<Flag Name="Iceland" EventCode="76" FileName="Mark_worldcup_Iceland.PNG"/>
+		<Flag Name="Panama" EventCode="77" FileName="Mark_worldcup_Panama.PNG"/>
+		<Flag Name="Belarus" EventCode="78" FileName="Mark_worldcup_Belarus.PNG"/>
+		<Flag Name="Bosnia" EventCode="79" FileName="Mark_worldcup_Bosnia.PNG"/>
+		<Flag Name="Kuwait" EventCode="80" FileName="Mark_worldcup_Kuwait.PNG"/>
+		<Flag Name="Azerbaijan" EventCode="81" FileName="Mark_worldcup_Azerbaijan.PNG"/>
+		<Flag Name="Monaco" EventCode="82" FileName="Mark_worldcup_Monaco.PNG"/>
+		<Flag Name="India" EventCode="83" FileName="Mark_worldcup_India.PNG"/>
+		<Flag Name="Georgia" EventCode="84" FileName="Mark_worldcup_Georgia.PNG"/>
+		<Flag Name="El Salvador" EventCode="85" FileName="Mark_worldcup_El Salvador.PNG"/>
+		<Flag Name="Pakistan" EventCode="86" FileName="Mark_worldcup_Pakistan.PNG"/>
+		<Flag Name="Uzbekistan" EventCode="87" FileName="Mark_worldcup_Uzbekistan.PNG"/>
+		<Flag Name="Ukraine" EventCode="88" FileName="Mark_worldcup_Ukraine.PNG"/>
+		<Flag Name="Brunei" EventCode="89" FileName="Mark_worldcup_Brunei.PNG"/>
+		<Flag Name="Macedonia" EventCode="90" FileName="Mark_worldcup_Macedonia.PNG"/>
+		<Flag Name="Cambodia" EventCode="91" FileName="Mark_worldcup_Cambodia.PNG"/>
+		<Flag Name="Lebanon" EventCode="92" FileName="Mark_worldcup_Lebanon.PNG"/>
+		<Flag Name="Bahrain" EventCode="93" FileName="Mark_worldcup_Bahrain.PNG"/>
+		<Flag Name="Guatemala" EventCode="94" FileName="Mark_worldcup_Guatemala.PNG"/>
+		<Flag Name="Morocco" EventCode="95" FileName="Mark_worldcup_Morocco.PNG"/>
+		<Flag Name="Albania" EventCode="96" FileName="Mark_worldcup_Albania.PNG"/>
+		<Flag Name="Jamaica" EventCode="97" FileName="Mark_worldcup_Jamaica.PNG"/>
+		<Flag Name="Somalia" EventCode="98" FileName="Mark_worldcup_Somalia.PNG"/>
+		<Flag Name="Oman" EventCode="99" FileName="Mark_worldcup_Oman.PNG"/>
+		<Flag Name="Kosovo" EventCode="100" FileName="Mark_worldcup_Kosovo.PNG"/>
+		<Flag Name="Burma" EventCode="101" FileName="Mark_worldcup_Burma.PNG"/>
+		<Flag Name="Laos" EventCode="102" FileName="Mark_worldcup_Laos.PNG"/>
+		<Flag Name="Armenia" EventCode="103" FileName="Mark_worldcup_Armenia.PNG"/>
+		<Flag Name="Moldova" EventCode="104" FileName="Mark_worldcup_Moldova.PNG"/>		
+  	</FlagList>
+<PositionList>	
+	<Position Name="Normal" OffsetX="-0.0" OffsetY="-0.0"/>
+	<Position Name="HaveGuild" OffsetX="-0.0" OffsetY="-0.0"/>
+	<Position Name="HaveCharisma" OffsetX="-0.0" OffsetY="-16.0"/>
+	<Position Name="HaveGuildAndCharisma" OffsetX="-0.0" OffsetY="-16.0"/>
+</PositionList>
+</FlagImoticon>

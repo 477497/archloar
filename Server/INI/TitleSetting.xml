@@ -1,0 +1,14 @@
+<TitleSetting>
+  <TitleFontColor>
+    <FontColor StateIndex="1"   StateName="Ready"     Red="128"   Green="128"   Blue="128" />
+    <FontColor StateIndex="2"   StateName="Running"   Red="255"   Green="255"   Blue="255" />
+    <FontColor StateIndex="3"   StateName="Complete"  Red="0"   Green="255"   Blue="0" />
+    <FontColor StateIndex="4"   StateName="Enable"    Red="215"   Green="203"   Blue="173" />
+    <FontColor StateIndex="5"   StateName="Disable"   Red="255"   Green="255"   Blue="255" />
+    <FontColor StateIndex="6"   StateName="Activate"  Red="215"   Green="203"   Blue="173" />
+    <FontColor StateIndex="7"   StateName="Failed"    Red="255"   Green="255"   Blue="255" />
+  </TitleFontColor>
+  <TitleTimeSetting>
+    <TimeLimit Year="0" Month="0" Day="0" Hour="0" Minute="0" Second="0" />
+  </TitleTimeSetting>
+</TitleSetting>

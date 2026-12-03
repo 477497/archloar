@@ -1,0 +1,199 @@
+//--- LoginmodeRef.txt 형식 ---
+// [ LoginDivision ]									--> 로그인시 사용할 지형디비전 번호
+// DivisionNumber=1817
+// [ CharacterSelect_Position ] 						--> 캐릭터 선택화면에서 캐릭터가 서있는 위치
+// Pos : X=100.0, Y=100.0, Z=100.0, Rotate : 10.0		--> 첫번째 캐릭터 위치 ( 가운데 )
+// Pos : X=100.0, Y=100.0, Z=100.0, Rotate : 10.0		--> 두번째 캐릭터 위치 ( 왼쪽 )
+// Pos : X=100.0, Y=100.0, Z=100.0, Rotate : 10.0		--> 세번째 캐릭터 위치 ( 오른쪽 )
+//
+// [ CharacterSelect_MoveOffSet ]						--> 캐릭터 선택시 캐릭터가 앞으로 걸어나오는 거리 ( 모든 경우 공통 )
+// Race=Human, Class=Knight, OffSet=196.f				--> 종족타입, 클래스타입, 오프셋값
+//
+// [ CharacterCreate_Position ]							--> 캐릭터 생성화면에서 캐릭터가 서있는 위치
+// Race=Human X=-681100.00 Y=10425.80 Z=-741470.00 Rotate=-90.00
+// 
+// [ CameraTM_Login ]									--> ID/PW 입력화면, 서버선택화면에서 카메라의 위치, 방향
+// Pos : X=0.0, Y=0.0, Z=0.0							--> 카메라의 위치
+// LookAt : X=0.0, Y=0.0, Z=1.0							--> 카메라가 바라봐야할 목표지점
+// Perspective=1.0										--> 카메라의 Perspective 값
+//
+// [ CameraTM_CharacterSelect ]							--> 캐릭터 선택화면에서 카메라의 위치 및 방향
+// Pos : X=0.0, Y=20.0, Z=-100.0						--> 카메라 위치
+// LookAt : X=0.0, Y=20.0, Z=100.0						--> 카메라가 바라봐야할 목표지점
+// Perspective=1.0										--> 카메라의 Perspective 값
+//
+// [ CameraTM_CharacterCreate ]							--> 캐릭터 생성화면에서 카메라의 위치 및 방향
+// Race=Human											--> 종족
+// Pos : X=0.0, Y=20.0, Z=-100.0						--> 카메라 위치
+// LookAt : X=0.0, Y=20.0, Z=100.0						--> 카메라가 바라봐야할 목표지점
+// Perspective=1.0										--> 카메라의 Perspective 값
+//
+// [ CameraTM_CharacterCreateZoom ]						--> 캐릭터 크게보기로 땡겼을때 카메라의 위치 및 방향
+// Race=Human											--> 종족
+// Class=Knight											--> 클래스
+// Pos : X=0.0, Y=20.0, Z=-100.0						--> 카메라 위치
+// LookAt : X=0.0, Y=20.0, Z=100.0						--> 카메라가 바라봐야할 목표지점
+// Perspective=1.0										--> 카메라의 Perspective 값
+//
+//
+// 여기서부터 실제 데이터
+//
+//
+[ LoginDivision ]
+DivisionNumber=1817
+
+[ CharacterSelect_Position ]
+Pos : X=-677800.000000, Y=10765.30000, Z=-768200.000000, Rotate : -90.0
+Pos : X=-677800.000000, Y=10765.30000, Z=-768374.000000, Rotate : -70.5
+Pos : X=-677800.000000, Y=10765.30000, Z=-768024.000000, Rotate : -109.5
+
+[ CharacterSelect_MoveOffSet ]
+Race=Human Class=Knight OffSet=196.f
+Race=Human Class=Ranger OffSet=217.f
+Race=Human Class=Scion OffSet=0.00f
+Race=Human Class=Mage OffSet=208.f
+Race=Orc Class=Knight OffSet=202.f
+Race=Orc Class=Ranger OffSet=200.f
+Race=Orc Class=Scion OffSet=0.00f
+Race=Orc Class=Mage OffSet=190.f
+Race=MoonElf Class=Knight OffSet=202.f
+Race=MoonElf Class=Ranger OffSet=213.f
+Race=MoonElf Class=Scion OffSet=200.f
+Race=MoonElf Class=Mage OffSet=196.f
+Race=DragonScion Class=Knight OffSet=196.f
+Race=DragonScion Class=Ranger OffSet=196.f
+Race=DragonScion Class=Scion OffSet=196.f
+Race=DragonScion Class=Mage OffSet=99.f
+
+[ CharacterCreate_Position ]
+Race=Human X=-681100.000000 Y=10425.80000 Z=-741470.000000 Rotate=-90.000000
+Race=Orc X=-678999.000000 Y=10425.80000 Z=-730107.000000 Rotate=-90.000000
+Race=MoonElf X=-680827.000000 Y=10425.80000 Z=-758446.000000 Rotate=-90.000000
+Race=DragonScion X=-676600.000000   Y=10425.80000 Z=-775400.000000 Rotate=-90.000000
+//Race=DragonScion X=-706800.000000 Y=10425.80000 Z=-757800.000000 Rotate=-90.000000
+                
+[ CameraTM_Login ]
+Pos : X=-675529.187500, Y=14214.134766, Z=-785521.437500
+LookAt : X=-675577.312500, Y=14200.814453, Z=-795521.312500
+Perspective=1.05
+
+[ CameraTM_CharacterSelect ]
+Pos : X=-678288.812500, Y=10618.820313, Z=-768201.062500
+LookAt : X=-668444.437500, Y=12375.190430, Z=-768197.500000
+Perspective=0.735
+
+[ CameraTM_CharacterCreate ]
+Race=Human
+Pos : X=-681457.437500, Y=10452.573242, Z=-741394.812500
+LookAt : X=-672028.250000, Y=13675.893555, Z=-742237.062500
+Perspective=0.70
+
+[ CameraTM_CharacterCreate ]
+Race=Orc
+Pos : X=-679307.500000, Y=10457.894531, Z=-729991.875000
+LookAt : X=-670011.000000, Y=13671.314453, Z=-731796.312500
+Perspective=0.70
+
+[ CameraTM_CharacterCreate ]
+Race=MoonElf
+Pos : X=-681098.937500, Y=10455.828125, Z=-758377.187500
+LookAt : X=-671753.187500, Y=13034.238281, Z=-759049.187500
+Perspective=0.70
+
+[ CameraTM_CharacterCreate ]
+Race=DragonScion
+Pos :  X=-676900.000000, Y=10450.80000, Z=-775305.000000
+LookAt : X=-640000.000000, Y=20550.80000, Z=-780000.000000
+Perspective=0.70
+
+
+[ CameraTM_CharacterCreateZoom ]
+Race=Human
+Class=Knight
+Pos : X=-681399.000000, Y=10479.147461, Z=-741431.875000
+LookAt : X=-671969.812500, Y=13702.567383, Z=-742274.125000
+Perspective=0.31
+
+[ CameraTM_CharacterCreateZoom ]
+Race=Human
+Class=Ranger
+Pos : X=-681413.562500, Y=10469.262695, Z=-741431.812500
+LookAt : X=-671985.625000, Y=13692.252930, Z=-742273.937500
+Perspective=0.31
+
+[ CameraTM_CharacterCreateZoom ]
+Race=Human
+Class=Mage
+Pos : X=-681413.562500, Y=10469.262695, Z=-741431.812500
+LookAt : X=-671985.625000, Y=13692.252930, Z=-742273.937500
+Perspective=0.31
+
+[ CameraTM_CharacterCreateZoom ]
+Race=Orc
+Class=Knight
+Pos : X=-679334.062500, Y=10469.173828, Z=-730019.812500
+LookAt : X=-670037.250000, Y=13682.713867, Z=-731824.312500
+Perspective=0.32
+
+[ CameraTM_CharacterCreateZoom ]
+Race=Orc
+Class=Ranger
+Pos : X=-679333.750000, Y=10469.173828, Z=-730013.125000
+LookAt : X=-670037.687500, Y=13682.443359, Z=-731817.500000
+Perspective=0.32
+
+[ CameraTM_CharacterCreateZoom ]
+Race=Orc
+Class=Mage
+Pos : X=-679334.125000, Y=10469.173828, Z=-730022.500000
+LookAt : X=-670038.062500, Y=13682.443359, Z=-731826.875000
+Perspective=0.32
+
+[ CameraTM_CharacterCreateZoom ]
+Race=MoonElf
+Class=Knight
+Pos : X=-680990.812500, Y=10532.865234, Z=-758410.875000
+LookAt : X=-671659.562500, Y=13996.455078, Z=-759085.937500
+Perspective=0.50
+
+[ CameraTM_CharacterCreateZoom ]
+Race=MoonElf
+Class=Ranger
+Pos : X=-680980.812500, Y=10517.865234, Z=-758410.875000
+LookAt : X=-671659.562500, Y=13991.455078, Z=-759085.937500
+Perspective=0.50
+
+[ CameraTM_CharacterCreateZoom ]
+Race=MoonElf
+Class=Mage
+Pos : X=-680979.375000, Y=10515.767578, Z=-758415.750000
+LookAt : X=-671632.125000, Y=13999.717773, Z=-759092.875000
+Perspective=0.50
+
+[ CameraTM_CharacterCreateZoom ]
+Race=DragonScion
+Class=Scion
+Pos :  X=-676750.187500, Y=10510.80000, Z=-775360.000000
+LookAt : X=-680000.000000, Y=124550.80000, Z=-600000.000000
+Perspective=0.50
+
+[ CameraTM_CharacterCreateZoom ]
+Race=DragonScion
+Class=Knight
+Pos :  X=-676750.187500, Y=10510.80000, Z=-775360.000000
+LookAt : X=-671659.562500, Y=13996.455078, Z=-759085.937500
+Perspective=0.50
+
+[ CameraTM_CharacterCreateZoom ]
+Race=DragonScion
+Class=Ranger
+Pos :  X=-676750.187500, Y=10510.80000, Z=-775360.000000
+LookAt : X=-671659.562500, Y=13991.455078, Z=-759085.937500
+Perspective=0.50
+
+[ CameraTM_CharacterCreateZoom ]
+Race=DragonScion
+Class=Mage
+Pos :  X=-676750.187500, Y=10510.80000, Z=-775360.000000
+LookAt : X=-671659.562500, Y=13996.455078, Z=-759085.937500
+Perspective=0.50

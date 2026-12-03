@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="EUC-KR" standalone="yes"?>
+
+<AdminGroupList>
+	<GroupName ID="1" Name="GBOutsourcing" />
+	<AdminNameList>
+		<AccountName Name="wztest00011" />
+		<AccountName Name="wztest00012" />
+		<AccountName Name="wztest00013" />
+		<AccountName Name="wztest00014" />
+		<AccountName Name="wztest00015" />
+		<AccountName Name="wztest00016" />
+		<AccountName Name="wztest00017" />
+		<AccountName Name="wztest00018" />
+		<AccountName Name="wztest00019" />
+		<AccountName Name="wztest00022" />
+		<AccountName Name="wztest00023" />
+		<AccountName Name="wztest00024" />
+		<AccountName Name="wztest00025" />
+		<AccountName Name="wztest00026" />
+		<AccountName Name="wztest00027" />
+		<AccountName Name="wztest00028" />
+		<AccountName Name="wztest00029" />
+		<AccountName Name="wetest00022" />
+		<AccountName Name="wetest00023" />
+		<AccountName Name="wetest00024" />
+		<AccountName Name="wetest00025" />
+		<AccountName Name="wetest00026" />
+		<AccountName Name="wetest00027" />
+		<AccountName Name="wetest00028" />
+		<AccountName Name="wetest00029" />
+	</AdminNameList>
+	<AdminCommandList>
+		<CommandName Name="/spawn" />
+		<CommandName Name="/removespawn" />
+		<CommandName Name="/come" />
+		<CommandName Name="/kick" />
+		<CommandName Name="/nochat" />
+		<CommandName Name="/move" />
+		<CommandName Name="/goadmin" />
+		<CommandName Name="/invincible" />
+		<CommandName Name="/clearinventory" />
+		<CommandName Name="/create" />
+		<CommandName Name="/invisible" />
+		<CommandName Name="/levelup" />
+		<CommandName Name="/show me" />
+		<CommandName Name="/cha_up" />
+		<CommandName Name="/productup" />		
+		<CommandName Name="/expup" />
+	</AdminCommandList>
+</AdminGroupList>

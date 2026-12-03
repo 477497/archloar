@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Line 数量没有限制  			-->
+<!-- Color你可以把它写成 R G B 的形式 	-->
+<SystemGridTooltip>
+	<Tooltip>
+		<Name>Wanted Criminal</Name>
+		<Line Color="ffffff">这是一个通缉状态</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>Free Area</Name>
+		<Line Color="ffffff">你在自由战区</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>自我探索</Name>
+		<Line Color="ffffff">自我探索</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>Danger Area</Name>
+		<Line Color="ffffff">你在危险区域</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>Arrow</Name>
+		<Line Color="ffffff">箭</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>Bolt</Name>
+		<Line Color="ffffff">螺栓</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>Return Scroll</Name>
+		<Line Color="ffffff">往返物品使用中</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>Hungry Pet State</Name>
+		<Line Color="ffffff">宠物处于饥饿状态</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>Transform</Name>
+		<Line Color="ffffff">变身药水使用中</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>Evolution</Name>
+		<Line Color="ffffff">这是龙的进化状态。</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>T Pack</Name>
+		<Line Color="ffffff">T PC规 驱琶捞 利侩吝涝聪促</Line>
+		<Line Color="ffffff"></Line>
+		<Line Color="ffffff">追加经验值上升20%</Line>
+		<Line Color="ffffff">物品掉落率上升20%</Line>
+		<Line Color="ffffff">眠啊 爸靛 靛酚伏 20% 惑铰</Line>
+		<Line Color="ffffff"></Line>
+		<Line Color="ffffff">酒捞袍 俺炼 己傍犬伏 20% 惑铰</Line>
+		<Line Color="ffffff">T PC规 傈侩 T浦 荤侩 啊瓷</Line>
+		<Line Color="ffffff">阿己狼 何利, 青款狼 何利, 玫款狼 何利 荤侩 矫 瓤苞 2硅</Line>
+		<Line Color="ffffff">PC规 拱距 5辆 悸飘 公丰 备涝 棺 荤侩 啊瓷</Line>
+		<Line Color="ffffff"></Line>
+		<Line Color="ffffff">[S]超大神速药水</Line>
+		<Line Color="ffffff">[S]超大攻速药水</Line>
+		<Line Color="ffffff">[S]超大防御药水</Line>
+		<Line Color="ffffff">[S]超大巨人药水</Line>
+		<Line Color="ffffff">[S]超大躲避药水</Line>
+	</Tooltip>
+	<Tooltip>
+		<Name>S PC</Name>
+		<Line Color="ffffff">S PC规 驱琶捞 利侩吝涝聪促</Line>
+		<Line Color="ffffff"></Line>
+		<Line Color="ffffff">使用觉醒觉醒、幸运符或天运符时效果加倍</Line>
+		<Line Color="ffffff">免费购买和使用一套 5 种 PC 房间药水</Line>
+		<Line Color="ffffff"></Line>
+		<Line Color="ffffff">[S]超大神速药水</Line>
+		<Line Color="ffffff">[S]超大攻速药水</Line>
+		<Line Color="ffffff">[S]超大防御药水</Line>
+		<Line Color="ffffff">[S]超大巨人药水</Line>
+		<Line Color="ffffff">[S]超大躲避药水</Line>
+	</Tooltip>
+</SystemGridTooltip>

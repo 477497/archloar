@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<!-- 카메라 세팅에 대한 설정 파일입니다.	-->
+<!-- Created by Bischoff on 2011-05-25		-->
+
+<!--	시점 모드별 인덱스					-->
+<!--	Free view mode		= 0				-->
+<!--	Top view mode		= 1				-->
+<!--	Quarter view mode	= 2				-->
+<!--	1st view mode		= 3				-->
+
+<!--	각 인자별 설명						-->
+<!--	Distance : 카메라와 캐릭터의 거리	-->
+<!--	├Default	: 기본 거리				-->
+<!--	├Min		: 최소 거리				-->
+<!--	└Max		: 최대 거리				-->
+
+<!--	Pitch : 카메라의 각도				-->
+<!--	├Default	: 기본 각				-->
+<!--	├Min		: 최소 각				-->
+<!--	└Max		: 최대 각				-->
+
+<CamSetting>
+	<!-- 기본 세팅 값 -->
+	<Default>
+		<Mode Index = "0" MaskFlag = "0"><!-- F12 (하단 캐릭터시점) -->
+			<Distance	Default = "600.0"	Min = "96.0"	Max = "2750.0"	/>
+			<Pitch		Default = "15.0"	Min = "-45.0"	Max = "55.0"	/>
+		</Mode>
+		<Mode Index = "1" MaskFlag = "0"><!-- F10 -->
+			<Distance	Default = "2750.0"	Min = "96.0"	Max = "2750.0"	/>
+			<Pitch		Default = "15.0"	Min = "-45.0"	Max = "89.0"	/>
+		</Mode>
+		<Mode Index = "2" MaskFlag = "0"><!-- F11 -->
+			<Distance	Default = "1571.0"	Min = "200.0"	Max = "1571.0"	/>
+			<Pitch		Default = "45.0"	Min = "45.0"	Max = "65.0"	/>
+		</Mode>
+		<Mode Index = "3" MaskFlag = "500">
+			<Distance	Default = "0.1"		Min = "0.1"		Max = "0.1"		/>
+			<Pitch		Default = "0.0"		Min = "-89.0"	Max = "89.0"	/>
+		</Mode>
+	</Default>
+
+
+	<!-- 캐릭터별 세팅 값 -->
+	<!--	Character : 캐릭터별 세부설정			-->
+	<!--	├TID		: 템플릿 ID					-->
+	<!--	├Height	: 카메라가 바라볼 높이		-->
+	<!--	└Face		: 카메라 접근시 바라볼 높이	-->
+	
+	<!--	아크로드	-->
+	<Specific>
+		<Character	TID = "1276"	Height = "250.0"	Face = "300.0"		/>
+		<Distance	Min = "250.0"	Max = "1500.0"	/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	<!--	알카디아	-->	
+	<Specific>
+		<Character	TID = "1295"	Height = "3500.0"	Face = "3500.0"		/>
+		<Distance	Min = "3500.0"	Max = "8000.0"	/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+		<!--	휴먼전사	-->
+	<Specific>
+		<Character	TID = "96"	Height = "150.0"	Face = "145.0"		/>
+		<Distance	Min = "96"	Max = "1100.0"	/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	    <!--	휴먼궁수	-->
+	<Specific>
+		<Character	TID = "1"	Height = "150.0"	Face = "130.0"		/>
+		<Distance	Min = "96"	Max = "1100.0"	/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	     <!--	휴먼법사	-->
+	<Specific>
+		<Character	TID = "6"	Height = "150.0"	Face = "130.0"		/>
+		<Distance	Min = "96"	Max = "1100.0"	/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	<Specific>
+		<Character	TID = "567"	Height = "200.0"	Face = "200.0"		/>
+		<Distance	Min = "300.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	<Specific>
+		<Character	TID = "568"	Height = "200.0"	Face = "200.0"		/>
+		<Distance	Min = "300.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	<Specific>
+		<Character	TID = "569"	Height = "200.0"	Face = "200.0"		/>
+		<Distance	Min = "300.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	<Specific>
+		<Character	TID = "570"	Height = "200.0"	Face = "200.0"		/>
+		<Distance	Min = "300.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	<Specific>
+		<Character	TID = "571"	Height = "200.0"	Face = "200.0"		/>
+		<Distance	Min = "300.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	<Specific>
+		<Character	TID = "572"	Height = "200.0"	Face = "200.0"		/>
+		<Distance	Min = "300.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	<Specific>
+		<Character	TID = "436"	Height = "200.0"	Face = "200.0"		/>
+		<Distance	Min = "300.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	<Specific>
+		<Character	TID = "437"	Height = "200.0"	Face = "200.0"		/>
+		<Distance	Min = "300.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"	/>
+	</Specific>
+	    <!--	오크버서커	-->
+	<Specific>
+		<Character	TID = "4"	Height = "150.0"	Face = "130.0"		/>
+		<Distance	Min = "135"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	    <!--	오크 헌터  -->
+	<Specific>
+		<Character	TID = "8"	Height = "150.0"	Face = "140.0"		/>
+		<Distance	Min = "105.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	    <!--	오크 소서러	-->
+	<Specific>
+		<Character	TID = "3"	Height = "150.0"	Face = "140.0"		/>
+		<Distance	Min = "120.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "573"	Height = "100.0"	Face = "100.0"		/>
+		<Distance	Min = "500.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "574"	Height = "180.0"	Face = "180.0"		/>
+		<Distance	Min = "500.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "575"	Height = "180.0"	Face = "180.0"		/>
+		<Distance	Min = "500.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "602"	Height = "180.0"	Face = "180.0"		/>
+		<Distance	Min = "500.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "604"	Height = "180.0"	Face = "180.0"		/>
+		<Distance	Min = "500.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "605"	Height = "180.0"	Face = "180.0"		/>
+		<Distance	Min = "500.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "438"	Height = "180.0"	Face = "180.0"		/>
+		<Distance	Min = "500.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "439"	Height = "180.0"	Face = "180.0"		/>
+		<Distance	Min = "500.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "460"	Height = "150.0"	Face = "115.0"		/>
+		<Distance	Min = "105.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "9"	Height = "150.0"	Face = "105.0"		/>
+		<Distance	Min = "105.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "377"	Height = "100.0"	Face = "175.0"		/>
+		<Distance	Min = "96.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "606"	Height = "100.0"	Face = "200.0"		/>
+		<Distance	Min = "350.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "607"	Height = "100.0"	Face = "200.0"		/>
+		<Distance	Min = "350.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "608"	Height = "100.0"	Face = "200.0"		/>
+		<Distance	Min = "350.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "609"	Height = "100.0"	Face = "200.0"		/>
+		<Distance	Min = "350.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "610"	Height = "100.0"	Face = "200.0"		/>
+		<Distance	Min = "350.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "611"	Height = "100.0"	Face = "200.0"		/>
+		<Distance	Min = "350.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "441"	Height = "100.0"	Face = "200.0"		/>
+		<Distance	Min = "350.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "440"	Height = "100.0"	Face = "200.0"		/>
+		<Distance	Min = "350.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "427"	Height = "310.0"	Face = "305.0"		/>
+		<Distance	Min = "96.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1403"	Height = "350.0"	Face = "450.0"		/>
+		<Distance	Min = "250.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1404"	Height = "350.0"	Face = "450.0"		/>
+		<Distance	Min = "250.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1405"	Height = "350.0"	Face = "450.0"		/>
+		<Distance	Min = "250.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1406"	Height = "350.0"	Face = "450.0"		/>
+		<Distance	Min = "250.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1407"	Height = "350.0"	Face = "450.0"		/>
+		<Distance	Min = "250.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1408"	Height = "350.0"	Face = "450.0"		/>
+		<Distance	Min = "250.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1724"	Height = "100.0"	Face = "133.0"		/>
+		<Distance	Min = "96.0"	Max = "1000.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1722"	Height = "160.0"	Face = "210.0"		/>
+		<Distance	Min = "120.0"	Max = "1100.0"/>
+		<Pitch		Min = "-30.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1732"	Height = "180.0"	Face = "325.0"		/>
+		<Distance	Min = "300.0"	Max = "1200.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>
+	<Specific>
+		<Character	TID = "1723"	Height = "120.0"	Face = "155.0"		/>
+		<Distance	Min = "96.0"	Max = "1100.0"/>
+		<Pitch		Min = "-45.0"	Max = "75.0"/>
+	</Specific>	
+</CamSetting>

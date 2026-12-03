@@ -1,0 +1,36 @@
+TYPE	STEP	STEP MESSAGE	CENTER MESSAGE1	CENTER MESSAGE2	CENTER MESSAGE3
+SiegeWar	1	Siege War starts<\n>	Siege war has started. Destroy the outer castle gate and enter inside the castle.		
+SiegeWar	2	Outer Castle Gate has been<\n> destroyed	Outer castle gate has been destroyed. Destroy the inner castle gate and enter the inner castle.		
+SiegeWar	3	Inner Castle Gate has been<\n> destroyed	Inner castle gate has been destroyed. Break the seal of the Eye of Archon at the Sealed Throne at the center of the castle.		
+SiegeWar	4	The Seal of the Eye of<\n> Archon has been broken	The seal of Eye of Archon has been broken. Activate the Eye of Archons on both sides of the throne one by one.		
+SiegeWar	5	Eye of Archon activated 1/2<\n>	One of the Eye of Archon has been activated. Activate the remaining Eye of Archon.		
+SiegeWar	6	Eye of Archon activated 2/2<\n>	The remaining Eye of Archon has been activated.<\n>Perform the final carving ceremony at the throne.		
+SiegeWar	7	Throne Carving Ceremony<\n>	Carving is underway. Carving will be cancelled if you move or die while carving.		
+SiegeWar	8	Carving Ceremony ended<\n>	%sGuild Master %s  %s has stamped throne.		
+SiegeWar	9	Siege War ended<\n>	%s guild master %s has become the castle owner of %s.<\n>The guilds defeated in the siege war will be summoned to the town.	A castle owner could not be decided because Throne Carving has failed.	
+BattleGround	1	Please stand by for Battleground<\n>	All monsters of Battleground will disappear after a while.		
+BattleGround	2	Battleground starts<\n>	Wipe out all summoned monsters and opponent's heroes near center of Chaos.		
+BattleGround	3	1st stage monster has been<\n> summoned	1st stage monster has been summoned near center of Chaos.	1st stage monsters have been terminated. Next stage monsters will be summoned after a while 	
+BattleGround	4	2nd stage monster has been<\n> summoned	2nd stage monster has been summoned near center of Chaos.	2nd stage monsters have been terminated. Next stage monsters will be summoned after a while	
+BattleGround	5	3rd stage monster has been<\n> summoned	3rd stage monster has been summoned near center of Chaos.	3rd stage monsters have been terminated Next stage monsters will be summoned after a while 	
+BattleGround	6	4th stage monster has been<\n> summoned	4th stage monster has been summoned near center of Chaos.	4th stage monsters have been terminated Next stage monsters will be summoned after a while	
+BattleGround	7	5th stage monster has been<\n> summoned	5th stage monster has been summoned near center of Chaos.	5th stage monsters have been terminated Next stage monsters will be summoned after a while	
+BattleGround	8	6th stage monster has been<\n> summoned	6th stage monster has been summoned near center of Chaos.	6th stages boss monster has been terminated	
+BattleGround	9	Battleground ended<\n>	Battleground ended.		
+BattleGround	101		<HFFDAA520>Zian of Human has been terminated.<HFFFFFFFF>		
+BattleGround	102		<HFFDAA520>Ugdrasil of Orc has been terminated.<HFFFFFFFF>		
+BattleGround	103		<HFFDAA520>Gracia of MoonElf has been terminated.<HFFFFFFFF>		
+BattleGround	104		<HFFDAA520>Tartsandra of DragonScion has been terminated.<HFFFFFFFF>		
+ShrineBattle	1	Please stand by for Shrine<\n> Battle	Move the Shrine<\n>You can start carving the sealing body once the Shrine is activated<\n>Death penalty will not be applied even though you die		
+ShrineBattle	2	Shrine Imprint carved<\n>	Imprint the sealing body at the center of the Shrine.<\n>Imprinting is cancelled if you die or move while imprinting.		
+ShrineBattle	3	Shrine Imprint occupied<\n>	Hold control over the imprinted sealing body in the Shrine. Your control is lost if you die or leave the Shrine area during this process.		
+ShrineBattle	4	Shrine Battle ended<\n>	The Shrine Battle has ended. You will be returned to town soon.		
+ArchlordBattle	1	Begin the Archlord Battle<\n>	Archlord Battle will begin from 12 PM. You can move to Rensphere using Consul at each castle.		
+ArchlordBattle	2	Moving to Rensphere<\n>	Portal to Rensphere is opened. Move to Rensphere using Consul at each castle		
+ArchlordBattle	3	Please prepare for Ren<\n>sphere Carving Ceremony	Rensphere Carving Ceremony and Archlord Battle will begin at 9:10.		
+ArchlordBattle	4	Rensphere Carving Ceremony<\n> starts	Rensphere Carving Ceremony has started. Destroy the outer castle gate and enter inside the castle.		
+ArchlordBattle	5	Outer Castle Gate has been<\n> destroyed	Outer castle gate has been destroyed. Carve the carving body at the center of the Rensphere Castle.		
+ArchlordBattle	6	Rensphere Carving Ceremony<\n>	Carving is underway. Carving will be cancelled if you move or die while carving.		
+ArchlordBattle	7	Carving Ceremony ended<\n>	Carving ceremony has ended. The Archlord Battle will begin in a minute.<\n>Castle owners and guilds who failed to carve will be summoned to the town.		
+ArchlordBattle	8	Begin the Archlord Battle<\n>	Rensphere Inner Castle Gate has opened.<\n>The castle owner who won the battle will be chosen as an Archlord.		
+ArchlordBattle	9	End the Archlord Battle<\n>	%s is the new chosen Archlord.		

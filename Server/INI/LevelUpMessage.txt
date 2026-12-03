@@ -1,0 +1,61 @@
+Level	TID	Color1	Message1	Color2	Message2
+1	0	16705056	Welcome to the world of Archlord!	16777215	An NPC with an exclamation mark (!) over its head will give you a quest. So, go find one! Click the Self Quest icon at the bottom-right side.
+2	0	16705056	Congratulations. You are now Level 2. You can wear armor.	16777215	
+3	0	16705056		16777215	
+4	0	16705056	Congratulations. You are now Level 4. You can learn 'Combat Skills'.	16777215	You can learn from the Trainer in the village.
+5	0	16705056	You have become Level 5. You can now learn 'Buff skills'.	16777215	You can learn from the Trainer in the village.
+6	0	16705056	Congratulations! You have reached Level 6. You're now able to learn Passive Skills.	16777215	You can learn from the Trainer in the village.
+7	0	16705056		16777215	
+8	0	16705056	At Level 8, you can learn 'Class skills'.	16777215	You can learn from the Trainer in the village.
+9	0	16705056		16777215	
+10	0	16705056	You have reached Level 10. Now you're able to learn Cooking and Unique Racial Skills.	16705056	Starting from Level 10, you can enter Battle Squares where PvP is allowed.
+11	0	16705056		16777215	
+12	0	16705056		16777215	
+13	0	16705056		16777215	
+14	0	16705056		16777215	
+15	0	16705056	Congratulations! You have reached Level 15. You're now able to learn Alchemy.	16777215	Find Adventurers and Alchemists! Keep in mind that you need tools for all production skills!
+16	0	16705056		16777215	
+17	0	16705056		16777215	
+18	0	16705056		16777215	
+19	0	16705056		16777215	
+20	0	16705056	Level up! Congratulations! From Level 20 onwards, you can form a guild.	16777215	Go to the Guild Registrar in each village to start your own guild!
+21	0	16705056		16777215	
+22	0	16705056		16777215	
+23	0	16705056		16777215	
+24	0	16705056		16777215	
+25	0	16705056		16777215	
+26	0	16705056		16777215	
+27	0	16705056		16777215	
+28	0	16705056		16777215	
+29	0	16705056		16777215	
+30	0	16705056	You can attack other players or be attacked by other players in Free Battlefield after you reach Level 30.	16777215	
+31	0	16705056		16777215	
+32	0	16705056		16777215	
+33	0	16705056		16777215	
+34	0	16705056		16777215	
+35	0	16705056		16777215	
+36	0	16705056		16777215	
+37	0	16705056		16777215	
+38	0	16705056		16777215	
+39	0	16705056		16777215	
+40	0	16705056		16777215	
+41	0	16705056		16777215	
+42	0	16705056		16777215	
+43	0	16705056		16777215	
+44	0	16705056		16777215	
+45	0	16705056		16777215	
+46	0	16705056		16777215	
+47	0	16705056		16777215	
+48	0	16705056		16777215	
+49	0	16705056		16777215	
+50	0	16705056	You have reached Level 50. You're now able to learn Combo Skills.	16777215	You can learn from the Trainer in the village.
+51	0	16705056		16777215	
+52	0	16705056		16777215	
+53	0	16705056		16777215	
+54	0	16705056		16777215	
+55	0	16705056		16777215	
+56	0	16705056		16777215	
+57	0	16705056		16777215	
+58	0	16705056		16777215	
+59	0	16705056		16777215	
+60	0	16705056		16777215	

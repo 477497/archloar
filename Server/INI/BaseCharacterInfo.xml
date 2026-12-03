@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="EUC-KR" standalone="yes"?>
+
+<!-- Info : Below Wiki Page -->
+<!-- http://wiki.webzen.co.kr/pages/viewpage.action?pageId=17925224 -->
+<!-- 점핑캐릭터들의 시작레벨과 소지겔드는 통일해주세요 -->
+
+<BaseCharacterSetting UseJumpingEventCharacter="0">
+	<Character>
+		<TID Race="1" Class="1" Name="Knight">96</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="11" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<Character>
+		<TID Race="1" Class="2" Name="Archer">1</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="1" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="194"	Count="500" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<Character>
+		<TID Race="1" Class="4" Name="Mage">6</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="12" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<Character>
+		<TID Race="2" Class="1" Name="Berserker">4</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="11" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<Character>
+		<TID Race="2" Class="2" Name="Hunter">8</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="1" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="194"	Count="500" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<Character>
+		<TID Race="2" Class="4" Name="Sorcerer">3</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="12" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<Character>
+		<TID Race="3" Class="1" Name="Swashbuckler">377</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="4920" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="5558"	Count="1" />
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<Character>
+		<TID Race="3" Class="2" Name="Ranger">460</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="2727" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="194"	Count="500" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<Character>
+		<TID Race="3" Class="4" Name="Elementalist">9</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="2711" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<Character>
+		<TID Race="4" Class="3" Name="Scion">1724</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="10" TID="7830" />
+			</Set>		
+		</Equip>
+		<Inventory>
+			<Default TID="7968"	Count="1" />
+			<Default TID="190"	Count="5" />
+			<Default TID="193"	Count="3" />
+			<Default TID="3857"	Count="5" />
+		</Inventory>
+		<Gheld></Gheld>
+	</Character>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="1" Class="1" Name="Knight">96</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="3968" />
+				<Item Part="2" TID="3963" />
+				<Item Part="5" TID="3965" />
+				<Item Part="6" TID="3966" />
+				<Item Part="7" TID="3967" />
+				<Item Part="10" TID="43001" />
+				<Item Part="9" TID="43012" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+			<Default TID="43000"	Count="1" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="1" Class="2" Name="Archer">1</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="3934" />
+				<Item Part="2" TID="3929" />
+				<Item Part="5" TID="3931" />
+				<Item Part="6" TID="3932" />
+				<Item Part="7" TID="3933" />
+				<Item Part="10" TID="43003" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="194"	Count="500" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+			<Default TID="43002"	Count="1" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="1" Class="4" Name="Mage">6</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="3998" />
+				<Item Part="2" TID="3993" />
+				<Item Part="5" TID="3995" />
+				<Item Part="6" TID="3996" />
+				<Item Part="7" TID="3997" />
+				<Item Part="10" TID="43004" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+			<Default TID="43005"	Count="1" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="2" Class="1" Name="Berserker">4</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="4549" />
+				<Item Part="2" TID="4532" />
+				<Item Part="5" TID="4534" />
+				<Item Part="6" TID="4535" />
+				<Item Part="7" TID="4536" />
+				<Item Part="10" TID="43000" />
+				<Item Part="9" TID="43012" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+			<Default TID="43001"	Count="1" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="2" Class="2" Name="Hunter">8</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="4489" />
+				<Item Part="2" TID="4472" />
+				<Item Part="5" TID="4474" />
+				<Item Part="6" TID="4475" />
+				<Item Part="7" TID="4476" />
+				<Item Part="10" TID="43003" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="194"	Count="500" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+			<Default TID="43002"	Count="1" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="2" Class="4" Name="Sorcerer">3</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="4519" />
+				<Item Part="2" TID="4502" />
+				<Item Part="5" TID="4504" />
+				<Item Part="6" TID="4505" />
+				<Item Part="7" TID="4506" />
+				<Item Part="10" TID="43004" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+			<Default TID="43005"	Count="1" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="3" Class="1" Name="Swashbuckler">377</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="5757" />
+				<Item Part="2" TID="5747" />
+				<Item Part="5" TID="5748" />
+				<Item Part="6" TID="5749" />
+				<Item Part="7" TID="5750" />
+				<Item Part="10" TID="43006" />
+				<Item Part="9" TID="43007" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="3" Class="2" Name="Ranger">460</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="4430" />
+				<Item Part="2" TID="4413" />
+				<Item Part="5" TID="4415" />
+				<Item Part="6" TID="4416" />
+				<Item Part="7" TID="4417" />
+				<Item Part="10" TID="43008" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="194"	Count="500" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="3" Class="4" Name="Elementalist">9</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="4460" />
+				<Item Part="2" TID="4443" />
+				<Item Part="5" TID="4445" />
+				<Item Part="6" TID="4446" />
+				<Item Part="7" TID="4447" />
+				<Item Part="10" TID="43009" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+	<JumpingCharacter JumpingStartLevel="60">
+		<TID Race="4" Class="3" Name="Scion">1724</TID>
+		<Equip>
+			<Set Index = "1">
+				<Item Part="3" TID="8640" />
+				<Item Part="2" TID="8635" />
+				<Item Part="5" TID="8637" />
+				<Item Part="6" TID="8638" />
+				<Item Part="7" TID="8639" />
+				<Item Part="10" TID="43010" />
+				<Item Part="9" TID="43011" />
+			</Set>
+		</Equip>
+		<Inventory>
+			<Default TID="43013"	Count="10" />
+			<Default TID="3498"	Count="99" />
+			<Default TID="6224"	Count="99" />
+			<Default TID="5018"	Count="1" />
+			<Default TID="5007"	Count="1" />
+			<Default TID="12716"	Count="50" />
+			<Default TID="7002"	Count="10" />
+			<Default TID="7003"	Count="10" />
+			<Default TID="7004"	Count="10" />
+			<Default TID="7005"	Count="10" />
+			<Default TID="7006"	Count="10" />
+			<Default TID="7007"	Count="10" />
+			<Default TID="12240"	Count="10" />
+			<Default TID="12241"	Count="10" />
+			<Default TID="12242"	Count="10" />
+			<Default TID="12244"	Count="10" />
+			<Default TID="12243"	Count="10" />
+			<Default TID="6392"	Count="10" />
+			<Default TID="6360"	Count="50" />
+		</Inventory>
+		<Gheld></Gheld>
+	</JumpingCharacter>
+</BaseCharacterSetting>

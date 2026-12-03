@@ -1,0 +1,2 @@
+EventID	ItemTID	EffectID	Ratio	Enable
+1	22183	10	500	1

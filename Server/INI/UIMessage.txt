@@ -1,0 +1,933 @@
+LineDelimiter	___
+QuotationMark	\
+Comma	`
+MessageID	Message
+UI_Name_OK	确认
+UI_Name_Cancel	取消
+Convert_Physical_Confirm	从 %s___强化为 %s.___失败之后所有强化将会消失,或者___道具会被破坏.是否要强化.___道具会被破坏.是否要强化?
+Convert_Physical_Success	阶段已成功升级.
+Convert_Physical_KeepCurrent	升级失败，物品属性无任何变化.
+Convert_Physical_Initialize_Same	已超过物品的升级能力值. [+%d] -> [+0]
+Convert_Physical_Initialize	升级失败，物品属性已初始化.
+Convert_Physical_Destroy	升级失败，物品已破坏.
+Convert_Rune_Confirm	如果 %s 道具装备符石后, ___ 属性值将得到提高 ___%s___ 失败的话，物品将初始化或者破坏. ___ 请您选择?
+Convert_Rune_Success	has been equipped.
+Convert_Rune_KeepCurrent	升级失败，物品属性无任何变化.
+Convert_Rune_Initialize_Same	符石镶嵌失败所以所有镶嵌槽已被初始化。
+Convert_Rune_Initialize	因升级失败物品已被初始化
+Convert_Rune_Destroy	升级失败，物品已破坏.
+Convert_Socket_Confirm	开始对 [ 属性升级 ] %s. ___升级失败，物品将属性初始化或者 ___道具将消失?
+Convert_Socket_Success	镶嵌槽已改造成功为 %d.
+Convert_Socket_KeepCurrent	升级失败但是物品没有损坏
+Convert_Socket_Initialize_Same	符石镶嵌失败所以镶嵌槽已被初始化。
+Convert_Socket_Initialize	因升级失败物品已被初始化
+Convert_Socket_Destroy	因升级失败物品已经毁坏
+	
+Convert_Init_Title	请放入需要升级的物品
+Convert_Physical_Improper_Item	无法升级的物品.
+Convert_Physical_Already_Full	无法继续升级的物品.
+Convert_Physical_Cost_Catalyst	每次将消耗1瓶祝福油.
+Convert_Rune_None	请放入所要升级的符石.
+Convert_Rune_Improper_Item	无法升级的物品.
+Convert_Rune_Already_Full	无法继续升级的物品.
+Convert_Rune_Low_Item_Level	物品等级过低，无法镶嵌当前符石.
+Convert_Rune_Already_Anti_Conv	该类符石无法重复镶嵌.
+Convert_Rune_Invalid_Rune	该种类符石无法镶嵌到这个物品上
+Convert_Rune_Cost	每次将消耗1颗符石.
+Convert_Socket_Improper_Item	无法升级的物品.
+Convert_Socket_Already_Full	无法继续升级的物品.
+Convert_Socket_NotEnoughMoney	由于金币不足，无法追加升级次数
+Money_Name	金币
+Item_Rank	等级
+Item_Equip_Type	物品类型
+Item_Equip_One_Hand	单手
+Item_Equip_Two_Hand	双手
+Item_Attack_Speed_VerySlow	非常慢
+Item_Attack_Speed_Slow	缓慢
+Item_Attack_Speed_Normal	普通
+Item_Attack_Speed_Fast	快速
+Item_Attack_Speed_VeryFast	非常快
+Item_Attack_Short_Range	近程攻击
+Item_Attack_Long_Range	远程攻击
+Item_Arrow_Bow	弓系用
+Item_Arrow_CrossBow	弩系用
+Item_Arrow_Not_Cost_Katariya	回力镖消耗箭支
+Item_Restrict_RaceAll	所有种族
+Item_Restrict_RaceHuman	人类
+Item_Restrict_RaceOrc	兽人
+Item_Restrict_RaceMoonElf	月精灵
+Item_Restrict_ClassAll	所有职业
+Item_Restrict_ClassKnight	近战系
+Item_Restrict_ClassRanger	远程系
+Item_Restrict_ClassMage	施法系
+Item_Event_Only	活动物品
+Item_PCBang_Only	只有在网吧能使用的物品。
+UseItemFailedBySiegewar	攻城战期间内无法进行使用
+UseItemCannotTransformCreature	攻城战期间内无法进行变身
+UseItemCannotTransformPotion	该道具被限制无法使用。
+Item_Convert_Physical	物理强化
+Item_Convert_SpiritStone	属性强化
+Item_Convert_Rune	选择强化
+Item_Convert_Step	等级
+Item_AdditionalOption_Title	追加能力
+Item_Convert_Socket_Status	凹槽状态总: %d total / %d 使用
+Item_Convert_Socket_StoneInfo1	%s (阶段 %d %s 属性攻击力) + %d
+Item_Convert_Socket_StoneInfo2	%s (阶段 %d %s 属性攻击力) + %d%%
+Item_Convert_Set_Attr	已镶嵌
+Item_Bind_On_Acquire	拾取绑定
+Item_Bind_On_Equip	装备绑定
+Item_Bind_On_Use	使用绑定
+Item_Bound_On_Owner	专用物品
+Item_Quest_Type	任务物品
+Item_Buyer_Type_Guild_Master_Only	行会会长专用
+Item_Using_Type_Siege_War_Only	攻城战专用
+Item_Using_Type_Siege_War_Attack_Only	攻城方专用
+Item_Using_Type_Siege_War_Defense_Only	守成方专用
+ItemCannotBuy	是无法购买的道具
+Item_Convertable_Physical_Rank	使用强化祝福油可以强化到 +%d 
+Item_Convertable_SpiritStone_Rank	使用精灵石可以改造到 %d
+Item_BuyBankSlotTitle	购买 %d 次仓库升级空间.
+Item_BuyBankSlotPrice	购买金额
+Transform_Remain_Notice	分后解除变身状态: %d 分钟(s)
+Transform_Restore_Notice	解除变身状态。
+Item_Already_Use_Transform	变身状态中无法使用变身药剂。
+Teleport_TransformChar	变身状态中无法使用回城卷轴或传送点
+Teleport_ReturnOnly	退回
+Teleport_CombatMode	不能在战斗状态使用回城卷轴或传送点
+Item_Split_Stack_Count	要分成几个?
+Item_TryUseTelScrollInPvPZone	危险战斗地域不能使用传送卷轴。
+Item_TryUseTelScrollOnDead	战斗状态下不能使用传送卷轴
+Item_TryUseTelScrollOnTransform	变身状态中不能使用传送卷轴。
+Item_TryUseTelScrollOnCombat	战斗状态下不能使用传送卷轴。
+InvalidUseArea	在这个区域内无法使用该物品
+Guild_Main_Text	______行会需要生成___%d行会需要金币___行会的创建需要角色至少达到___%d以上才可以申请______名已有所属行会或者当前为其他行会成员的话___无法创建.
+Guild_Create_Text	______输入所要___行会名后点击___[ 创建 ]键 .______然后输入行会密码来保护行会___权限___.密码长度限制为___(4位~12位)______特殊文字和汉字___将无法设为密码.
+Guild_Destroy_Text	______您要解散行会么?______需要解散的话___必须通过行会会长的密码确认.______请输入密码.
+Guild_Notice_Text	______[ 公告事项]______%s
+Guild_Create_Confirm_Text	您确认行会名称为___么?
+Guild_Create_Complete_Text	[%s]行会创建成功___您现在开始是 [%s]___行会的会长 [%s].______请管理好您的行会.
+Guild_Name	行会名称
+Guild_Password	输入密码
+Guild_Password_Check	密码确认
+Guild_Destroy_Name	需要解散的行会名称 :___[%s]
+Guild_Guild_Info	行会名称: %s___行会会长名称: %s
+Guild_Member_Info	上线人现况: %d / %d___%d胜/ %d平/ %d败
+Guild_Master	会长
+Guild_SubMaster	副会长
+Guild_Member	显示行会名称
+Bank_InputMoneyConfirm	要存入以上的金额吗?
+Bank_OutputMoneyConfirm	要取出以上的金额吗?
+Chat_Party_Header	[队伍]
+Chat_Guild_Header	[行会]
+Chat_Whisper_Header	[悄悄话]
+Chat_WhisperSelf_header	[发送]
+Chat_Notice_Header	[公告事项]
+Chat_System_Header	[System]
+Chat_Area_Header	[大喊]
+Chat_Quest_Header	[任务]
+Chat_Shrine_Header	[神殿]
+Chat_Block_Whisper_Msg	拒绝你的悄悄话。
+Chat_Offline_Whisper_Target_Msg	不在线。
+Chat_Filter_Text	请文明用语
+Chat_Guild_Joint_Header	[联合]
+Chat_Archlord	[ARCHLORD]
+Chat_Tab_Normal	一般
+Chat_Tab_Party	队伍
+Chat_Tab_Guild	行会
+Chat_Tab_Whisper	私聊
+Guild_Msg_NeedMoreLevel	角色需要20级以上才能创建行会
+Guild_Msg_NeedMoreMoney	必须要有 %d 金币以上才能创建行会。
+Guild_Msg_NeedItem	必须要有 %d个以上的 %s才能创建行会。
+Guild_Msg_AlreadyMember	已加入行会.
+Guild_Msg_MaxMember	行会会员已满
+Guild_Msg_ExistGuildID	此行会名称已存在。请重新输入。
+Guild_Msg_UseSpecialChar	不能使用特殊文字
+Guild_Msg_JoinFail	加入失败
+Guild_Msg_JoinReject	对方拒绝加入。
+Guild_Msg_Join	%s 已成为新会员.
+Guild_Msg_InvalidPassword	密码错误。
+Guild_Msg_CreateComplete	已创建行会。
+Guild_Msg_Destroy	已解散行会。
+Guild_Msg_LevelUp	20级可以创建行会
+Guild_Msg_Leave	%s已退出行会。
+Guild_Msg_ForcedLeave	玩家 %s已被行会会长逐出行会.
+Guild_Msg_CheckPassword	请重新确认密码。
+Guild_Destroy_Confirm_Text	您确认解散该行会么?
+Guild_Destroy_Complete_Text	您使用行会会长的权限解散了___[%s] 行会 .______行会会长 : [%s]
+Product_Main_Text	欢迎`勇猛的蒙布伦顿___勇士!来到杂货商店___。______这里可以组合物品___还可以`交换其他种族的契约石___。______想做什么呢?
+Product_Select_Text	需要什么物品?___挑一下吧。
+Skeleton_Select_Text	你拿来的契约石___可以给你交换成___这程度的物品。______来`挑一件___满意的!需要什么?
+Product_Make_Text	哦~需要的材料已经___全部拥有。点击\确认\ ___立刻进行。
+Product_Make_Success_Text	非常成功!______- 组合结果 -___%s______还需要留在这里请点\继续\`___不想继续请点\返回\。
+Product_Make_Fail1_Text	这物品组合起来非常___困难。要是有配方___一定会成功…___非常抱歉请下次再___相信我。
+Product_Make_Fail2_Text	再简单的物品___要是运气不好___也会失败。___非常抱歉请下次再___相信我。
+Skeleton_Make_Text	需要这个物品?______- 需要材料 -______[%s]___%s %d俺个
+Skeleton_Make_Success_Text	在这里。___不知道适不适合你___但是___请珍惜使用。______- 交换结果物 -___%s______还需要留在这里请点\继续\`___不想继续请点\返回\。
+Guild_Msg_AlreadyMember2	已经加入了其他行会。
+Guild_Msg_ForcedLeave2	已被驱逐出行会。
+Guild_Msg_Member_Online	%s 已上线.
+Guild_Msg_Member_Offline	%s 已下线.
+Option_Msg_NEAR	近
+Option_Msg_NORMAL	普通
+Option_Msg_FAR	远
+Option_Msg_ALL	全体
+Option_Msg_OFF	关闭(Off)
+Option_Msg_ON	打开(On)
+Option_Msg_LOW	下
+Option_Msg_MEDIUM	中
+Option_Msg_HIGH	上
+Option_Msg_TYPE1	类型1
+Option_Msg_TYPE2	类型2
+Option_Msg_TYPE3	类型3
+Option_Msg_TYPE4	类型4
+CharacterAttr	属性
+CharacterAttrMagic	魔法
+CharacterAttrWater	水
+CharacterAttrFire	火
+CharacterAttrEarth	土
+CharacterAttrAir	风
+CharacterAttrPoison	毒
+CharacterAttrIce	冰
+CharacterAttrLightening	闪电
+CharacterAttrDamage	攻击
+CharacterAttrResist	抵抗
+CharacterAttrDamageRate	攻击力
+CharacterAttrHPRate	生命力
+SkillMainDialogMsg	"可以从技能师这里学习技能,只有指定的职业才能学习。还有`可以升级已学会的技能。需要做什么?"
+SkillLevel	等级
+SkillBuy	学习
+SkillUpgrade	升级
+Skill_Cannot_Apply_Effect	已经有更强大的效果。
+Skill_FailInitialize	技能初始化失败
+Skill_ConfirmInitialize	所有技能初始化。___技能获得费用会全额退还___初始化可以做一次。___要初始化吗?
+SkillInitNoOwnSkill	没有可能技能，不能初始化。
+SkillInitConfirm	是否初始化所有技能
+	
+REFINE_MAIN_EDIT	以华丽的魔法光中心___神秘旋转的球___周边有看着很复杂的___装置在运转。___接近可以听见脑海里___以下的声音。______\受到精灵提示的人。___追随霸者之证的人。___踏入大霸王之路的人。___你追寻精灵石之光___来到这里___需要什么?\
+REFINE_SUB_TITLE_STONE	合成这些精灵石
+REFINE_SUB_TITLE_SKEL	合成这些契约石
+REFINE_SUB_TITLE_ITEM	提炼道具
+REFINE_SUB_NOTIFY_STONE	只能合成同等级的精灵石。
+REFINE_SUB_NOTIFY_SKEL	只能合成`同等级的契约石。
+REFINE_SUB_NOTIFY_ITEM	请把提炼道具所需的材料放到提炼器上。
+REFINE_SUCCESS_STONE	生产了 %s 一个.
+REFINE_INSITEM_STONE	缺少精灵石。
+REFINE_DIFITEM_STONE	只能精炼同等级的精灵石。
+REFINE_INSMONEY_STONE	精炼所需的金币不足。
+REFINE_UNABLELOAD_STONE	不能再放入精灵石。
+REFINE_UNREFINABLE_STONE	只能精炼精灵石。
+REFINE_FULLINVEN_STONE	包裹已满。
+REFINE_REFINABLE_STONE	需要至少 %s 1个才可以精炼.
+REFINE_SUCCESS_SKEL	生产 %s 1个.
+REFINE_INSITEM_SKEL	缺少契约石。
+REFINE_DIFITEM_SKEL	只能精炼同等级的契约石。
+REFINE_INSMONEY_SKEL	精炼所需的金币不足。
+REFINE_UNABLELOAD_SKEL	不能再放入契约石。
+REFINE_UNREFINABLE_SKEL	只能精炼契约石。
+REFINE_FULLINVEN_SKEL	包裹已满。
+REFINE_REFINABLE_SKEL	需要 %s 1个才有可能精炼.
+REFINE_SATISFYQTY_STONE	精炼所需的材料已充分。
+REFINE_SATISFYQTY_SKEL	精炼所需的材料已充分。
+REFINE_DIFITEM_ITEM	不符合合成说明书的内容。不能合成。
+REFINE_SAMEATTR_ITEM	不能再以同样的选择合成。同样的精灵石之能合成一次。
+REFINE_INSMONEY_ITEM	精炼所需的金币不足。
+REFINE_FULLINVEN_ITEM	包裹已满。
+REFINE_INSOPT_ITEM	武器选择的精灵石需要放入5个(一组)
+REFINE_INSITEM_ITEM	数量不足或提炼不恰当。请尝试其他提炼制作。
+REFINE_UNNEXT_STONE	无法再进行合成
+REFINE_UNNEXT_SKEL	无法再进行合成
+PvP_Msg_EnterSafeArea	这里是安全地带。
+PvP_Msg_EnterFreeArea	这里是自由战斗区域。
+PvP_Msg_EnterFreeArea_2	可能被其他玩家攻击。
+PvP_Msg_EnterFreeArea_3	正常状态死亡后不会丢失包裹内和身上的道具
+PvP_Msg_EnterFreeArea_4	惩罚期死亡会丢失包裹内和身上的道具
+PvP_Msg_EnterCombatArea	这里是危险的战斗区域。
+PvP_Msg_EnterCombatArea_2	正常状态死亡后不会丢失包裹内和身上的道具
+PvP_Msg_EnterCombatArea_3	惩罚期死亡会丢失包裹内和身上的道具
+PvP_Msg_EnterCombatArea_4	复活位置
+PvP_Msg_EnterCombatArea_5	不可复活
+PvP_Msg_EnterCombatArea_6	
+PvP_Msg_NowPvPStatus	处于与其他玩家的战斗状态。
+PvP_Msg_NonePvPStatus	战斗状态解除。
+PvP_Msg_Dead	与 %s 在战斗中失败了.
+PvP_Msg_DeadGuildMember	行会会员 %s 被 %s 杀害.
+PvP_Msg_DeadPartyMember	队员 %s 被 %s 杀害.
+PvP_Msg_ItemDrop	%s 掉落了.
+PvP_Msg_ItemAntiDrop	%s 虽然掉落但是因为符咒而受到保护.
+PvP_Msg_StartInvincible	暂时处于无敌状态。
+PvP_Msg_EndInvincible	人物的无敌状态解除。
+PvP_Msg_CannotUseTeleport	危险战斗地域不能使用传送卷轴。
+PvP_Msg_KillPlayer	的战斗中获得了胜利与 %s.
+PvP_Msg_MoveBattleSqaure	移动到战斗场。
+PvP_Msg_LeaveGuildOrParty	退出行会或队伍后
+PvP_Msg_LeaveGuildOrParty_2	可以进入
+PvP_Msg_CannotInviteGuild	在危险的战斗区域无法邀请行会会员。
+PvP_Msg_CannotInviteParty	在危险的战斗区域无法邀请队员。
+PvP_Msg_TargetInvincible	%s 目前处于无敌状态.
+PvP_Msg_NotEnoughLevel	无法进入 %d 级别以上.
+PvP_Msg_CannotInviteMember	在危险区域，玩家无法邀请会员。
+PvP_Msg_CannotAttackFriend	无法攻击我军。
+PvP_Msg_CannotAttackOther	无法用于其他玩家。
+DisableNormalAttack	不能进行一般攻击。
+DisableSkillCast	不能使用技能。
+Human	人类
+Orc	兽人
+MoonElf	月精灵
+DragonScion	龙之后裔
+Knight	骑士
+Archer	弓箭手
+Mage	法师
+Berserker	狂战士
+Hunter	猎人
+Sorcerer	术士
+SwashBuckler	月精灵剑客
+Ranger	游侠
+Elementalist	召唤使
+Slayer	斗士
+Obiter	射手
+Scion	龙之后裔
+Summerner	召唤
+HeadType1	类型1
+FaceType1	类型1
+ServerStatusGood	流畅
+ServerStatusAboveNormal	普通
+ServerStatusNormal	多
+ServerStatusBelowNormal	满
+ServerStatusBad	饱和
+ServerStatusUnknown	关闭
+LoginSlotCharLevel	等级
+LoginSlotCharExp	经验值
+LoginConfirmPassword	删除角色吗？如果删除，请输入密码。
+LoginZoomIn	放大
+LoginZoomOut	缩小
+LoginRename	变更角色名
+LoginConnect	连接
+RaceDescHuman	"散落在坎特拉大陆的西部地区,与其他种族纷争不断,但每次都能迅速恢复安定状态的种族"
+RaceDescOrc	"祖祖辈辈都流淌着战士之血,拥有独立的特殊文化,并且与新的文化相混合,产生了新的兽人的种族"
+RaceDescMoonElf	"拥有发达的头脑与漫长的生命,并且与兽人同盟,共同抵挡南方人类侵略的种族"
+RaceDescDragonScion	他们是4大种族中最后到达坎特拉大陆的种族，是以约在2000年前死亡的伟大的麦特泰迪的意识、骨和肉为媒介而诞生的种族。
+AleartNotSeriveYet	服务准备中.
+CharDescHumanKnight	"近战战斗为主,拥有强壮的体力与防御力,在团队中活跃为队长角色的骑士"
+CharDescHumanArcher	"锻炼命中能力与回避率为主,强力的敏捷度和攻击速度,给予敌人致命的一击的弓箭手"
+CharDescHumanWizard	"灵活运用五大元素之力,虽然比起其他魔法师职业,攻击力稍微低,但拥有较高的体力,主要以状态魔法为主的法师"
+CharDescOrcBerserker	"拥有最高的技能攻击能力,体力虽然比较少,但有很高的攻击力和攻击吸收能力.能在短时间内爆发极限的狂战士"
+CharDescOrcHunter	"攻击力虽然低,但能有效控制敌人的危险指数,对物理攻击有着相当高的回避率.能把所有有害状态都能有效解除的猎人"
+CharDescOrcSorcerer	"体力低,但拥有相当强的属性攻击力,并且还拥有吸收体力的技能.根据战斗状况随意进行状态改变的术士"
+CharDescMoonElfKnight	"使用长剑与大剑在战场中发挥极致的近战能力,同时拥有较高的回避能力.以强有力的连击技能攻击对方的剑客"
+CharDescMoonElfArcher	"强力的远距离攻击能力,拥有瞬间转换位置的能力.多样化攻击以及飘渺不定的身法为主的游侠"
+CharDescMoonElfWizard	"充份发挥精灵的智慧,利用精灵之力,召唤各种精灵的召唤使"
+CharDescDragonScionScion	虽然拥有10~12岁人类小孩的外表，但可以通过空气精灵的力量自由的进化为斗士、射手和召唤的龙之后裔。
+Party_Create_Message	从历险中所获得的金币会自动被分配。
+Party_Create_Message_2	队伍聊天的命令语为 /P。
+Party_Destroy_Message	解散队伍。
+Party_Not_In_Range	请走近点邀请参加队伍。
+Party_Request_Recall	%s 申请召唤,要接受吗?
+Guild_Msg_Battle_Not_Exist_Guild	不存在相应行会。
+Guild_Msg_Battle_Adjust_Duration	行会战斗斗时间为5分钟到180分钟(3个小时)之间。
+Guild_Msg_Battle_Master_Offline	行会会长未连接
+Guild_Msg_Battle_Not_Request_Status	现在的状态下无法申请行会战争。
+Guild_Msg_Battle_Both_Member_Count	参加战斗的行会人员数不同。
+Guild_Msg_Battle_Not_Enough_Member	会员 %d 以上才有可能.
+Guild_Msg_Battle_Not_Enough_Level	会员总级别 %d 才有可能.
+Guild_Msg_Battle_Not_Request_Status2	对方行会无法接受申请。
+Guild_Msg_Battle_Request	申请了行会战争。
+Guild_Msg_Battle_Accept	分钟后开始行会战争 %d 分(s).
+Guild_Msg_Battle_Reject	拒绝了行会战争。
+Guild_Msg_Battle_Reject_By_Other	对方行会拒绝了行会战争。
+Guild_Msg_Battle_Cancel_Passed_Time	在开始 %d 分之前无法取消.
+Guild_Msg_Battle_Cancel_Request	申请取消行会战争。
+Guild_Msg_Battle_Cancel_Reject	拒绝了取消行会战斗斗申请。
+Guild_Msg_Battle_Cancel_Reject_By_Other	拒绝了取消行会战争申请。
+Guild_Msg_Battle_Cancel_Accept	对方行会拒绝了行会战争取消。
+Guild_Msg_Battle_Cannot_Request_GG	行会战争取消了。
+Guild_Msg_Battle_Start	行会战争开始了。
+Guild_Msg_Battle_Win	胜利!
+Guild_Msg_Battle_Draw	平手
+Guild_Msg_Battle_Lose	败北!
+Guild_Msg_Battle_Win_By_GG	弃权胜利
+Guild_Msg_Battle_Lose_By_GG	弃权败北
+Guild_Msg_Battle_Win2	%d-%d 胜利
+Guild_Msg_Battle_Draw2	%d-%d 平手
+Guild_Msg_Battle_Lose2	%d-%d 败北
+Guild_Msg_Battle_Win_By_GG2	弃权,胜利.
+Guild_Msg_Battle_Lose_ByGG2	弃权,败北.
+Guild_Msg_Battle_Not_Usable	无法在行会战争中做.
+Guild_Msg_Battle_Declare	正在准备行会战。
+Guild_Msg_Battle_Result_Win	胜
+Guild_Msg_Battle_Result_Draw	平
+Guild_Msg_Battle_Result_Lose	败
+Guild_Msg_Battle_Result_Ing	进行中
+Guild_Msg_Battle_Result_NotPlay	等待中
+Guild_Msg_Battle_Member_Max	到 %d 号为止，参与行会战.
+Customize_UseLevel	等级
+Customize_PriceMoney	费用
+Customize_PriceSkull	契约石
+Customize_HairStyle	发型
+Customize_FaceStyle	脸型
+Customize_TotalPriceMoney	总消耗费用
+Customize_TotalPriceSkull	总消耗金币
+Customize_BuyPriceFormat	费用 : %d 整形使用券
+Customize_Ticket	整形使用券
+Customize_HairChangeFormat	变为 %s.
+Party_Item_Division_Sequence	按顺序获得。
+Party_Item_Division_Free	自由获取
+Party_Item_Division_Damage	按贡献度获取
+Party_Exp_Division_Damage	贡献度分配
+Party_Exp_Division_Level	按照等级均等分配
+Party_Invite_Failed_Self	不能邀请。
+Party_Invite_Failed_No_Leader	只有队长才能使用。
+Negative_Text_Color	16711680
+Positive_Text_Color	65280
+Option_Party_Off	阻止组队邀请信息。
+Option_Party_On	可以接受组队邀请。
+Option_Trade_Off	阻止交易申请信息。
+Option_Trade_On	可以接受交易申请。
+Option_Guild_Off	阻止行会邀请信息。
+Option_Guild_On	可以接受行会邀请。
+Option_GBattle_Off	阻止行会战争申请信息。
+Option_GBattle_On	可以接受行会战争的申请。
+Option_Battle_Off	阻止接受决斗申请。
+Option_Battle_On	可以得到决斗申请。
+Option_Party_Off_User	%s 现在拒绝组队.
+Option_Trade_Off_User	%s 现在拒绝交易.
+Option_Guild_Off_User	%s 现在拒绝行会邀请.
+Option_GBattle_Off_User	%s 现在拒绝行会战争的状态.
+Option_Battle_Off_User	%s 现在是拒绝决斗状态.
+Option_Aleady_Set	已被适用。
+Option_SkillEffect_Off	无法看到技能释放特效
+Option_SkillEffect_On	允许开放技能释放特效
+Option_OtherSkillEffect_Off	不可以看到其他玩家的技能效果。
+Option_OtherSkillEffect_On	可以看到其他玩家的技能效果。
+Party_Text_Color	4286316493
+Party_Add_Damage	队伍的攻击力得到增强%d。
+Party_Add_Defense	队伍的防御力得到增强%d。
+Party_Add_HPMP	"根据组队成员增加而获得额外经验值,并且上升最大生命值, 最大魔法值 %d ."
+Party_Add_None	"由于与队长的级别之差超过21级,所以无法得到队伍增强效果。"
+Guild_CurrentMaxMember	________只有会员超过20名以上的行会___才能使用.________现行会最多增加人数为%d名.
+Guild_NextMaxMember	___%d名人员上线提高.______费用 : %s金币
+Guild_GuildDetailInfo	行会名 : %s___等级 : %d___会长 :     %s___副会长 : %s___行会人员 : %d/%d______行会战败北宣言 : /gg /败北___行会介绍 : %s___行会状态 : %s
+Guild_GuildMemberInfo	___人物名:%s Lv.%d______ 种族:%s___  职业 : %s
+Guild_GuildLeadMemberInfo	___ 角色名 : %s Lv.%d___ %s______ 种族 : %s___ 职业 : %s
+Guild_Not_Enought_Gheld	缺乏用于增加会员的金币.
+Guild_Not_Enought_Skull	缺乏用于增加会员的契约石.
+Guild_Notice_Info	行会名称:___ %s___行会会长:___ %s___会员:___ %d/%d___目前上线人数:___ %d
+Guild_SelectPageColor	4294963400
+Guild_DeselectPageColor	4286611584
+Guild_System_Message_Color	4294967091
+Guild_Leave_Error_Master	行会会长无法退出行会。
+Guild_No_Exist_Member	%s不是会员。
+Guild_Invalid_Search_ID	错误的角色名，请重新输入
+Guild_List_Battle_Button_Text	行会战斗申请
+Guild_List_Join_Request_Button_Text	加入行会
+Guild_Notice_Detail_NoGuildMember	___可以加入现有的行会或可以建立行会活动。______LV20以上，可以通过行会管理员NPC创建行会
+Guild_Notice_Detail_RemainLeaveTime	退出剩余时间:%d%s
+Guild_No_Exist_Search_Guild	不存在的行会名称。
+Guild_Join_Request_Self	%s申请了加入行会。
+Guild_Member_Join_Request	加入。
+Guild_Member_Leave_Request	退出。
+Guild_Joint_Request_Button_Text	宣布行会联合
+Guild_Joint_Leave_Button_Text	解除联合
+Guild_Hostile_Request_Button_Text	宣布敌对关系
+Guild_Hostile_Leave_Button_Text	申请解除敌对
+Guild_Joint_Disable	无法成为联合行会
+Guild_Joint_Not_Leader	你不是联合行会的行会长
+Guild_Joint_Already_Joint	已经是联合行会
+Guild_Joint_Max	无法再联合行会
+Guild_Joint_Maste_Offline	对方行会会长现在不是上线状态
+Guild_Joint_Not_Enough_Member	行会会员必须要在 %d人以上
+Guild_Joint_Other_Not_Enough_Member	对方的行会会员不够
+Guild_Joint_Wait	在等待对方行会会长的答复
+Guild_Joint_Reject	对方行会会长拒绝了行会的联合
+Guild_Joint_Failure	行会联合失败了
+Guild_Joint_Success	成功的宣布了行会联合
+Guild_Joint_Leave_Success	离开了联合行会
+Guild_Joint_Leave_Other_Guild	%s 行会解除了联合
+Guild_Joint_Destroy	解除了联合
+Guild_Joint_Success2	%s 行会加入了联合
+Guild_Hostile_Disable	无法成为敌对行会
+Guild_Hostile_Already_Hostile	已经是敌对行会
+Guild_Hostile_Max	无法再与其他行会敌对
+Guild_Hostile_Master_Offline	对方行会会长现在不是上线状态
+Guild_Hostile_Not_Enough_Member	行会会员必须要在 %d人以上
+Guild_Hostile_Other_Not_Enough_Member	对方的行会会员不够
+Guild_Hostile_Wait	在等待对方行会会长的答复
+Guild_Hostile_Reject	对方行会会长拒绝了敌对申请
+Guild_Hostile_Failure	宣布成为敌对行会失败
+Guild_Hostile_Success	宣布成为敌对行会
+Guild_Hostile_Leave_Disable	无法解除敌对行会的关系
+Guild_Hostile_Leave_Wait	在等待对方行会会长的答复
+Guild_Hostile_Leave_Reject	对方行会会长拒绝了解除行会敌对
+Guild_Hostile_Leave_Failure	解除敌对关系失败
+Guild_Hostile_Leave_Success	解除了敌对行会的关系
+Guild_Store_Member_Fail	行会人数超过10人，才可以使用行会仓库
+Guild_Destory_Keep_Fail	行会仓库内存有物品道具，无法解散行会
+Time_Unit_Hour	时间
+Time_Unit_Minute	分
+Time_Unit_Second	秒
+Time_Unit_Day	白天
+Time_Unit_Night	夜
+Guild_Leave_Request_Self	会员%s申请了退出行会。
+Guild_Join_Allow_Button_Text	允许加入
+Guild_Leave_Allow_Button_Text	允许退出
+Guild_Rename_Use_Special_Char	不能使用特殊文字
+Guild_Rename_Exist_Guild_ID	此行会名称已存在。请重新输入。
+Guild_Rename_Not_Master	只有行会会长才能更换行会名称。
+Guild_Rename_Imposible_Guild_ID	无法变更行会名称。
+Guild_Rename_Success	行会名称已变更。
+LOTTERYBOX_CONVERSION_DONE	获得 %d %s 打开了 %s.
+LOTTERY_KEY_NOT_USABLE	打开一般包裹,点击宝箱.
+LOTTERYBOX_NEEDS_GOLD_KEY	为了打开金宝箱,需要宝箱的金钥匙.
+LOTTERYBOX_NEEDS_SILVER_KEY	为了打开银宝箱,需要宝箱的银钥匙.
+LOTTERYBOX_NEEDS_BRONZE_KEY	需要一把铜钥匙来打开铜宝物箱
+LOTTERYBOX_NEEDS_PLATINUM_KEY	敲贰萍逞 焊拱惑磊甫 凯扁 困秦辑绰 焊拱惑磊狼 敲贰萍逞 凯艰啊 鞘夸钦聪促.
+CannotRideWhileCombat	战斗状态下无法使用坐骑
+Guild_CanNot_Increase_MaxMember	________无法再增加___会员。
+SummonsPropensityAttack	攻击型
+SummonsPropensityDefense	防御型
+SummonsPropensityShadow	影子型
+TameFailureMaxCount	再也无法变换为我军。
+TameFailureInvalidTarget	无法变换为我军。
+TameFailureAlreadyTaming	无法变换为我军的状态。
+TameFailureMiss	变换我军失败。
+FixedFailureMaxCount	无法再使用。
+SummonsFailureMaxCount	无法再反还。
+TransparentFailureForCombat	战斗中不能使用隐身技能。
+REMIT_MSG_DESC	"在为自己的过错而苦恼吗。无法挽回过去,但由精灵的恩典,还能得到机会。请出示赦免证。以精灵的名义赦免您。"
+REMIT_MSG_CUR_PO	PK值
+REMIT_MSG_RM_PO	可以减免的PK值：%d
+REMIT_MSG_IND_CNT	赦免证: %d
+REMIT_MSG_NOT_TP	"在PK值第1等级(得分40)以上,状态2个时辰以下时,不能减免PK值。"
+REMIT_MSG_CNF_IND	要用 %d个赦免证减免PK值 %d分吗?
+REMIT_MSG_SUCCESS	消灭了PK值 %d分。
+REMIT_MSG_NEED_INDUL	需要%s赦免证。
+FreeMurdererLv1	解除PK值第1等级。将不会受到警卫的攻击。
+FreeMurdererLv2	解除PK值第2等级。可以跟杂货商，兵器商人，铁匠NPC交易。
+FreeMurdererLv3	解除PK值第3等级。死亡时损失的经验值将恢复正常。
+BecomeMurdererLv1	PK值第1等级。会受到警卫的攻击。2个小时之后才可以消灭PK值。
+BecomeMurdererLv2	PK值第2等级。无法跟杂货商，兵器商人，铁匠NPC交易。120分钟之内无法得到赦免。
+BecomeMurdererLv3	PK值第3等级。死亡时会追加损失１0%的经验值。120分钟之内无法得到赦免。
+CharacterPenalty_CantPT	"从PK值第2等级起,无法与其他玩家交易。"
+CharacterPenalty_CantCharCust	"从PK值第3等级起,无法整形。"
+CharacterPenalty_CantNPC	"从PK值第2等级起,无法使用商人的购买/贩卖功能。"
+CharacterPenalty_CantAuction	"从PK值第3等级起,无法利用物品交易所买卖道具。"
+CharacterPenalty_CantConvert	"从PK值第2等级起,无法通过铁匠来改造商品。"
+CharacterPenalty_CantLearnSkill	恶党3阶段无法学习技能。
+CharacterPenalty_CantRide	恶党2阶段无法使用坐骑。
+CharacterPenalty_CantUsePortal	恶党3阶段无法使用传送点。
+CharacterPenalty_ExpLose	
+CharacterPenalty_CantAttack	
+MurdererGetPoint	得到了PK值(%d)分
+FreeFirstAttacker	解除惩罚时间。
+MutationFailureInvalidTarget	是无法变为创造物的目标。
+Party_Murderer_Error_Color	4294940928
+Party_Murderer_Error_Self	在PK值状态下无法组队。
+Party_Murderer_Error_Target	%s是PK值第1等级。无法邀请组队。
+Party_Murderer_Error_Leave	属于PK值第1等级。自动退出队伍
+GuildBattle_1	5分
+GuildBattle_2	60分
+GuildBattle_3	120分
+GuildBattle_4	180分
+GuildBattle_Time_1	5
+GuildBattle_Time_2	60
+GuildBattle_Time_3	120
+GuildBattle_Time_4	180
+GuildBattleMember_NotEraseMaster	不能删除行会管理员。
+GuildBattleMember_LackMember	参加行会战的人员不足。
+GuildBattleMember_MemberSelect	请选拔%d名。
+GuildBattleOffer_NotEnough	在线行会人员数少。
+GuildBattleMode_Point	积分赛
+GuildBattleMode_KnockoutPoint	淘汰赛
+GuildBattleMode_TotalSurvival	生存(精锐)
+GuildBattleMode_PrivateSurvival	生存(个人)
+GuildBattleMode_ChiefDeath	淘汰赛
+GuildBattleResult_VictoryPoint	胜利点
+GuildBattleResult_TimePoint	时间积分
+GuildBattleResult_Point	技能点
+GuildBattleResult_Kill/Dead	KO胜/KO败
+KeepCash	所有点券
+CCash	W Coin(c)
+PCash	W Coin(p)
+Unit	个
+UseCash	使用的点券
+BuyResult	结算后余额
+CashChargeURL	http://www.webzen.com
+NotCommitOnDead	在死亡状态下不能购买坎特拉商店的道具。
+SelectBuyMethod	Would you like to purchase?
+CashInven_ItemDetailInfo	%s
+CashInven_ItemDetailInfoDay	剩余使用时间:%d日。%d时间
+CashInven_ItemDetailInfoHour	剩余使用时间:%d时间%d分
+CashInven_ItemDetailInfoMinute	剩余使用时间:%d分
+CashInven_ItemDetailInfoSecond	剩余使用时间:%d秒
+CashInven_ItemDetailInfoRealTime	时间:%s
+CashInven_ItemUse	使用
+CashInven_ItemReUse	再使用
+CashInven_ItemNoUse	可以停止
+CashInven_ItemWait	可以等待
+CashInven_ItemNoUseYet	未使用
+CashInven_ItemUsing	使用中
+CashInven_ItemHolding	使用等待
+CashInven_ItemDetailInfo_Count	现持数:%d个
+CashInven_ItemPause	使用停止
+CashInven_ItemRemainCount	剩余数:%d个
+BuddyList_Select_None	请在好友列表中选择对象。
+BanList_Select_None	请在拒绝列表中选择对象。
+BuddyList_Add_User	%s登陆到好友(黑名单)列表。
+BuddyList_Remove_User	将%s从好友(黑名单)目录中删除。
+BuddyList_Already_Add	好友(拒绝)列表中已存在的人物。
+BuddyList_Invite_Event_Send	向%s申请了组队邀请。
+BanList_TradeOption_Enable	阻止与%s的来往。
+BanList_TradeOption_Disable	取消阻止与%s的来往。
+BanList_WhisperOption_Enable	阻止与%s的悄悄话
+BanList_WhisperOption_Disable	取消阻止与%s的悄悄话
+BanList_InviteOption_Enable	阻止与%s的组队/行会邀请。
+BanList_InviteOption_Disable	取消与%s的组队/行会邀请。
+Guild_Msg_Battle_Adjust_Min_Duration	行会战争自动设定为5分钟。
+Guild_Msg_Battle_Adjust_Max_Duration	行会战争自动设定为180分钟。
+Channel_Need_Password	请设定密码
+Channel_Join_Message	%s入场
+Channel_Leave_Message	%s退场
+Channel_Create_Message	[%s]开设了对话栏
+CASH_ITEM_STOP_USING_ITEM	%s商品使用停止了。
+CASH_ITEM_END_USING_ITEM	%s商品的效果消失了。
+CASH_ITEM_CANNOT_UNUSE_ITEM	现金商品无法停止使用。
+CASH_ITEM_SAME_KIND_ALREADY_IN_USE	相同功能的商品正使用中。
+CASH_ITEM_PAUSE_ITEM	%s商品暂停。
+CASH_ITEM_CANNOT_UNUSE_STATUS	不能停止使用现金道具。
+MAIL_LETTER_COUNT	可以使用的信纸%d
+MAIL_CLOSE_CONFIRM	打算取消吗？
+MAIL_WRITE_SUCCESS	送信成功。
+MAIL_WRITE_FAIL	送信失败。
+MAIL_ITEM_SAVED	保存了邮寄的道具
+MAIL_WRITE_DESC	请拖曳要附上的道具。___剩下 %d张信纸。
+WARN_MESSAGE_1	 
+WARN_MESSAGE_2	 
+WC_ARRANGE	你要悬赏通缉 %s 玩家吗？
+WC_ARRANGE2	%s 请写上你要悬赏的金额
+WC_ARRANGE3	通缉 %s 玩家
+WC_CANCELED	取消了悬赏通缉
+WC_SUCCEEDED	以(%I64d)的金额悬赏通缉了(%s)玩家。
+WC_NOT_ENOUGH_BASE	因为基本悬赏金缺少(%I64d)金币，所以无法悬赏通缉。
+WC_UNDERBASE	悬赏金至少要在 (%I64d) 金币以上。
+WC_NOT_ENOUGH_MONEY	持有金币不足
+WC_ALREADY_ARRANGED	已经悬赏通缉了。
+WC_RANK_TOOLTIP1	目前悬赏通缉 第%d名
+WC_RANK_TOOLTIP2	悬赏金总额 %I64d
+WC_KILL	抓到了悬赏通缉犯 (%s)。获得了悬赏金 (%I64d)金币。
+WC_DEAD	在通缉的状态下，被 (%s) 玩家杀死了。损失了 (%I64d) 经验值。
+SiegeWarSetCastleOwner	%s行会的行会会长%s成为%s城主。
+SiegeWarMainText	我是[战灵]%s.目前您所在的地方是 %s 城.这座城堡的城主是 %s行会的行会会长 %s.
+SiegeWarPrefixNPCName	[战灵]
+SiegeWarDate	攻城战时间
+SiegeWarDateYear	年
+SiegeWarDateMonth	月
+SiegeWarDateDay	日
+SiegeWarDateHour	时
+SiegeWarDatePM	下午
+SiegeWarComplete	攻城结束
+SiegeWarReserve	攻城预计时间
+SiegeWarSetTimeHelp	攻城战结束后72小时内，城主需要设定下次攻城战的时间
+SiegeWarRemainTime	剩余时间
+SiegeWarDefenseGuildHelp	守方行会申请条件___行会创建时间超过14天___拥有30名以上行会成员
+SiegeWarNotSelectedDefenseGuild	未指定守城行会
+SiegeWarDefenseGuild	守城的行会
+SiegeWarCatapultDesc	这是可以攻击外城门和防御塔的投石器。装入炮弹之后才能使用投石器。投石器有%s次的修理机会，修理费用是%s金币。 修理时间需要 %s分种。
+SiegeWarAtkResTowerDesc	正在等候回复
+SiegeWarStartCarving	开始刻印式
+SiegeWarCancelCarving	取消了刻印式
+SiegeWarEndCarving	完成了刻印式
+SiegeWarStatusStart	%s 攻城开始
+SiegeWarStatusRemainTimeToStart	%s 攻城还剩下 %s
+SiegeWarStatusRemainTimeToTerminate	%s 以后 %s 攻城结束
+SiegeWarStatusDestroyObject	%s城 %s破坏
+SiegeWarStatusReleaseThrone	%s城 解除了封印圣座的封印
+SiegeWarStatusActiveArchonLeftEye	%s城 打开了左边的霸王之瞳
+SiegeWarStatusActiveArchonRightEye	%s城 打开了右边的霸王之瞳
+SiegeWarStatusOpenAllEyes	%s城 打开了所有的霸王之瞳
+SiegeWarStatusFailedActiveArchonEye	%s城 霸王之瞳关闭了
+SiegeWarStatusStartCarveGuild	%s城 %s 行会 开始刻印
+SiegeWarStatusCancelCarveGuild	%s城 %s 行会 取消刻印
+SiegeWarStatusNewCarveGuild	%s城 %s 行会 刻印结束
+SiegeWarStatusStopBattleUntilEnd	攻城战开始后，将自动停止已开启的行会战.
+SiegeWarStatusTerminate	%s 攻城结束
+SiegeWarStatusActiveLeftAttackResTower	%s城 左边的攻城复活塔 启动
+SiegeWarStatusActiveRightAttackResTower	%s城 右边的攻城复活塔 启动
+SiegeWarStatusDisableLeftAttackResTower	%s城 左边的攻城复活塔 关闭
+SiegeWarStatusDisableRightAttackResTower	%s城 左边的攻城复活塔 关闭
+SiegeWarStatusReachedLimitation	The number of Siege applicants is reached the limitation.
+SiegeWarObjectGuardTower	防御塔
+SiegeWarObjectInnerGate	内城门
+SiegeWarObjectOuterGate	外城门
+SiegeWarObjectLiftTower	生命塔
+SiegeWarObjectDefenseResTower	守城复活塔
+SiegeWarObjectAttackResTower	攻城复活塔
+SiegeWarObjectCatapult	投石器
+SiegeWarMsgStartTime	后，攻城战将开启
+SiegeWarMsgEndTime	后，攻城战将结束
+SiegeWarMsgAlreadyUse	另一位玩家正在使用中.
+SiegeWarMsgAlreadyRepair	另一位玩家正常修理中.
+SiegeWarMsgOnlyGuildMaster	只有行会老大才能进行使用
+SiegeWarMsgStartRepair	%s城 %s 攻城 %s 开始修复
+SiegeWarMsgEndRepair	%s城 %s 攻城 %s 修复完毕
+SiegeWarMsgLeft	左方
+SiegeWarMsgRight	右方
+SiegeWarMsgCatapult	投石器
+SiegeWarMsgAtkResTower	复活塔
+SiegeWarAlreadyActive	已激活成功
+SiegeWarNotStarted	攻城战开启前
+HumanKnight	人类骑士
+HumanArcher	人类弓箭手
+HumanWizard	人类法师
+OrcBerserker	兽人狂战士
+OrcArcher	兽人猎人
+OrcSorcerer	兽人术士
+MElfArcher	月精灵游侠
+MElfWizard	月精灵召唤使
+TAX_INTRO	我是管家 [ %s ]
+TAX_STEWARD_CAPTION	管家 %s
+TAX_MODIFY_CAPTION	调整税金 - %s
+TAX_VIEW_CAPTION	确认税金内容 - %s
+TAX_MODIFY_CON_REG	[ %s ] 税率: %3d ___
+TAX_MODIFY_CON_QUE	确定税率如下吗？
+TAX_MODIFY_SUCCESS	税率调整完成。从现在开始适用调整后的税金。
+TAX_MODIFY_F_NOT_TIME	现在无法调整
+TAX_MODIFY_F_EX_RANGE	超过了(0 - 50)范围
+LOGIN_WAITING	正在等候答复
+LOGIN_WAITING_FAILE	连接失败
+LoginCompenConfirm	要发奖给 %s?
+LoginCompenCancel	要取消对 %s 发奖?
+LoginCompenCapPay	发奖
+LoginCompenCapCancel	取消发奖
+LoginAccountBlocked	您的账号只能使用到%s。如果出现其他问题，请联系客服或者登陆霸王官网进行查询。
+LoginCompenItemPaid	已提供 (%s)物品 : (%d) 个
+GWARE_CAPTION	行会仓库 - %s
+GWARE_NOT_ENOUGH_MONEY	缺乏升级仓库所需要的金币
+GWARE_EXPAND_CONFIRM	您确定要进行扩充么？(费用 %I64d金币)
+CannotUseByStatus	处于无法激活的状态
+CannotUseByReuseInterval	冷却时间恢复中，暂时无法使用.
+JumpItemUsed	%s 物品已被使用.
+CharismaGetPoint	你 (%d) 获得了气质点数.
+CharismaLosePoint	厩寸 %d窜拌 惑怕俊辑 蜡历甫 切混沁扁 锭巩俊 墨府胶付 器牢飘啊 %d 皑家钦聪促.
+GAMBLE_SUCCESS	已获得该物品 %s.
+GAMBLE_FULL_INVEN	包裹已满。
+GAMBLE_NA_RACE	只有相应的种族才能进行使用。
+GAMBLE_NA_CLASS	只有相应的职业才能进行使用。
+GAMBLE_NE_LEVEL	只有相应的等级才能进行使用。
+GAMBLE_NE_POINT	声望不足。
+GAMBLE_CONFIRM	您确定兑换该物品么？
+Item_Not_Socket_Initializable	无法初始化凹槽.
+Item_Socket_Init_Confirm	是否要将道具的凹槽进行初始化?
+LoginCantDelete1Day	创建角色后在24小时以内不能删除。
+PartyPortalError_DeadMember	"队员 '%s'已死亡,无法移动."
+PartyPortalError_InSecretDungeon	"队员 '%s'在秘密副本,无法移动."
+PartyPortalError_InSiegeWar	队员 '%s'还未达到进入该地图的等级.
+PartyPortalError_LackOfLevel	队员 '%s'还未达到进入该地图的等级.
+GoCommand_LackOfLevel	 未达到进入该地图的等级.
+CannotUseWangbokScroll	 该地区无法使用往返卷轴.
+BattleNotUse	战斗中无法使用.
+DestoryUseItem	使用中的道具无法删除.
+TradeUseItem	使用中的道具无法交易.
+MailBoxItem_NotUse	附加在信件中的道具无法使用.
+MailBoxItem_SaveConfirm	附加的道具是否储存？
+GuildAppointConfirm_Message	%s 行会的 [%s] 任命了 %s 行会的 %s 是否接受??
+GuildSuccessionConfirm_Message	%s 行会的 [%s] 邀请了 %s 进行行会职位升级. 是否接受?
+GuildMemberRankUpdate_Message	%s 任命为 %s 为 %s 行会的.
+GuildMemberAppointCancelConfirm_Message	是否将 %s 行会的 [%s] 进行开除 %s?
+SERVERISFULL	服務器已饱和状态目前无法迈入
+DestoryCashItem	是否删除现金道具?
+AutoPickGroundItemON	自动捡取ON
+AutoPickGroundItemOFF	自动捡取OFF
+CannotTradeCashItem	Cashitem is not in the mail transaction and personal transaction.
+CashItem_PurchasedByPPCard	You can trade this item to other.
+CashItem_PurchaseByPPCardOnly	This Item can purchase for PPCard only.
+IsEvolutionNotUseInitSkillItem	此道具不可以在进化状态下使用。
+TextFormat_CharacterNameWithTID	角色名称: %s (TID: %d)
+TextFormat_CharacterName	角色名称: %s
+TextFormat_CharacterLevel	角色等级: %d
+TextFormat_CharacterExp	角色经验: %I64d
+TextFormat_CharacterRace	种族: %s
+TextFormat_CharacterClass	角色: %s
+Tooltip_Time	结束时间
+Tooltip_CompleteTime	%d/%d/%d %d:%d
+Tooltip_DurationTime	约 %d 分钟后结束
+YouHaveMail	有未读的邮件，请查看邮箱。
+ConfirmSetTargetTitle	是否设定为获得目标？
+CannotRunMoreTitle	不能继续设定获得目标，请删除已有的获得目标。
+CannotTryMoreTitle	称号已满，若要习得新的称号，请删除已有的称号。
+TitleErrorMsg_RequireLevel	等级不符，不能设定获得目标。
+TitleErrorMsg_RequireGuildMaster	只有行会会长才能设定获得目标。
+TitleErrorMsg_RequireArchlord	只有霸王才能设定获得目标。
+TitleErrorMsg_RequireClassType	职业不符，不能设定获得目标。
+TitleErrorMsg_RequireCon	体力数值不足，不能设定获得目标。
+TitleErrorMsg_RequireStr	力量数值不足，不能设定获得目标。
+TitleErrorMsg_RequireInt	知识数值不足，不能设定获得目标。
+TitleErrorMsg_RequireDex	敏捷数值不足，不能设定获得目标。
+TitleErrorMsg_RequireWis	智慧数值不足，不能设定获得目标。
+TitleErrorMsg_RequireCharisma	魅力不足，不能设定获得目标。
+TitleErrorMsg_RequireGheld	金币不足，不能设定获得目标。
+TitleErrorMsg_RequireCash	现金不足，不能设定获得目标。
+TitleErrorMsg_RequireItem	没有所需要的道具，因此不能设定获得目标。
+TitleErrorMsg_RequireTitle	没有获得上一个称号，因此不能设定获得条件。
+TitleErrorMsg_NotCompletedYet	不满足完成条件，因此不可以获得称号。
+TitleErrorMsg_CannotExChangeTitleIn2Hour	称号可以每隔2个小时设定。最后设定的时间: %02d (月) %02d (日) %02d (时) %02d (分)
+ConfirmActivateTitle	是否佩戴选择的称号？
+ConfirmDeActivateTitle	是否解除选择的称号？
+ConfirmDeleteTitle	是否删除选择的称号？（删除的称号可以通过再修行重新习得。）
+ConfirmSurrenderTitle	是否放弃选择的获得目标？（放弃的称号可以在称号NPC处重新设定。）
+NotifyGetNewTitle	获得 %s.
+TitleBtnText_SetTarget	设定为获得目标
+TitleBtnText_DeleteTitle	删除称号
+TitleBtnText_Surrender	放弃
+TitleBtnText_ActivateTitle	镶嵌
+TitleBtnText_DeActivateTitle	解除佩戴
+NotActivateRequireTitle	没有佩戴相应称号，因此不可以做料理。
+Skill_Buy_Confirm_Message	是否学习[ %s ]技能？
+Skill_Upgrade_Confirm_Message	是否升级[ %s ]技能？
+Skill_Init_Confirm_Message	是否初始化[ %s ]技能？
+UiMsg_PhysicalDamage	物理攻击力
+UiMsg_HeroicDamage	英勇攻击力
+UiMsg_RateAttack	攻击率
+UiMsg_RateHit	追加命中率
+UiMsg_DurationCastSkill	技能施展时间
+UiMsg_DurationSkillCoolTime	技能冷却时间
+UiMsg_SpeedMove	移动速度
+UiMsg_SpeedAttack	攻击速度
+UiMsg_RateCritical	致命成功率
+UiMsg_CriticalDamage	致命攻击力
+UiMsg_IgnoreTargetRegistance	忽略法抗
+UiMsg_IgnoreTargetDefense	忽略防御
+UiMsg_RangeAttack	射程距离
+UiMsg_IgnoreTargetPhysicalRes	忽略物理抵抗
+UiMsg_IgnoreTargetBlock	忽略格挡
+UiMsg_IgnoreTargetSkillBlock	忽略技能格挡
+UiMsg_IgnoreTargetMeleeDodge	忽略近战回避率
+UiMsg_IgnoreTargetRangeDodge	忽略远程回避率
+UiMsg_IgnoreTargetCriticalRes	忽略爆击抵抗
+UiMsg_IgnoreTargetStunRes	忽略眩晕抗性
+UiMsg_PhysicalDefense	物理防御力
+UiMsg_HeroicDefense	英勇防御力
+UiMsg_DefenseRate	防御率
+UiMsg_PhysicalRegistance	物理抵抗力
+UiMsg_BlockRate	格挡率
+UiMsg_SkillBlockRate	技能格挡率
+UiMsg_EvadeRate	近战回避率
+UiMsg_DodgeRate	远距离回避率
+UiMsg_CriticalRegistance	致命抵抗力
+UiMsg_StunRegistance	抗晕
+UiMsg_ReflectDamageRate	减伤几率
+UiMsg_RefectDamage	减伤量.
+UiMsg_HeroicMeleeRegistance	近英勇抵抗
+UiMsg_HeroicMissileRegistance	远英勇抵抗
+UiMsg_HeroicMagicRegistance	魔法英勇抵抗
+UiMsg_MagicDamage	魔法攻击力
+UiMsg_MagicRegistance	魔法抵抗力
+UiMsg_FireDamage	火攻击力
+UiMsg_FireRegistance	火抵抗力
+UiMsg_AirDamage	空气攻击力
+UiMsg_AirRegistance	空气抵抗力
+UiMsg_WaterDamage	水攻击力
+UiMsg_WaterRegistance	水抵抗力
+UiMsg_EarthDamage	地攻击力
+UiMsg_EarthRegistance	地抵抗力
+UiMsg_IceDamage	冰攻击力
+UiMsg_IceRegistance	冰抵抗力
+UiMsg_ThunderDamage	闪电攻击力
+UiMsg_ThunderRegistance	闪电抵抗力
+UiMsg_PoisonDamage	毒攻击力
+UiMsg_PoisonRegistance	毒抵抗力
+UiMsg_PVP_RemainTimeAttacker	惩罚持续时间
+UiMsg_PVP_MurdererPoint	PK值
+UiMsg_PVP_RemainTimeRemission	免罪时间
+UiMsg_PVP_MurdererLevel	恶人阶段
+UiMsg_PVP_Total_Win	PVP胜利
+UiMsg_PVP_Total_Lose	PVP失败
+UiMsg_PVP_Human_Win	vs人类胜利
+UiMsg_PVP_Human_Lose	vs人类失败
+UiMsg_PVP_Orc_Win	vs兽人胜利
+UiMsg_PVP_Orc_Lose	vs兽人失败
+UiMsg_PVP_MoonElf_Win	vs月精灵胜利
+UiMsg_PVP_MoonElf_Lose	vs月精灵失败
+UiMsg_PVP_Scion_Win	vs龙之后裔胜利
+UiMsg_PVP_Scion_Lose	vs龙之后裔失败
+RequireTotalSkillPoint	总技能 %d 点
+RequireSkillPoint	%s 技能 %d 点
+RequireTotalHeroicSkillPoint	需要总英勇技能: %d. 点
+CannotNPCTradeQuestItem	任务道具不可以交易。
+CannotAuctionInPrivateTrade	玩家间的交易不可以使用交易所。
+StaticText_Exit	EXIT
+StaticText_Need	需要
+AddTextFilter	/addtextfilter
+MentorRequestConfirm	要与 [%s] 成为师徒关系吗?
+MentorDeleteConfirm	删除好友 [%s] 吗?
+MentorRequestAccept	[%s] 和 [%s] 成为了好友.
+MentorDelete	结束了好友关系 [%s] 和 [%s].
+MentorNotInviteBuddy	您的角色处于可以邀请好友的状态。详细信息请查看网页介绍。
+MentorInvalidProcess	错误邀请.
+TextFormat_CashItemCount	霸王道具 %d / %d
+ConfirmMsg_BuyNPCTradeItemMurderer	确认购买吗？___恶党1阶段以上购买需要支付2倍以上的价格（%I64d金币）进行购买。
+ConfirmMsg_BuyNPCTradeItemNormal	打算购买吗？
+Alert_NPCTrade_MurdererRejectBuyItem	恶党2阶段以上无法购买这个道具。
+Alert_CannotUseContents_ByMurderer	恶党2阶段以上无法使用这个功能。
+JumpingPromotion	生成高级角色吗？
+StaticText_Buy	购买
+StaticText_Page	页
+StaticText_Exit	Exit
+WebzenShop_BuyResult_Success	收费道具购买完成。
+WebzenShop_BuyResult_DBAccessFailed	DB接入失败。
+WebzenShop_BuyResult_DBError	DB处理中发生错误。
+WebzenShop_BuyResult_NotEnoughCash	点券余额不足。
+WebzenShop_BuyResult_PermissionDenied	没有购买权限。
+WebzenShop_BuyResult_NoRemainProduct	该道具没有库存无法购买。
+WebzenShop_BuyResult_SalesOutofDate	该道具现在不在贩卖时间。
+WebzenShop_BuyResult_ShopIsNotOpened	现在无法购买道具。
+WebzenShop_BuyResult_CannotBuyEventItem	活动道具无法购买。
+WebzenShop_BuyResult_CannotBuyMoreEventItem	超过购买次数，活动道具无法购买。
+WebzenShop_BuyResult_FailedByTooFast	连续购买后必须等待一定时间才能继续购买。
+WebzenShop_BuyResult_UnKnownError	发生未定义的错误。错误编号 = %d
+WebzenCashItemBox_UseResult_Success	现在开始使用选择的道具。请到现金包裹确认。
+WebzenCashItemBox_UseResult_NotUsableItem	选择的道具是无法使用的道具。
+WebzenCashItemBox_UseResult_EnableOnlyPCBang	网吧才能使用的道具。
+MidnightShutdown_Left_Min	妓促款力 矫青栏肺 牢窍咯 %d盒 饶, 父 16技 固父狼 绊按篮 立加捞 辆丰邓聪促. 救傈茄 镑俊辑 立加阑 辆丰 矫难林矫扁 官而聪促.
+MidnightShutdown	妓促款力 矫青栏肺 牢窍咯 父 16技 固父狼 绊按篮 立加捞 力茄 邓聪促.(AM 12~AM 6)
+UIMSG_DEATHPANELTY	村庄复活后经验值减少 %I64d。
+WAR_GUILD	战争行会
+FRIENDSHIP_GUILD	同盟行会
+Item_Not_Sell	无法卖出的道具
+Item_Not_Trade	无法交易的道具
+Shrine_Join_Question	[%s]神殿开启。是否参加？
+Shrine_Ready_to_Start	[%s]神殿%d分后开启。是否参加？
+Shrine_Ready_to_Start_Msg	[%s]神殿%d分后开启。
+Shrine_Imprint_Range	不在刻印距离内。
+Shrine_OtherPlayer_Imprint	其他玩家刻印中。
+Shrine_OtherPlayer_Occupy	其他玩家占领中。
+Shrine_Imprint_Myself	刻印中。
+Shrine_Occupy_Myself	占领中。
+Shrine_Close	神殿开启。
+Shrine_Gauge	[%s]族的[%s]刻印 %s 中...(%d/%d)
+Shrine_Status_Open	开启
+Shrine_Status_Imprint	刻印
+Shrine_Status_Occupy	占领
+Shrine_Status_Close	结束
+Shrine_Move_Button_Click	点击按钮进行移动
+Shrine_Open_Time	%d时开启
+HaveToBuyChargingBag	该功能在购买大型背包或者小型背包后才能使用
+Position_NameInput_Message	可以输入留言。
+UiMsg_WarInfo_Min	分
+Buy_Price	购买价格
+Shrine_Coin	神殿货币
+Charisma_Point	声望点数
+ArchlordBattleMsgStartTime	稍后开始大霸王争夺战
+Shrine_Resurrection_Delay	你必须等待 %d 秒后复活.
+ShrineLevelLimit	没有到达进入神殿的等级
+ShrinePlayerCountLimit	允许进入神殿区域的人数已达最大。请参加下一次的神殿战斗。
+QuestDontHave	<Hffff8080>没有可以进行的任务。
+QuestSelectItem	<Hffff8080>请选择道具奖励。
+PartyLeaderAccept	<Hffff8080>队长可以接受任务。
+PartyLeaderShare	<Hffff8080>队长可以共享任务。
+NotShareQuest	<Hffff8080>任务无法共享。
+PartyJoinShare	<Hffff8080>队伍可以共享。
+JournalMaxCount	<Hffff8080>只能登记7个任务。
+QuestItemFullInventory	<Hffff8080>背包空间不足。
+EscapeCoolTimeLimit	脱离指令每隔1小时可以使用
+EscapeStateLimit	脱离指令无法在战斗中和移动中使用
+RealNameAuthFail	实名资料不全需要补填
+CannotLeveGuildInSiegewarArea	攻城区域中行会成员无法退出行会.

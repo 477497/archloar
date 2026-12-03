@@ -1,0 +1,5 @@
+LevelDiff	Normal	Battle	KillCount
+11	15	25	4
+5	10	20	3
+-5	5	15	2
+-11	3	10	1

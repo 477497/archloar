@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="ks_c_5601-1987"?>
+
+
+<!-- 수락 및 완료 창 퀘스트 이름 색깔	-->
+<Accept>
+	<NEW		R=255		G=255		B=0	/>
+	<ING		R=255		G=255	B=255		/>
+	<COMPLETE	R=127	G=127		B=127		/>
+</Accept>
+
+<!-- 통합 UI 퀘스트 이름 색깔	-->
+<!-- Interval은 퀘스트와 캐릭터의 레벨 차이값이 들어가며 	-->
+<!-- 가장 근접한 값으로 처리가 된다							-->
+<Main>
+	<Color	Interval=1		R=255	G=255	B=255	/>
+	<Color	Interval=0		R=255	G=255	B=0	/>
+	<Color	Interval=-1	R=255	G=192	B=0	/>
+	<Color	Interval=-2	R=255	G=0	B=0	/>
+	
+	<EPICSCENARIO			R=128 G=255 B=128	/>
+	<MISSIONSCENARIO		R=255	G=192	B=0	/>
+	<AREA					R=128	G=255	B=128	/>
+</Main>
+
+<!-- 저널창 퀘스트 이름 색깔	-->
+<Journal>
+	<Mission 	R=255 G=192	B=0 	/>
+	<Epic		R=128 G=255 B=128		/>
+</Journal>

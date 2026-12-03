@@ -1,0 +1,5 @@
+<MentorConstrict>
+	<MaxMenteeNumber>3</MaxMenteeNumber>
+	<LimitMentorLevel>60</LimitMentorLevel>
+	<LimitMenteeLevel>3</LimitMenteeLevel>
+</MentorConstrict>

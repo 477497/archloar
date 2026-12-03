@@ -1,0 +1,345 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<CharacterPropertyTabs>
+  <TabButton PropertyType="1" ControlName="Button_SelectProperty_1" ButtonText="공격력" />
+  <TabButton PropertyType="2" ControlName="Button_SelectProperty_2" ButtonText="방어력" />
+  <TabButton PropertyType="3" ControlName="Button_SelectProperty_3" ButtonText="속성" />
+  <TabButton PropertyType="4" ControlName="Button_SelectProperty_4" ButtonText="PK정보" />
+  <TabButton PropertyType="5" ControlName="Button_SelectProperty_5" ButtonText="PvP" />
+</CharacterPropertyTabs>
+<CharacterPropertyView>
+  <CharacterPropertyAttack>
+    <Property Type="물리공격력" NameControl="Edit_ValueName_01" ValueControl="Edit_Value_01">
+      <PropertyName String="UiMsg_PhysicalDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PhysicalDamage" Script="" />
+    </Property>
+    <Property Type="히로익공격력" NameControl="Edit_ValueName_02" ValueControl="Edit_Value_02">
+      <PropertyName String="UiMsg_HeroicDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_HeroicDamage" Script="" />
+    </Property>
+    <Property Type="공격률" NameControl="Edit_ValueName_03" ValueControl="Edit_Value_03">
+      <PropertyName String="UiMsg_RateAttack" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_RateAttack" Script="" />
+    </Property>
+    <Property Type="추가명중률" NameControl="Edit_ValueName_04" ValueControl="Edit_Value_04">
+      <PropertyName String="UiMsg_RateHit" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_RateHit" Script="" />
+    </Property>
+    <Property Type="스킬시전시간" NameControl="Edit_ValueName_05" ValueControl="Edit_Value_05">
+      <PropertyName String="UiMsg_DurationCastSkill" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_DurationCastSkill" Script="" />
+    </Property>
+    <Property Type="스킬대기시간" NameControl="Edit_ValueName_06" ValueControl="Edit_Value_06">
+      <PropertyName String="UiMsg_DurationSkillCoolTime" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_DurationSkillCoolTime" Script="" />
+    </Property>
+    <Property Type="이동속도" NameControl="Edit_ValueName_07" ValueControl="Edit_Value_07">
+      <PropertyName String="UiMsg_SpeedMove" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_SpeedMove" Script="" />
+    </Property>
+    <Property Type="공격속도" NameControl="Edit_ValueName_08" ValueControl="Edit_Value_08">
+      <PropertyName String="UiMsg_SpeedAttack" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_SpeedAttack" Script="" />
+    </Property>
+    <Property Type="크리티컬성공률" NameControl="Edit_ValueName_09" ValueControl="Edit_Value_09">
+      <PropertyName String="UiMsg_RateCritical" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_RateCritical" Script="" />
+    </Property>
+    <Property Type="크리티컬공격력" NameControl="Edit_ValueName_10" ValueControl="Edit_Value_10">
+      <PropertyName String="UiMsg_CriticalDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_CriticalDamage" Script="" />
+    </Property>
+    <Property Type="속성저항무시" NameControl="Edit_ValueName_11" ValueControl="Edit_Value_11">
+      <PropertyName String="UiMsg_IgnoreTargetRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IgnoreTargetRegistance" Script="" />
+    </Property>
+    <Property Type="물리방어무시" NameControl="Edit_ValueName_12" ValueControl="Edit_Value_12">
+      <PropertyName String="UiMsg_IgnoreTargetDefense" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IgnoreTargetDefense" Script="" />
+    </Property>
+    <Property Type="사정거리" NameControl="Edit_ValueName_13" ValueControl="Edit_Value_13">
+      <PropertyName String="UiMsg_RangeAttack" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_AttackRange" Script="" />
+    </Property>
+    <Property Type="물리저항력무시" NameControl="Edit_ValueName_14" ValueControl="Edit_Value_14">
+      <PropertyName String="UiMsg_IgnoreTargetPhysicalRes" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IgnoreTargetPhysicalRes" Script="" />
+    </Property>
+    <Property Type="블럭율무시" NameControl="Edit_ValueName_15" ValueControl="Edit_Value_15">
+      <PropertyName String="UiMsg_IgnoreTargetBlock" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IgnoreTargetBlock" Script="" />
+    </Property>
+    <Property Type="스킬블럭율무시" NameControl="Edit_ValueName_16" ValueControl="Edit_Value_16">
+      <PropertyName String="UiMsg_IgnoreTargetSkillBlock" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IgnoreTargetSkillBlock" Script="" />
+    </Property>
+    <Property Type="근거리회피무시" NameControl="Edit_ValueName_17" ValueControl="Edit_Value_17">
+      <PropertyName String="UiMsg_IgnoreTargetMeleeDodge" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IgnoreTargetMeleeDodge" Script="" />
+    </Property>
+    <Property Type="원거리회피무시" NameControl="Edit_ValueName_18" ValueControl="Edit_Value_18">
+      <PropertyName String="UiMsg_IgnoreTargetRangeDodge" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IgnoreTargetRangeDodge" Script="" />
+    </Property>
+    <Property Type="크리저항력무시" NameControl="Edit_ValueName_19" ValueControl="Edit_Value_19">
+      <PropertyName String="UiMsg_IgnoreTargetCriticalRes" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IgnoreTargetCriticalRes" Script="" />
+    </Property>
+    <Property Type="스턴저항력무시" NameControl="Edit_ValueName_20" ValueControl="Edit_Value_20">
+      <PropertyName String="UiMsg_IgnoreTargetStunRes" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IgnoreTargetStunRes" Script="" />
+    </Property>
+  </CharacterPropertyAttack>
+  <CharacterPropertyDefense>
+    <Property Type="물리방어력" NameControl="Edit_ValueName_01" ValueControl="Edit_Value_01">
+      <PropertyName String="UiMsg_PhysicalDefense" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PhysicalDefense" Script="" />
+    </Property>
+    <Property Type="히로익방어력" NameControl="Edit_ValueName_02" ValueControl="Edit_Value_02">
+      <PropertyName String="UiMsg_HeroicDefense" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_HeroicDefense" Script="" />
+    </Property>
+    <Property Type="방어율" NameControl="Edit_ValueName_03" ValueControl="Edit_Value_03">
+      <PropertyName String="UiMsg_DefenseRate" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_DefenseRate" Script="" />
+    </Property>
+    <Property Type="물리저항력" NameControl="Edit_ValueName_04" ValueControl="Edit_Value_04">
+      <PropertyName String="UiMsg_PhysicalRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PhysicalRegistance" Script="" />
+    </Property>
+    <Property Type="블럭율" NameControl="Edit_ValueName_05" ValueControl="Edit_Value_05">
+      <PropertyName String="UiMsg_BlockRate" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_BlockRate" Script="" />
+    </Property>
+    <Property Type="스킬블럭율" NameControl="Edit_ValueName_06" ValueControl="Edit_Value_06">
+      <PropertyName String="UiMsg_SkillBlockRate" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_SkillBlockRate" Script="" />
+    </Property>
+    <Property Type="근접회피율" NameControl="Edit_ValueName_07" ValueControl="Edit_Value_07">
+      <PropertyName String="UiMsg_EvadeRate" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_EvadeRate" Script="" />
+    </Property>
+    <Property Type="원거리회피율" NameControl="Edit_ValueName_08" ValueControl="Edit_Value_08">
+      <PropertyName String="UiMsg_DodgeRate" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_DodgeRate" Script="" />
+    </Property>
+    <Property Type="크리티컬저항력" NameControl="Edit_ValueName_09" ValueControl="Edit_Value_09">
+      <PropertyName String="UiMsg_CriticalRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_CriticalRegistance" Script="" />
+    </Property>
+    <Property Type="스턴저항력" NameControl="Edit_ValueName_10" ValueControl="Edit_Value_10">
+      <PropertyName String="UiMsg_StunRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_StunRegistance" Script="" />
+    </Property>
+    <Property Type="피해반환확률" NameControl="Edit_ValueName_11" ValueControl="Edit_Value_11">
+      <PropertyName String="UiMsg_ReflectDamageRate" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_ReflectDamageRate" Script="" />
+    </Property>
+    <Property Type="피해반환량" NameControl="Edit_ValueName_12" ValueControl="Edit_Value_12">
+      <PropertyName String="UiMsg_RefectDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_RefectDamage" Script="" />
+    </Property>
+    <Property Type="근히로익저항" NameControl="Edit_ValueName_13" ValueControl="Edit_Value_13">
+      <PropertyName String="UiMsg_HeroicMeleeRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_HeroicMeleeRegistance" Script="" />
+    </Property>
+    <Property Type="원히로익저항" NameControl="Edit_ValueName_14" ValueControl="Edit_Value_14">
+      <PropertyName String="UiMsg_HeroicMissileRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_HeroicMissileRegistance" Script="" />
+    </Property>
+    <Property Type="마법히로익저항" NameControl="Edit_ValueName_15" ValueControl="Edit_Value_15">
+      <PropertyName String="UiMsg_HeroicMagicRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_HeroicMagicRegistance" Script="" />
+    </Property>
+  </CharacterPropertyDefense>
+  <CharacterPropertyAttribute>
+    <Property Type="마법공격력" NameControl="Edit_ValueName_01" ValueControl="Edit_Value_01">
+      <PropertyName String="UiMsg_MagicDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_MagicDamage" Script="" />
+    </Property>
+    <Property Type="마법저항력" NameControl="Edit_ValueName_02" ValueControl="Edit_Value_02">
+      <PropertyName String="UiMsg_MagicRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_MagicRegistance" Script="" />
+    </Property>
+    <Property Type="불공격력" NameControl="Edit_ValueName_03" ValueControl="Edit_Value_03">
+      <PropertyName String="UiMsg_FireDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_FireDamage" Script="" />
+    </Property>
+    <Property Type="불저항력" NameControl="Edit_ValueName_04" ValueControl="Edit_Value_04">
+      <PropertyName String="UiMsg_FireRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_FireRegistance" Script="" />
+    </Property>
+    <Property Type="공기공격력" NameControl="Edit_ValueName_05" ValueControl="Edit_Value_05">
+      <PropertyName String="UiMsg_AirDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_AirDamage" Script="" />
+    </Property>
+    <Property Type="공기저항력" NameControl="Edit_ValueName_06" ValueControl="Edit_Value_06">
+      <PropertyName String="UiMsg_AirRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_AirRegistance" Script="" />
+    </Property>
+    <Property Type="물공격력" NameControl="Edit_ValueName_07" ValueControl="Edit_Value_07">
+      <PropertyName String="UiMsg_WaterDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_WaterDamage" Script="" />
+    </Property>
+    <Property Type="물저항력" NameControl="Edit_ValueName_08" ValueControl="Edit_Value_08">
+      <PropertyName String="UiMsg_WaterRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_WaterRegistance" Script="" />
+    </Property>
+    <Property Type="땅공격력" NameControl="Edit_ValueName_09" ValueControl="Edit_Value_09">
+      <PropertyName String="UiMsg_EarthDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_EarthDamage" Script="" />
+    </Property>
+    <Property Type="땅저항력" NameControl="Edit_ValueName_10" ValueControl="Edit_Value_10">
+      <PropertyName String="UiMsg_EarthRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_EarthRegistance" Script="" />
+    </Property>
+    <Property Type="얼음공격력" NameControl="Edit_ValueName_11" ValueControl="Edit_Value_11">
+      <PropertyName String="UiMsg_IceDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IceDamage" Script="" />
+    </Property>
+    <Property Type="얼음저항력" NameControl="Edit_ValueName_12" ValueControl="Edit_Value_12">
+      <PropertyName String="UiMsg_IceRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_IceRegistance" Script="" />
+    </Property>
+    <Property Type="번개공격력" NameControl="Edit_ValueName_13" ValueControl="Edit_Value_13">
+      <PropertyName String="UiMsg_ThunderDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_ThunderDamage" Script="" />
+    </Property>
+    <Property Type="번개저항력" NameControl="Edit_ValueName_14" ValueControl="Edit_Value_14">
+      <PropertyName String="UiMsg_ThunderRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_ThunderRegistance" Script="" />
+    </Property>
+    <Property Type="독공격력" NameControl="Edit_ValueName_15" ValueControl="Edit_Value_15">
+      <PropertyName String="UiMsg_PoisonDamage" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PoisonDamage" Script="" />
+    </Property>
+    <Property Type="독저항력" NameControl="Edit_ValueName_16" ValueControl="Edit_Value_16">
+      <PropertyName String="UiMsg_PoisonRegistance" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d%%" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PoisonRegistance" Script="" />
+    </Property>
+  </CharacterPropertyAttribute>
+  <CharacterPropertyPVP>
+    <Property Type="선공지속시간" NameControl="Edit_ValueName_01" ValueControl="Edit_Value_01">
+      <PropertyName String="UiMsg_PVP_RemainTimeAttacker" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_RemainTimeAttacker" Script="" />
+    </Property>
+    <Property Type="악당포인트" NameControl="Edit_ValueName_02" ValueControl="Edit_Value_02">
+      <PropertyName String="UiMsg_PVP_MurdererPoint" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_MurdererPoint" Script="" />
+    </Property>
+    <Property Type="면죄가능시간" NameControl="Edit_ValueName_03" ValueControl="Edit_Value_03">
+      <PropertyName String="UiMsg_PVP_RemainTimeRemission" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_RemainTimeRemission" Script="" />
+    </Property>
+    <Property Type="악당단계" NameControl="Edit_ValueName_04" ValueControl="Edit_Value_04">
+      <PropertyName String="UiMsg_PVP_MurdererLevel" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_MurdererLevel" Script="" />
+    </Property>
+  	<Property Type="PvP 승" NameControl="Edit_ValueName_05" ValueControl="Edit_Value_05">
+      <PropertyName String="UiMsg_PVP_Total_Win" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPTotalWin" Script="" />
+    </Property>
+	<Property Type="PvP 패" NameControl="Edit_ValueName_06" ValueControl="Edit_Value_06">
+      <PropertyName String="UiMsg_PVP_Total_Lose" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPTotalLose" Script="" />
+    </Property>
+  </CharacterPropertyPVP>
+</CharacterPropertyView>
+	<!--	미리 작업해둔것
+	<Property Type="vs 휴먼 승" NameControl="Edit_ValueName_03" ValueControl="Edit_Value_03">
+      <PropertyName String="UiMsg_PVP_Human_Win" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPHumanWin" Script="" />
+    </Property>
+	<Property Type="vs 휴먼 패" NameControl="Edit_ValueName_04" ValueControl="Edit_Value_04">
+      <PropertyName String="UiMsg_PVP_Human_Lose" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPHumanLose" Script="" />
+    </Property>
+	<Property Type="vs 오크 승" NameControl="Edit_ValueName_05" ValueControl="Edit_Value_05">
+      <PropertyName String="UiMsg_PVP_Orc_Win" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPOrcWin" Script="" />
+    </Property>
+	<Property Type="vs 오크 패" NameControl="Edit_ValueName_06" ValueControl="Edit_Value_06">
+      <PropertyName String="UiMsg_PVP_Orc_Lose" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPOrcLose" Script="" />
+    </Property>
+	<Property Type="vs 문엘프 승" NameControl="Edit_ValueName_07" ValueControl="Edit_Value_07">
+      <PropertyName String="UiMsg_PVP_MoonElf_Win" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPMoonElfWin" Script="" />
+    </Property>
+	<Property Type="vs 문엘프 패" NameControl="Edit_ValueName_08" ValueControl="Edit_Value_08">
+      <PropertyName String="UiMsg_PVP_MoonElf_Lose" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPMoonElfLose" Script="" />
+    </Property>
+	<Property Type="vs 시온 승" NameControl="Edit_ValueName_09" ValueControl="Edit_Value_09">
+      <PropertyName String="UiMsg_PVP_Scion_Win" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPScionWin" Script="" />
+    </Property>
+	<Property Type="vs 시온 패" NameControl="Edit_ValueName_10" ValueControl="Edit_Value_10">
+      <PropertyName String="UiMsg_PVP_Scion_Lose" Color="Gold" />
+      <PropertyValue FormatType="Normal" Format="%d" Color="White" UpperColor="Green" LowerColor="Red" />
+      <PropertyCallBack Function="fn_CharacterProperty_PVPScionLose" Script="" />
+    </Property>
+	-->

@@ -1,0 +1,5 @@
+Socket Inchant ID	Max Socket	1 Socket Rate	2 Socket Rate	3 Socket Rate	4 Socket Rate	5 Socket Rate	6 Socket Rate	7 Socket Rate	8 Socket Rate
+1	2	6000	4000	0	0	0	0	0	0
+2	2	9500	500	0	0	0	0	0	0
+3	8	4000	3500	1500	600	250	100	49	1
+4	6	150	4000	4000	1400	445	5	0	0

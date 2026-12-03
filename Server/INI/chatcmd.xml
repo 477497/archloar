@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="ks_c_5601-1987" standalone="yes"?>
+<ChattingCommands>
+	<ChatCmd CmdString="tradeoff" CmdFunc="CallBack_OnRejectTradeOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="거래거부" CmdFunc="CallBack_OnRejectTradeOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="tradeon" CmdFunc="CallBack_OnRejectTradeOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="거래가능" CmdFunc="CallBack_OnRejectTradeOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="pinoff" CmdFunc="CallBack_OnRejectPartyOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="파티거부" CmdFunc="CallBack_OnRejectPartyOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="pinon" CmdFunc="CallBack_OnRejectPartyOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="파티가능" CmdFunc="CallBack_OnRejectPartyOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="gbattleoff" CmdFunc="CallBack_OnRejectGuildBattleOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="길드전거부" CmdFunc="CallBack_OnRejectGuildBattleOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="gbattleon" CmdFunc="CallBack_OnRejectGuildBattleOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="길드전가능" CmdFunc="CallBack_OnRejectGuildBattleOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="battleoff" CmdFunc="CallBack_OnRejectBattleOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="결투거부" CmdFunc="CallBack_OnRejectBattleOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="battleon" CmdFunc="CallBack_OnRejectBattleOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="결투가능" CmdFunc="CallBack_OnRejectBattleOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="ginoff" CmdFunc="CallBack_OnRejectGuildOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="길드초대거부" CmdFunc="CallBack_OnRejectGuildOn">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="ginon" CmdFunc="CallBack_OnRejectGuildOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="길드초대가능" CmdFunc="CallBack_OnRejectGuildOff">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="move" CmdFunc="CallBack_OnMoveToPosition">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="leave" CmdFunc="CallBack_OnSendMsgLeave">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="LEAVE" CmdFunc="CallBack_OnSendMsgLeave">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="Leave" CmdFunc="CallBack_OnSendMsgLeave">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="ㅣㄷㅁㅍㄷ" CmdFunc="CallBack_OnSendMsgLeave">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="join" CmdFunc="CallBack_OnSendMsgJoin">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="JOIN" CmdFunc="CallBack_OnSendMsgJoin">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="Join" CmdFunc="CallBack_OnSendMsgJoin">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="ㅓㅐㅑㅜ" CmdFunc="CallBack_OnSendMsgJoin">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="pin" CmdFunc="CallBack_OnInviteParty">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="파티초대" CmdFunc="CallBack_OnInviteParty">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="matd3dfx" CmdFunc="CallBack_OnToggleMatD3DFX">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="postfx" CmdFunc="CallBack_OnTestPostFX">
+		<Param ParamType="String" DefaultValue="" />
+		<Param ParamType="String" DefaultValue="" />
+		<Param ParamType="Float" DefaultValue="" />
+	</ChatCmd>
+
+	<ChatCmd CmdString="time" CmdFunc="CallBack_OnChangeTime">
+		<Param ParamType="Integer" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="3dsoundtest" CmdFunc="CallBack_OnTest3DSound">
+		<Param ParamType="Integer" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="fps" CmdFunc="CallBack_OnViewFPS">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="macro" CmdFunc="CallBack_OnNoticeMessage">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="macrotest" CmdFunc="CallBack_OnNoticeMessageTest">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="addtextfilter" CmdFunc="CallBack_OnAddTextFilter">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="flag" CmdFunc="CallBack_OnFlagImoticon">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="지평선" CmdFunc="CallBack_OnDrawOcclusion">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="reloadtitle" CmdFunc="CallBack_OnReloadTitle">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="camera" CmdFunc="CallBack_OnChangeCameraMode">
+		<Param ParamType="Integer" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="reportmodule" CmdFunc="CallBack_OnReportModule">
+		<Param ParamType="String" DefaultValue="all" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="MC" CmdFunc="CallBack_OnCheckMemory">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="CW" CmdFunc="CallBack_OnCameraWorking">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="길드전신청" CmdFunc="CallBack_OnGuildBattleRequest">
+		<Param ParamType="String" DefaultValue="" />
+		<Param ParamType="Integer" DefaultValue="" />
+		<Param ParamType="Integer" DefaultValue="" />
+		<Param ParamType="Integer" DefaultValue="0" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="길드전취소" CmdFunc="CallBack_OnGuildBattleCancel">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="GG" CmdFunc="CallBack_OnGuildBattleSurrender">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="패배" CmdFunc="CallBack_OnGuildBattleSurrender">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="GOUT" CmdFunc="CallBack_OnGuildLeaveOut">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="길드탈퇴" CmdFunc="CallBack_OnGuildLeaveOut">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="PS" CmdFunc="CallBack_OnChangePerspective">
+		<Param ParamType="Float" DefaultValue="1.0f" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="WIDE" CmdFunc="CallBack_OnChangeWideScreen">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="EC" CmdFunc="CallBack_OnChangeSoundEffect">
+		<Param ParamType="Integer" DefaultValue="0" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="LUA" CmdFunc="CallBack_OnScriptLua">
+		<Param ParamType="String" DefaultValue="" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="인사"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="0" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="축하"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="1" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="감사"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="2" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="최고"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="3" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="모욕"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="4" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="춤"			CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="5" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="쿨쿨"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="6" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="기상"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="7" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="웃기"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="8" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="엉엉"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="9" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="분노"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="10" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="삐짐"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="11" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="미안"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="12" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="건배"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="13" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="환호"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="14" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="돌격"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="15" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="앉기"		CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="16" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="dlstk"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="0" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="cnrgk"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="1" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="rkatk"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="2" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="chlrh"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="3" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="ahdyr"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="4" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="cna"		 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="5" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="znfznf"	CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="6" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="rltkd"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="7" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="dntrl"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="8" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="djddjd"	CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="9" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="qnssh"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="10" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="Qlwla"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="11" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="aldks"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="12" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="rjsqo"	 CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="13" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="ghksgh"	CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="14" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="ehfrur"	CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="15" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="dkswrl"	CmdFunc="CallBack_OnSocialAnimation">
+		<Param ParamType="Integer" DefaultValue="16" />
+	</ChatCmd>
+	
+	<ChatCmd CmdString="reloadquest"	CmdFunc="CallBack_OnReloadQuest">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="reloadnpcdialog"	CmdFunc="CallBack_OnReloadNPCDialog">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="reloadguide"	CmdFunc="CallBack_OnReloadGuide">
+	</ChatCmd>
+	
+	<ChatCmd CmdString="rwm"	CmdFunc="CallBack_OnReloadWorldmap">
+	</ChatCmd>
+</ChattingCommands>

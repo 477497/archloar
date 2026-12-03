@@ -1,0 +1,18 @@
+serial	filename	title	desc
+1	SocialGreeting.png	/greet	Say hi to the person
+2	SocialCelebration.png	/clap	Congratulate to the person
+3	SocialGratitude.png	/bow	Extend your thanks
+4	SocialEncouragement.png	/praise	Give a round of applause and a best
+5	SocialDisregard.png	/taunt	Insult and despise on the person
+6	SocialDancing.png	/dance	Delightfully dance with shaking body
+7	SocialDoziness.png	/zzzz	Doze off while you are stand
+8	SocialStretch.png	/yawn	Stretch out the body
+9	SocialLaugh.png	/laugh	Laugh with all smiles
+10	SocialWeeping.png	/cry	Cry with tears
+11	SocialRage.png	/anger	Work into a rage
+12	SocialPout.png	/shun	Apologize deeply
+13	SocialApology.png	/sorry	Apologize deeply
+14	SocialToast.png	/toast	Raise a glass and say cheers
+15	SocialCheer.png	/cheers	Send off with a roar of applause
+16	SocialRush.png	/charge	Send out a assault signal
+17	SocialSit.png	/sit down	Sit down at where you stand

@@ -1,0 +1,127 @@
+<SystemMsgFormat>
+  <Msg Code="0" UiMessage="LOTTERYBOX_CONVERSION_DONE" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_LOTTERY_ITEM_TO_POT_ITEM
+    <Param Type="String" Index="0"/>
+    <Param Type="String" Index="1"/>
+    <Param Type="Integer" Index="0"/>
+  </Msg>
+  <Msg Code="1" UiMessage="LOTTERY_KEY_NOT_USABLE" Type="0"  ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_LOTTERY_KEY_NOT_USABLE
+  </Msg>
+  <Msg Code="2" UiMessage="LOTTERYBOX_NEEDS_GOLD_KEY" Type="0"  ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_LOTTERYBOX_NEEDS_GOLD_KEY
+  </Msg>
+  <Msg Code="3" UiMessage="LOTTERYBOX_NEEDS_SILVER_KEY" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_LOTTERYBOX_NEEDS_SILVER_KEY
+  </Msg>
+  <Msg Code="4" UiMessage="CASH_ITEM_STOP_USING_ITEM" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_CASH_ITEM_STOP_USING_ITEM
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="5" UiMessage="CASH_ITEM_END_USING_ITEM" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_CASH_ITEM_END_USING_ITEM
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="6" UiMessage="CASH_ITEM_CANNOT_UNUSE_ITEM" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_CASH_ITEM_CANNOT_UNUSE_ITEM
+  </Msg>
+  <Msg Code="7" UiMessage="CASH_ITEM_SAME_KIND_ALREADY_IN_USE" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_CASH_ITEM_SAME_KIND_ALREADY_IN_USE
+  </Msg>
+  <Msg Code="8" UiMessage="CASH_ITEM_PAUSE_ITEM" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_CASH_ITEM_PAUSE
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="9" UiMessage="CASH_ITEM_CANNOT_UNUSE_STATUS" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_CASH_ITEM_CANNOT_UNUSE_STATUS
+  </Msg>
+  <Msg Code="10" UiMessage="TameFailureMaxCount" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_TAMABLE_FAILURE_MAX_COUNT
+  </Msg>
+  <Msg Code="11" UiMessage="TameFailureInvalidTarget" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_TAMABLE_FAILURE_INVALID_TARGET
+  </Msg>
+  <Msg Code="12" UiMessage="TameFailureAlreadyTaming" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_TAMABLE_FAILURE_ALREADY_TAMING
+  </Msg>
+  <Msg Code="13" UiMessage="TameFailureMiss" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_TAMABLE_FAILURE_MISS
+  </Msg>
+  <Msg Code="14" UiMessage="TransparentFailureForCombat" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_TRANSPARENT_FAILURE_FOR_COMBAT
+  </Msg>
+  <Msg Code="15" UiMessage="FixedFailureMaxCount" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_FIXED_FAILURE_MAX_COUNT
+  </Msg>
+  <Msg Code="16" UiMessage="SummonsFailureMaxCount" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_SUMMONS_FAILURE_MAX_COUNT
+  </Msg>
+  <Msg Code="17" UiMessage="SummonsLevelLimitRegion" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_SUMMONS_FAILURE_LEVEL_LIMIT_REGION
+  </Msg>
+  <Msg Code="18" UiMessage="MutationFailureInvalidTarget" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_MUTATION_FAILURE_INVALID_TARGET
+  </Msg>
+  <Msg Code="19" UiMessage="ItemCannotBuy" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_ITEM_CANNOT_BUY
+  </Msg>
+  <Msg Code="20" UiMessage="CannotUseByStatus" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_CANNOT_USE_BY_STATUS
+  </Msg>
+  <Msg Code="21" UiMessage="CannotUseByReuseInterval" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_CANNOT_USE_BY_REUSE_INTERVAL
+  </Msg>
+  <Msg Code="22" UiMessage="JumpItemUsed" Type="1" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_JUMP_ITEM_USED
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="23" UiMessage="LOTTERYBOX_NEEDS_BRONZE_KEY" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_LOTTERYBOX_NEEDS_BRONZE_KEY
+  </Msg>
+  <Msg Code="24" UiMessage="CannotRideWhileCombat" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_CANNOT_RIDE_WHILE_COMBAT
+  </Msg>
+  <Msg Code="25" UiMessage="CannotAttackableTarget" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_CANNOT_ATTACKABLE_TARGET
+  </Msg>
+  <Msg Code="26" UiMessage="SkillInitNoOwnSkill" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_CANNOT_INITIALIZE_SKILL
+  </Msg>
+  <Msg Code="27" UiMessage="ItemForGuildMaster" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_ITEM_FOR_GUILDMASTER
+  </Msg>
+  <Msg Code="28" UiMessage="LOTTERYBOX_NEEDS_PLATINUM_KEY" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_LOTTERYBOX_NEEDS_PLATINUM_KEY
+  </Msg>
+  <Msg Code="29" UiMessage="CannotExpandBank" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_BANK_SLOT_IS_MAX
+  </Msg>
+  <Msg Code="30" UiMessage="SuccessExpandBank" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_BANK_ADD_SLOT_SUCCESS
+  </Msg>
+  <Msg Code="31" UiMessage="FirstExpandBank2nd" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_BANK_MONEY_FIRST
+  </Msg>
+  <Msg Code="32" UiMessage="PartyPortalError_DeadMember" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_PARTY_PORTAL_ERROR_DEAD_MEMBER
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="33" UiMessage="PartyPortalError_InSecretDungeon" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_PARTY_PORTAL_ERROR_IN_SECRET_DUNGEON
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="34" UiMessage="PartyPortalError_InSiegeWar" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_PARTY_PORTAL_ERROR_IN_SIEGE_WAR
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="35" UiMessage="PartyPortalError_LackOfLevel" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_PARTY_PORTAL_ERROR_LACK_OF_LEVEL
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="36" UiMessage="CannotUseWangbokScroll" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_CANNOT_USE_WANGBOK_SCROLL
+  </Msg>
+  <Msg Code="37" UiMessage="GoCommand_LackOfLevel" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_GO_COMMAND_LACK_OF_LEVEL
+  </Msg>
+  <Msg Code="38" UiMessage="CannotHaveMoreGeld" Type="0" ColorR="255" ColorG="204" ColorB="0">AGPMSYSTEMMESSAGE_CODE_INVEN_MONEY_FULL
+  </Msg>
+  <Msg Code="39" UiMessage="PetIsHungryNow" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_PET_IS_HUNGRY
+  </Msg>
+  <Msg Code="40" UiMessage="AuctionIsClosed" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_DISABLE_AUCTION
+  </Msg>
+  <Msg Code="41" UiMessage="NotEnoughInventory" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_NOT_ENOUGH_INVENTORY
+  </Msg>
+  <Msg Code="42" UiMessage="CannotEquipHere" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_DISABLE_EQUIP_ITEM_THIS_REGION
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="43" UiMessage="CannotUseHere" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_DISABLE_USE_THIS_REGION
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="44" UiMessage="MidnightShutdown_Left_Min" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_MIDNIGHTSHUTDOWN_LEFT_MIN
+    <Param Type="Integer" Index="0"/>
+  </Msg>
+  <Msg Code="45" UiMessage="MidnightShutdown" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_MIDNIGHTSHUTDOWN
+  </Msg>
+  <Msg Code="46" UiMessage="UIMSG_DEATHPANELTY" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_SUB_EXP
+    <Param Type="Integer64" Index="0"/>
+  </Msg>
+  <Msg Code="47" UiMessage="ShrineLevelLimit" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_SHRINEBATTLE_LEVEL_LIMIT
+  </Msg>
+  <Msg Code="48" UiMessage="ShrinePlayerCountLimit" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_SHRINEBATTLE_PLAYERCOUNT_LIMIT
+  </Msg>
+  <Msg Code="51" UiMessage="EscapeCoolTimeLimit" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_ESCAPE_COOL_TIME_LIMIT
+  </Msg>
+  <Msg Code="52" UiMessage="EscapeStateLimit" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_ESCAPE_STATE_LIMIT
+  </Msg>
+  <Msg Code="53" UiMessage="CannotEnterToShrine" Type="0" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_SHRINEBATTLE_ERR_MOVE_IN_SIEGE
+  </Msg>
+  <Msg Code="400" UiMessage="" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_GENERAL_STRING
+    <Param Type="String" Index="0"/>
+  </Msg>
+  <Msg Code="500" UiMessage="" Type="1" ColorR="255" ColorG="255" ColorB="255">AGPMSYSTEMMESSAGE_CODE_DEBUG_STRING
+    <Param Type="String" Index="0"/>
+  </Msg>
+</SystemMsgFormat>

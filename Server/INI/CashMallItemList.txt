@@ -1,0 +1,642 @@
+ProductID	ItemTID	Count	ItemTID1	Count1	ItemTID2	Count2	ItemTID3	Count3	ItemTID4	Count4	ItemTID5	Count5	ItemTID6	Count6	ItemTID7	Count7	ItemTID8	Count8	ItemTID9	Count9	Price	SpecialFlag	Description	BuyMessage	PCBangBuy	PPCardOnly
+1001	6497	1	7673	1	1846	25000	3438	1	6051	1	842	10	1174	20	4568	20	3906	20	4604	10	1990	Event	Buy 9 Powerful Items for Knights as a package! (1ea)		0	
+1002	6498	1	7678	1	1846	25000	3438	1	6051	1	842	10	1174	20	4568	20	3906	20	4604	10	1990	Event	Buy 9 Powerful Items for Archers as a package! (1ea)		0	
+1003	6622	1	7683	1	1846	25000	3438	1	6051	1	842	10	1174	20	4568	20	3906	20	4604	10	1990	Event	Buy 9 Powerful Items for Mages as a package! (1ea)		0	
+1004	6623	1	7688	1	1846	25000	3438	1	6051	1	842	10	1174	20	4568	20	3906	20	4604	10	1990	Event	Buy 9 Powerful Items for Berserkers as a package! (1ea)		0	
+1005	6617	1	7693	1	1846	25000	3438	1	6051	1	842	10	1174	20	4568	20	3906	20	4604	10	1990	Event	Buy 9 Powerful Items for Hunters as a package! (1ea)		0	
+1006	6618	1	7698	1	1846	25000	3438	1	6051	1	842	10	1174	20	4568	20	3906	20	4604	10	1990	Event	Buy 9 Powerful Items for Sorcerers as a package! (1ea)		0	
+1007	6620	1	7708	1	1846	25000	3438	1	6051	1	842	10	1174	20	4568	20	3906	20	4604	10	1990	Event	Buy 9 Powerful Items for Rangers as a package! (1ea)		0	
+1008	6621	1	7713	1	1846	25000	3438	1	6051	1	842	10	1174	20	4568	20	3906	20	4604	10	1990	Event	Buy 9 Powerful Items for Elementalists as a package! (1ea)		0	
+1009	11047	1																			300	Event	A Chest with Boosted Talismans of Awakening!! 50% XP Bonus. (1ea)		0	
+1010	11047	1	11047	1	11047	1	11047	1	11047	1											1200	Event	A Chest with Boosted Talismans of Awakening!! 50% XP Bonus (5ea)		0	
+1011	12827	1	6275	99	6273	99	9756	1	7487	1	9142	1	4799	5	6007	5000	11128	1			1999	Event	Christmas Package for Knight (1ea)		0	
+1012	12828	1	6275	99	6273	99	9756	1	7487	1	9142	1	4799	5	6007	5000	11130	1			1999	Event	Christmas Package for Archer (1ea)		0	
+1013	12829	1	6275	99	6273	99	9756	1	7487	1	9142	1	4799	5	6007	5000	11132	1			1999	Event	Christmas Package for Mage (1ea)		0	
+1014	12830	1	6275	99	6273	99	9756	1	7487	1	9142	1	4799	5	6007	5000	11134	1			1999	Event	Christmas Package for Berserker (1ea)		0	
+1015	12831	1	6275	99	6273	99	9756	1	7487	1	9142	1	4799	5	6007	5000	11136	1			1999	Event	Christmas Package for Hunter (1ea)		0	
+1016	12832	1	6275	99	6273	99	9756	1	7487	1	9142	1	4799	5	6007	5000	11138	1			1999	Event	Christmas Package for Sorcerer (1ea)		0	
+1017	12833	1	6275	99	6273	99	9756	1	7487	1	9142	1	4799	5	6007	5000	11140	1			1999	Event	Christmas Package for Swashbuckler (1ea)		0	
+1018	12834	1	6275	99	6273	99	9756	1	7487	1	9142	1	4799	5	6007	5000	11142	1			1999	Event	Christmas Package for Ranger (1ea)		0	
+1019	12835	1	6275	99	6273	99	9756	1	7487	1	9142	1	4799	5	6007	5000	11144	1			1999	Event	Christmas Package for Elementalist (1ea)		0	
+1020	1836	99																			1000	Event	Letter of Pardon which greatly lowers Villain points - Bound Item Not tradable. (99ea)		0	
+1021	1836	50																			1999	Event	Letter of Pardon which greatly lowers Villain points - Bound Item Not tradable. (50ea)		0	
+1022	1836	10																			690	Sale	Letter of Pardon which greatly lowers Villain points - Bound Item Not tradable. (10ea)		0	
+1023	6495	5000																			66	Event	Lens Stone only for characters Level 30 or below (5000ea)		0	
+1024	6496	5																			66	Event	Resurrection Orb only for characters Level 30 or below (5ea)		0	
+1025	20020	1	6007	20000	4799	20	4568	10													998	Hot	PvP Package (1ea)		0	
+1026	20021	1	11047	1	3438	1	6051	1	842	10	6184	5	6185	5	6186	5	6187	5	6188	5	849	Hot	Level Up Package (1ea)		0	
+1027	10374	1																			333	Event	Purchase Premium BOX with Any W Coins. (1ea)		0	
+1028	11256	1																			999	Event	Purchase Marvel Scroll of Release with Any W Coins. (1ea)		0	
+1029	7436	30																			859	Event	Purchase Fortune Gate Pass with Any W Coins. (30ea)		0	
+1030	9142	1																			280	Event	Purchase Ring Sprit Chest with Any W Coins. (1ea)		0	
+1031	12109	1																			693	Event	Purchase Dimension Cloak Chest with Any W Coins. (1ea)		0	
+1032	6242	1																			770	Event	Purchase Wing Chest with Any W Coins. (1ea)		0	
+1033	9141	1																			693	Event	Purchase Cloak Chest with Any W Coins. (1ea)		0	
+1034	4877	1																			435	Event	Purchase Release of Agreement with Any W Coins. (1ea)		0	
+1035	6054	5																			166	Event	Purchase Platinum Key with Any W Coins. (5ea)		0	
+1036	1838	5																			33	Event	Purchase Gold Key with Any W Coins. (5ea)		0	
+1037	1840	10																			17	Event	Purchase Silver Key with Any W Coins. (10ea)		0	
+1038	4572	1																			300	Event	Purchase Destiny Prayer Stone with Any W Coins. (1ea)		0	
+1039	11086	1	9141	1	9141	1	9141	1	11080	999	6478	10	6481	10							1975	Event	A Small Package that contains 3 Cloak Chests and more. (1ea)		0	1
+1040	11087	1	9141	1	9141	1	9141	1	9141	1	11081	999	6479	10	6481	10					2633	Event	A Midium Package that contains 4 Cloak Chests and more. (1ea)		0	1
+1041	11088	1	9141	1	9141	1	9141	1	9141	1	9141	1	11082	999	6480	10	6481	10			3118	Event	A Large Package that contains 5 Cloak Chests and more. (1ea)		0	1
+1042	20534	1	12109	1	12109	1	12109	1	11080	999	6478	10	6481	10							1975	Event	A Small Package that contains 3 Dimension Cloak Chests and more. (1ea)		0	1
+1043	20535	1	12109	1	12109	1	12109	1	12109	1	11081	999	6479	10	6481	10					2633	Event	A Midium Package that contains 4 Dimension Cloak Chests and more. (1ea)		0	1
+1044	20536	1	12109	1	12109	1	12109	1	12109	1	12109	1	11082	999	6480	10	6481	10			3118	Event	A Large Package that contains 5 Dimension Cloak Chests and more. (1ea)		0	1
+1045	11089	1	6242	1	6242	1	6242	1	11080	999	6478	10	6481	10							2194	Event	A Small Package that contains 3 Wing Chests and more. (1ea)		0	1
+1046	11090	1	6242	1	6242	1	6242	1	6242	1	11081	999	6479	10	6481	10					2926	Event	A Midium Package that contains 4 Wing Chests and more. (1ea)		0	1
+1047	11091	1	6242	1	6242	1	6242	1	6242	1	6242	1	11082	999	6480	10	6481	10			3465	Event	A Large Package that contains 5 Wing Chests and more. (1ea)		0	1
+1048	11092	1	9142	1	9142	1	9142	1	11080	999	6478	10									840	Event	A Small Package that contains 3 Ring Spirit Chests and more. (1ea)		0	1
+1049	11093	1	9142	1	9142	1	9142	1	9142	1	9142	1	11081	999	6479	10					1330	Event	A Mid Package that contains 5 Ring Spirit Chests and more. (1ea)		0	1
+1050	11094	1	9142	1	9142	1	9142	1	9142	1	9142	1	9142	1	9142	1	11082	999	6480	10	1764	Event	A Large Package that contains 7 Ring Spirit Chests and more. (1ea)		0	1
+1051	40040	1	11256	1	11256	1	11082	999	9758	1											1199	Event	Christmas Season Offer 2 Marvel Scrolls Package at a reduced price (1ea)		0	
+1052	40042	1	9141	1	9141	1	11082	999	9758	1											998	Event	Christmas Season Offer 2 Cloaks Package at a reduced price (1ea)		0	1
+1053	40043	1	12109	1	12109	1	11082	999	9758	1											998	Event	Christmas Season Offer 2 Dimension Cloaks Package at a reduced price (1ea)		0	1
+1054	40041	1	6242	1	6242	1	11082	999	9758	1											1001	Event	Christmas Season Offer 2 Wings Package at a reduced price (1ea)		0	1
+1055	40044	1	9142	1	9142	1	9142	1	9142	1	9142	1	11082	999	9758	1					994	Event	Christmas Season Offer 5 Ring Spirits Package at a reduced price (1ea)		0	1
+1056	20642	1	7480	2	10332	1	10336	1	842	10	6184	5	6185	5	6186	5	6187	5	6188	5	600	Event	A limited offer Boost Package to advance you more quickly (1ea)		0	
+1057	42002	1	6242	1	6242	1	40115	1													970	Event	Limited Time Offer 3 Wing Chests at a bargain including 1 Rare Wing Chest (3ea)			
+1058	4877	3																			870	Event	Limited Time Offer 3 Release of Agreements at a bargain (3ea)		0	1
+1059	6425	1	6425	1	6425	1															958	Event	Limited Time Offer 3 Gem of Origins at a bargain (3ea)			
+1060	4799	15																			396	Event	Limited Time Offer 15 Compound Potions at a bargain (15ea)			
+1061	13272	15																			576	Event	Limited Time Offer 15 Great Fortune Manuals at a bargain (15ea)		0	1
+1062	42000	1																			700	Event	A Ticket to exchange with precious items of the Devil (1ea)			
+1063	42001	1																			700	Event	A Ticket to exchange with precious items of the Angel (1ea)			
+1064	42072	1																			550	Event	Limited Offer - Heroic Edition Box that consists of random rare items (1ea)			1
+1072	40134	1	40134	1	40134	1	40134	1	40134	1	40134	1	40134	1	40134	1	40134	1	40134	1	2500	Event	Limited Time Only! Get 10 Special Rare Wing Chests at a bargain (10ea)		0	
+1073	42089	1	20848	1	1846	30000	4799	30	4604	30	42088	1									2000	Event	Limited offer a low-cost battle items package including FREE gifts (1ea)		0	
+1074	10373	1	10373	1	10373	1	10373	1	10373	1	11256	1									1200	Event	5 Premium BOX-Common Sp2 with 1 Marvel Scroll for 55% OFF the price!		0	1
+1075	10376	1	10376	1	10376	1	10376	1	10376	1	11256	1									1200	Event	5 Premium BOX-Human Sp2 with 1 Marvel Scroll for 55% OFF the price!		0	1
+1076	10378	1	10378	1	10378	1	10378	1	10378	1	11256	1									1200	Event	5 Premium BOX-Orc Sp2 with 1 Marvel Scroll for 55% OFF the price!		0	1
+1077	10380	1	10380	1	10380	1	10380	1	10380	1	11256	1									1200	Event	5 Premium BOX-MoonElf Sp2 with 1 Marvel Scroll for 55% OFF the price!		0	1
+1078	40133	1	40133	1	40133	1	40133	1	40133	1	11256	1									1200	Event	5 Premium BOX-DragonScion Sp2 with 1 Marvel Scroll for 55% OFF the price!		0	1
+1079	20847	1																			500	Event	You get 100% extra XP and Normal/Rare Item Drop Rate for 7 days (1ea)		0	
+1080	20846	1																			235	Event	You get 100% extra XP and Normal/Rare Item Drop Rate for 3 days (1ea)		0	
+1081	20845	1																			130	Event	You get 100% extra XP and Normal/Rare Item Drop Rate for 1 days (1ea)		0	
+1090	43037	1	9142	1	9142	1	40115	1													730	Event	Limited Time Offer 2 Ring Spirit & 1 Rare Wing Chest Package at a bargain (3ea)		0	1
+1091	50121	1																			85	Event	A New Talisman Box includes random leveled Janus Talisman of Growth (1ea)		0	1
+1092	50122	1																			65	Event	A New Talisman Box includes random leveled Janus Talisman of Treasure (1ea)		0	1
+1093	52004	1	50122	5	52003	20000	52002	20	52001	999											870	Hot	PvP Package 2		0	1
+1094	52005	1	1846	10000	842	10	52001	999	50121	1	50121	1	50121	1	50121	1	50121	1			590	Hot	Level Up Package 2		0	1
+1095	10372	1	10372	1	10372	1	10372	1	10372	1											230	Event	Limited Time Offer 5 Premium Box- Common SP1 for 25% OFF the price!		0	1
+1097	6425	1	6425	1																	479	Event	Limited Time Offer 2 Gem of Origin for 50% OFF the price! (2ea)		0	1
+1099	11256	1	11256	1	11256	1															1398	Event	Limited Time Offers 3 Marvel Scoll of Release for 35% OFF the price! (3ea)		0	1
+1100	6054	3																			90	Event	Platinum Key for 20% OFF the price for 2 weeks! (3ea)		0	1
+1101	7436	20																			540	Event	Fortune Gate Pass for 40% OFF the price for 2 weeks! (3ea)		0	1
+1102	22181	3																			135	Event	A box that can give you a random leveled Janus of Talisman of Growth (3 ea)		0	1
+1103	22182	3																			135	Event	A box that can give you a random leveled Janus of Talisman of Treasure (3 ea)		0	1
+3001	6242	1																			485	New	Contains random Wings with different Movement Speeds. (1ea)		0	1
+3002	4607	1																			850		Only able to be socketed to a Necklace. Movement Speed +10%. (1ea)		0	1
+3003	4571	1																			850		Only able to be socketed to a Necklace. Movement Speed +10%. (1ea)		0	1
+3004	1838	5																			33		Opens a Gold Chest dropped by Monsters (5ea)		0	1
+3005	1838	1																			9		Opens a Gold Chest dropped by Monsters (1ea)		0	1
+3006	1840	10																			17		Opens a Silver Chest dropped by Monsters (10ea)		0	1
+3007	1840	1																			2		Opens a Silver Chest dropped by Monsters (1ea)		0	1
+3008	3911	1																			100		Allows you to send a message to all players in all Worlds. (1ea)		0	1
+3009	4572	1																			300		Bestows a random option and a Link of Contract on your Normal Items (1ea)		0	1
+3010	4877	1																			435		Resets the Prayer Stone and Elemental Stone on the item's Link of Contract! (1ea)		0	1
+3011	6054	1																			37		Opens a Platinum Chest dropped by Monsters (1ea)		0	1
+3012	7436	30																			859	Hot	Ticket for using Fortune Gate. A ticket is required to use per each time. (30ea)		0	1
+3013	7436	10																			340		Ticket for using Fortune Gate. A ticket is required to use per each time. (10ea)		0	1
+3014	7436	1																			47		Ticket for using Fortune Gate. A ticket is required to use per each time. (1ea)		0	1
+3015	9141	1																			485	Sale	A Cloak Chest with different cloaks. You don't know which one you will get. (1ea)		0	1
+3016	9142	1																			280	Sale	A Chest with different Prayer Stones of Ring Spirit. (1ea)		0	1
+3017	6054	5																			166		Opens a Platinum Chest dropped by Monsters (5ea)		0	1
+3018	6242	1	6242	1																	1100	Sale	A Wing Chest with different wings. You don't know which one you will get. (2ea)		0	1
+3019	9141	1	9141	1																	990	Sale	A Cloak Chest with different cloaks. You don't know which one you will get. (2ea)		0	1
+3020	7436	60																			1534	Sale	Ticket for using Fortune Gate. A ticket is required to use per each time. (60ea)		0	1
+3021	7436	20																			531	Sale	Ticket for using Fortune Gate. A ticket is required to use per each time. (20ea)		0	1
+3022	4572	2																			300	Sale	Bestows a random option and a Link of Contract on your Normal Items (2ea)		0	1
+3023	4877	2																			435	Sale	Resets the Prayer Stone and Elemental Stone on the item's Link of Contract! (2ea)		0	1
+3024	7436	50																			1610	Sale	Ticket for using Fortune Gate. A ticket is required to use per each time. (50ea)		0	1
+3025	6242	1	6242	1	6242	1	6242	1	6242	1	6242	1	6242	1	6242	1	6242	1	6242	1	5500	Sale	A Wing Chest with different wings. You don't know which one you will get. (10ea)		0	1
+3026	6242	1	6242	1	6242	1															2310	Sale	A Wing Chest with different wings. You don't know which one you will get. (3ea)		0	1
+3027	9141	1	9141	1	9141	1	9141	1	9141	1	9141	1	9141	1	9141	1	9141	1	9141	1	5445	Sale	A Cloak Chest with different cloaks. You don't know which one you will get. (10ea)		0	1
+3028	9141	1	9141	1	9141	1															2228	Sale	A Cloak Chest with different cloaks. You don't know which one you will get. (3ea)		0	1
+3029	9142	1	9142	1	9142	1															840	Sale	A Chest with different Prayer Stones of Ring Spirit. (3ea)		0	1
+3030	4877	2																			696		Resets the Prayer Stone and Elemental Stone on the item's Link of Contract! (2ea)		0	1
+3031	11404	1																			2983	New	An item to change your character name (1ea)		0	1
+3032	10372	1																			59	New	A Box that contains Premium Ticket or random Chantra item (1ea)		0	1
+3033	10372	1	10372	1	10372	1	10372	1	10372	1	10372	1	10372	1	10372	1	10372	1	10372	1	531	New	A Box that contains Premium Ticket or random Chantra item (10ea)		0	1
+3034	10375	1																			59		A Box that contains Gold Ticket or random Chantra item (1ea)		0	1
+3035	10375	1	10375	1	10375	1	10375	1	10375	1	10375	1	10375	1	10375	1	10375	1	10375	1	531		A Box that contains Gold Ticket or random Chantra item (10ea)		0	1
+3036	10377	1																			59		A Box that contains Gold Ticket or random Chantra item (1ea)		0	1
+3037	10377	1	10377	1	10377	1	10377	1	10377	1	10377	1	10377	1	10377	1	10377	1	10377	1	531		A Box that contains Gold Ticket or random Chantra item (10ea)		0	1
+3038	10379	1																			59		A Box that contains Gold Ticket or random Chantra item (1ea)		0	1
+3039	10379	1	10379	1	10379	1	10379	1	10379	1	10379	1	10379	1	10379	1	10379	1	10379	1	531		A Box that contains Gold Ticket or random Chantra item (10ea)		0	1
+3040	12109	1																			485	Sale	Dimension Cloak Chest (1ea)		0	1
+3041	12109	1	12109	1	12109	1	12109	1	12109	1	12109	1	12109	1	12109	1	12109	1	12109	1	5445	Sale	Dimension Cloak Chest (10ea)		0	1
+3042	12109	1	12109	1	12109	1															2228	Sale	Dimension Cloak Chest (3ea)		0	1
+3043	11256	1																			699	Sale	A scroll with the ability that makes one Bound item tradable. (1ea)		0	
+3044	10373	1																			177	New	A Premium Box-Common with same contents but a higher probability (1ea)		0	1
+3045	10376	1																			177	Hot	A Premium Box-Human with same contents but a higher probability (1ea)		0	1
+3046	10378	1																			177	Hot	A Premium Box-Orc with same contents but a higher probability (1ea)		0	1
+3047	10380	1																			177	Hot	A Premium Box-Moonelf with same contents but a higher probability (1ea)		0	1
+3048	10373	1	10373	1	10373	1	10373	1	10373	1											797	Event	A Premium Box-Common with same contents but a higher probability (5ea)		0	1
+3049	40132	1																			59	Hot	A Box that contains Gold Ticket or random Chantra item (1ea)		0	1
+3050	40133	1																			177	Hot	A Premium Box-DragonScion with same contents but a higher probability (1ea)		0	1
+4001	11032	5																			49	Event	Blessed Buff Potion for Users below Lv 40. This can be used with other Potions. (5ea)		0	
+4002	3916	1																			600		Expands the Personal Safe. The second safe should have been expanded. (1ea)		0	
+4003	1846	5000																			79		Damage and Skill Casting Time +20% and Cooldown Time -20% (5000 times)		0	
+4004	1846	500																			10		Damage and Skill Casting Time +20% and Cooldown Time -20% (500 times)		0	
+4005	6184	5																			30	Hot	Max. HP +40% for 60 minutes (5ea)		0	
+4006	6185	5																			30	Hot	Attack Speed +20% for 60 minutes (5ea)		0	
+4007	6186	5																			30	Hot	Defense +10 for 60 minutes (5ea)		0	
+4008	6187	5																			30	Hot	Movement Speed +25% for 60 minutes (5ea)		0	
+4009	6188	5																			30	Hot	Dodge Rate +28% and Skill Block +20% for 60 minutes (5ea)		0	
+4010	3438	1																			149	Hot	You get 20% extra XP and 10% extra Gold when you hunt for 14 days (1ea)		0	
+4011	3437	1																			70		For 3 days, you get 20% extra XP and 10% extra Gold when you hunt (1ea)		0	
+4012	3436	1																			40		For 1 day, you get 20% extra XP and 10% extra Gold when you hunt (1ea)		0	
+4013	6051	1																			240		You get 20% extra Gold and a 50% Bonus Drop Rate for 14 days (1ea)		0	
+4014	6050	1																			80		You get 20% extra Gold and a 50% Bonus Drop Rate for 3 days (1ea)		0	
+4015	6049	1																			40		You get 20% extra Gold and a 50% Bonus Drop Rate for 1 day (1ea)		0	
+4016	4601	1																			50		Enables you to make an Attack Prayer Stone Lv 2 (1ea)		0	
+4017	4600	1																			25		Enables you to make an Attack Prayer Stone Lv 1 (1ea)		0	
+4018	4603	1																			50		Enables you to make a Defense Prayer Stone Lv 2 (1ea)		0	
+4019	4602	1																			25		Enables you to make a Defense Prayer Stone Lv 1 (1ea)		0	
+4020	4569	5																			200		Increases the reinforcement success rate with Stones and Reinforcement Potions. (5ea)		0	
+4021	7496	1																			100		Pet Feed for 1 day (1ea)		0	
+4022	7562	1																			200		Pet Feed for 3 days (1ea)		0	
+4023	7563	1																			500		Item which you can fully feed your pet for 14 days! (1ea)		0	
+4024	7644	1																			60		A combination manual which raises your pet's level by one in the Refinery. (1ea)		0	
+4025	7644	1	7644	1	7644	1															140		A combination manual which raises your pet's level by one in the Refinery. (3ea)		0	
+4026	7644	1	7644	1	7644	1	7644	1	7644	1	7644	1	7644	1	7644	1	7644	1	7644	1	400		A combination manual which raises your pet's level by one in the Refinery. (10ea)		0	
+4027	7716	1																			80		You get a Lucky Charm and double the Rare Item Drop Rate for 1 day (1ea)		0	
+4028	7717	1																			160		You get a Lucky Charm and double the Rare Item Drop Rate for 3 days (1ea)		0	
+4029	7718	1																			480	Hot	You get a Lucky Charm and double the Rare Item Drop Rate for 14 days (1ea)		0	
+4030	4867	1																			135	Hot	For 1 day, you get 20% extra XP and 10% extra Gold when you hunt On/Off. (1ea)		0	
+4031	6052	1																			108	Hot	You get 20% extra Gold and a 50% Bonus Drop Rate for 1 day On/Off. (1ea)		0	
+4032	4799	5																			198	Hot	All Abilities mysterious potion mixed (1ea)		0	
+4033	6007	5000																			118	Hot	Damage +20% and Skill Casting Time +30% and Cooldown Time -30% (5000 times)		0	
+4034	6007	500																			12		Damage +20% and Skill Casting Time +30% and Cooldown Time -30% (500 times)		0	
+4035	4569	10																			200	Sale	Increases the reinforcement success rate with Stones and Reinforcement Potions. (10ea)		0	
+4036	13272	5																			288	Hot	Reinforcement Success Rate +40% (5ea)		0	
+4037	50314	1																			1200	Hot	A special inventory box which provide extra 32 slot permanently. (1ea)		0	1
+5001	842	5																			133	Hot	Revives you on the spot with no XP loss (5ea)		0	
+5002	842	1																			33		Revives you on the spot with no XP loss (1ea)		0	
+5003	1171	1																			67		Allows you to reset a selected skill (1ea)		0	
+5004	3906	10																			100	Hot	An item that sends a message to all players on the World. (10ea)		0	
+5005	4568	10																			67	Hot	Move to the desired character quickly by entering a command (10ea)		0	
+5006	1174	10																			67		Summons all party members who agreed to be summoned. (10ea)		0	
+5007	1842	10																			100		Prevents Items from being dropped when you die (10ea)		0	
+5008	4604	10																			117		Teleports you to the last visited town regardless of your combat situation (10ea)		0	
+5009	1836	1																			200		Letter of Pardon which greatly lowers Villain points - Bound Item. (1ea)		0	
+5010	4875	1																			50		Displays your nickname above your Character's head (max 8 lettersea). (1ea)		0	
+5012	1830	10																			1		Teleports you to the Human city Tullan (10ea)		0	
+5013	1832	10																			1		Teleports you to the Orc city Trilgard (10ea)		0	
+5014	1834	10																			1		Teleports you to the MoonElf city Deribelle (10ea)		0	
+5015	6055	5																			1		Forgotten Grave Gate Passport (5ea) 		0	
+5016	6056	5																			1		Prohibited Mine Gate Passport (5ea) 		0	
+5017	6057	5																			1		Flame Cave Gate Passport (5ea)		0	
+5018	6058	5																			1		Tomb of the Dead Gate Passport (5ea)		0	
+5019	6059	5																			1		Old Mine Gate Passport (5ea)		0	
+5020	6060	5																			1		Corrosion Cave Gate Passport (5ea)		0	
+5021	6061	5																			1		Unmarked Grave Gate Passport (5ea)		0	
+5022	6062	5																			1		Closed Mine Gate Passport (5ea)		0	
+5023	6063	5																			1		Miasma Cave Gate Passport (5ea)		0	
+5024	6064	5																			1		Asylum Gate Passport (5ea)		0	
+5025	6481	10																			50		A token for confessing love (10ea)		0	
+5026	6480	10																			45		Firecrackers bright enough to make the stars jealous (10ea)		0	
+5027	6479	10																			40		New Firecrackers for a swanky party (10ea)		0	
+5028	6478	10																			35		New Firecrackers which shine like a million fireflies (10ea)		0	
+5029	4606	10																			30		You can use the Item to explode firecrackers (10ea)		0	
+5031	6425	1																			479	Hot	An Item that resets all skills (1ea)		0	
+5032	7390	99																			17	Hot	Recovers lost health in the Elemental Realms (99ea)		0	
+5033	7391	99																			23		Recovers lost health in the Elemental Realms (99ea)		0	
+5034	9003	5																			18		Teleports you to the Lightning World (5ea)		0	
+5035	9004	5																			18		Teleports you to the Poison World (5ea)		0	
+5036	1836	2																			200	Sale	Letter of Pardon which greatly lowers Villain points - Bound Item Not tradable. (2ea)		0	
+5037	1842	10																			100		Prevents Items from being dropped when you die (10ea)		0	
+5038	4604	10																			117		Teleports you to the town you last visited regardless of your combat situation (10ea)		0	
+5039	11084	999																			49		Recovers lost health in the Elemental Realms (999ea)		0	
+5040	11085	999																			66		Recovers lost health in the Elemental Realms (999ea)		0	
+5041	1836	30																			999	Event	Limited Time Offer! Great Letter of Pardon bundle costs 999 only! (30ea)		0	
+5042	40117	10																			1		Teleports you to the Dragonscion city Stull (10ea)		0	
+5043	40118	5																			1		Tomb of Greed Gate Passport (5ea) 		0	
+5044	40119	5																			1		Abandoned Mine Gate Passport (5ea) 		0	
+5045	40120	5																			1		Cave of Trials Gate Passport (5ea) 		0	
+8001	7673	1																			340		Swim Trunks for Knights which help level up for 14 days. (1ea)		0	
+8002	7678	1																			340		Swim Trunks for Archers which help level up for 14 days. (1ea)		0	
+8003	7683	1																			340		One-piece Swimsuit for Mages which help level up for 14 days. (1ea)		0	
+8004	7766	1																			350		Guardian Armor for Knights which helps level up for 14 days. (1ea)		0	
+8005	7771	1																			350		Guardian Armor for Archers which helps level up for 14 days. (1ea)		0	
+8006	7776	1																			350		Guardian Armor for Mages which helps level up for 14 days. (1ea)		0	
+8007	7292	1																			900		Tuxedo for Knights which increases all stats for 30 days. (1ea)		0	
+8008	7291	1																			600		Tuxedo for Knights which increases all stats for 14 days. (1ea)		0	
+8009	7290	1																			355		Tuxedo for Knights which helps level up for 14 days. (1ea)		0	
+8010	7297	1																			900		Tuxedo for Archers which increases all stats for 30 days. (1ea)		0	
+8011	7296	1																			600		Tuxedo for Archers which increases all stats for 14 days. (1ea)		0	
+8012	7295	1																			355		Tuxedo for Archers which helps level up for 14 days. (1ea)		0	
+8013	7302	1																			900		Wedding Dress for Mages which increases all stats for 30 days. (1ea)		0	
+8014	7301	1																			600		Wedding Dress for Mages which increases all stats for 14 days. (1ea)		0	
+8015	7300	1																			355		Wedding Dress for Mages which helps level up for 14 days. (1ea)		0	
+8016	7335	1																			365		Santa Claus Suit for Knights which helps level up for 14 days. (1ea)		0	
+8017	7336	1																			420	Event	Santa Claus Suit for Knights which increases all stats for 14 days. (1ea)		0	
+8018	7337	1																			1057		Santa Claus Suit for Knights which increases all stats for 30 days. (1ea)		0	
+8019	7340	1																			365		Santa Claus Suit for Archers which helps level up for 14 days. (1ea)		0	
+8020	7341	1																			420	Event	Santa Claus Suit for Archers which increases all stats for 14 days. (1ea)			
+8021	7342	1																			1057		Santa Claus Suit for Archers which increases all stats for 30 days. (1ea)		0	
+8022	7345	1																			365		Santa Claus Suit for Mages which helps level up for 14 days. (1ea)		0	
+8023	7346	1																			420	Event	Santa Claus Suit for Mages which increases all stats for 14 days. (1ea)		0	
+8024	7347	1																			1057		Santa Claus Suit for Mages which increases all stats for 30 days. (1ea)		0	
+8025	11225	1																			900		Yellow Jumpsuit for Knights which increases all stats for 30 days. (1ea)		0	
+8026	11224	1																			600		Yellow Jumpsuit for Knights which increases all stats for 14 days. (1ea)		0	
+8027	11223	1																			360		Yellow Jumpsuit for Knights which helps level up for 14 days. (1ea)		0	
+8028	11228	1																			900		Yellow Jumpsuit for Archers which increases all stats for 30 days. (1ea)		0	
+8029	11227	1																			600		Yellow Jumpsuit for Archers which increases all stats for 14 days. (1ea)		0	
+8030	11226	1																			360		Yellow Jumpsuit for Archers which helps level up for 14 days. (1ea)		0	
+8031	11231	1																			900		Yellow Jumpsuit for Mages which increases all stats for 30 days. (1ea)		0	
+8032	11230	1																			600		Yellow Jumpsuit for Mages which increases all stats for 14 days. (1ea)		0	
+8033	11229	1																			360		Yellow Jumpsuit for Mages which helps level up for 14 days. (1ea)		0	
+8034	9147	1																			900		Monk's Robe for Knights which increases all stats for 30 days. (1ea)		0	
+8035	9146	1																			600		Monk's Robe for Knights which increases all stats for 14 days. (1ea)		0	
+8036	9145	1																			365		Monk's Robe for Knights which helps level up for 14 days. (1ea)		0	
+8037	9150	1																			900		Monk's Robe for Archers which increases all stats for 30 days. (1ea)		0	
+8038	9149	1																			600		Monk's Robe for Archers which increases all stats for 14 days. (1ea)		0	
+8039	9148	1																			365		Monk's Robe for Archers which helps level up for 14 days. (1ea)		0	
+8040	9153	1																			900		Nun's Habit for Mages which increases all stats for 30 days. (1ea)		0	
+8041	9152	1																			600		Nun's Habit for Mages which increases all stats for 14 days. (1ea)		0	
+8042	9151	1																			365		Nun's Habit for Mages which helps level up for 14 days. (1ea)		0	
+8043	12971	1																			600		Ghost Armor for Knights which increases all stats for 14 days. (1ea)		0	
+8044	12972	1																			600		Ghost Armor for Archers which increases all stats for 14 days. (1ea)		0	
+8045	12973	1																			600		Ghost Armor for Mages which increases all stats for 14 days. (1ea)		0	
+8046	11180	1																			900		Cowboy Outfit for Knights which increases all stats for 30 days. (1ea)		0	
+8047	11179	1																			600		Cowboy Outfit for Knights which increases all stats for 14 days. (1ea)		0	
+8048	11178	1																			365		Cowboy Outfit for Knights which helps level up for 14 days. (1ea)		0	
+8049	11183	1																			900		Cowboy Outfit for Archers which increases all stats for 30 days. (1ea)		0	
+8050	11182	1																			600		Cowboy Outfit for Archers which increases all stats for 14 days. (1ea)		0	
+8051	11181	1																			365		Cowboy Outfit for Archers which helps level up for 14 days. (1ea)		0	
+8052	7267	1																			900		Maid Garments for Mages which increases all stats for 30 days. (1ea)		0	
+8053	7266	1																			600		Maid Garments for Mages which increases all stats for 14 days. (1ea)		0	
+8054	7265	1																			365		Maid Garments for Mages which helps level up for 14 days. (1ea)		0	
+8055	11195	1																			900		Bold Armor for Knights which increases all stats for 30 days. (1ea)		0	
+8056	11194	1																			600		Bold Armor for Knights which increases all stats for 14 days. (1ea)		0	
+8057	11193	1																			365		Bold Armor for Knights which helps level up for 14 days. (1ea)		0	
+8058	11198	1																			900		Bold Armor for Archers which increases all stats for 30 days. (1ea)		0	
+8059	11197	1																			600		Bold Armor for Archers which increases all stats for 14 days. (1ea)		0	
+8060	11196	1																			365		Bold Armor for Archers which helps level up for 14 days. (1ea)		0	
+8061	11201	1																			900		Bold Armor for Mages which increases all stats for 30 days. (1ea)		0	
+8062	11200	1																			600		Bold Armor for Mages which increases all stats for 14 days. (1ea)		0	
+8063	11199	1																			365		Bold Armor for Mages which helps level up for 14 days. (1ea)		0	
+8064	11560	1																			649		Frenzied Panda for Knights which increases all stats for 14 days. (1ea)		0	
+8065	11562	1																			649		Frenzied Panda for Archers which increases all stats for 14 days. (1ea)		0	
+8066	11564	1																			649		Frenzied Panda for Mages which increases all stats for 14 days. (1ea)		0	
+8067	7723	1																			1510		Superior Swim Briefs for Knights - 30 days (1ea) 		0	
+8068	7722	1																			810		Superior Swim Briefs for Knights - 14 days (1ea) 		0	
+8069	7721	1																			365		Balanced Swim Briefs for Knights - 14 days (1ea)		0	
+8070	7728	1																			1510		Superior Swim Jammers for Archers - 30 days (1ea) 		0	
+8071	7727	1																			810		Superior Swim Jammers for Archers - 14 days (1ea) 		0	
+8072	7726	1																			365		Balanced Swim Jammers for Archers - 14 days (1ea)		0	
+8073	7733	1																			1510		Superior Two-piece Swimsuit for Mages - 30 days (1ea) 		0	
+8074	7732	1																			810		Superior Two-piece Swimsuit for Mages - 14 days (1ea) 		0	
+8075	7731	1																			365		Balanced Two-piece Swimsuit for Mages - 14 days (1ea)		0	
+8076	7675	1																			900		Superior Swim Trunks Swimsuit for Knights - 30 days (1ea) 		0	
+8077	7674	1																			600		Superior Swim Trunks Swimsuit for Knights - 14 days (1ea) 		0	
+8078	7680	1																			900		Superior Swim Trunks Swimsuit for Archers - 30 days (1ea) 		0	
+8079	7679	1																			600		Superior Swim Trunks Swimsuit for Archers - 14 days (1ea) 		0	
+8080	7685	1																			900		Superior One-piece Swimsuit for Mages - 30 days (1ea) 		0	
+8081	7684	1																			600		Superior One-piece Swimsuit for Mages - 14 days (1ea) 		0	
+8082	31003	1																			900		Superior Oriental Garments for Knights - 30 days (1ea) 		0	
+8083	31002	1																			600		Superior Oriental Garments for Knights - 14 days (1ea) 		0	
+8084	31001	1																			365		Balanced Oriental Garments for Knights - 14 days (1ea) 		0	
+8085	31006	1																			900		Superior Oriental Garments for Archers - 30 days (1ea) 		0	
+8086	31005	1																			600		Superior Oriental Garments for Archers - 14 days (1ea) 		0	
+8087	31004	1																			365		Balanced Oriental Garments for Archers - 14 days (1ea) 		0	
+8088	31009	1																			900		Superior Oriental Garments for Mages - 30 days (1ea) 		0	
+8089	31008	1																			600		Superior Oriental Garments for Mages - 14 days (1ea) 		0	
+8090	31007	1																			365		Balanced Oriental Garments for Mages - 14 days (1ea) 		0	
+8091	12508	1																			900	New	Superior Devil Costume for Knights - 30 days (1ea)			
+8092	12507	1																			600	New	Superior Devil Costume for Knights - 14 days (1ea)			
+8093	12506	1																			365	New	Balanced Devil Costume for Knights - 14 days (1ea)			
+8094	12511	1																			900	New	Superior Devil Costume for Archers - 30 days (1ea)			
+8095	12510	1																			600	New	Superior Devil Costume for Archers - 14 days (1ea)			
+8096	12509	1																			365	New	Balanced Devil Costume for Archers - 14 days (1ea)			
+8097	12523	1																			900	New	Superior Devil Costume for Mages - 30 days (1ea)			
+8098	12522	1																			600	New	Superior Devil Costume for Mages - 14 days (1ea)			
+8099	12521	1																			365	New	Balanced Devil Costume for Mages - 14 days (1ea)			
+8100	11879	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for Knights - 30 days			
+8101	11878	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for Knights - 14 days			
+8102	11881	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for Archers - 30 days			
+8103	11880	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for Archers - 14 days			
+8104	11883	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for Mages - 30 days			
+8105	11882	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for Mages - 14 days			
+8112	57136	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Knight - 30 days		0	1
+8113	57137	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Archer - 30 days		0	1
+8114	57138	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Mage - 30 days		0	1
+8115	57146	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Knight - 14 days		0	1
+8116	57147	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Archer - 14 days		0	1
+8117	57148	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Mage - 14 days		0	1
+8118	57156	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Knight - 30 days		0	1
+8119	57157	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Archer - 30 days		0	1
+8120	57158	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Mage - 30 days		0	1
+8121	57166	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Knight - 14 days		0	1
+8122	57167	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Archer - 14 days		0	1
+8123	57168	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Mage - 14 days		0	1
+9001	7688	1																			340		Swim Trunks for Berserkers which help level up for 14 days. (1ea)		0	
+9002	7693	1																			340		One-piece Swimsuit for Hunters which helps level up for 14 days. (1ea)		0	
+9003	7698	1																			340		Swim Trunks for Sorcerers which helps level up for 14 days. (1ea)		0	
+9004	7781	1																			350		Guardian Armor for Berserkers which helps level up for 14 days. (1ea)		0	
+9005	7786	1																			350		Guardian Armor for Hunters which helps level up for 14 days. (1ea)		0	
+9006	7791	1																			350		Guardian Armor for Sorcerers which helps level up for 14 days. (1ea)		0	
+9007	7307	1																			900		Tuxedo for Berserkers which increases all stats for 30 days. (1ea)		0	
+9008	7306	1																			600		Tuxedo for Berserkers which increases all stats for 14 days. (1ea)		0	
+9009	7305	1																			355		Tuxedo for Berserkers which helps level up for 14 days. (1ea)		0	
+9010	7312	1																			900		Wedding Dress for Hunters which increases all stats for 30 days. (1ea)		0	
+9011	7311	1																			600		Wedding Dress for Hunters which increases all stats for 14 days. (1ea)		0	
+9012	7310	1																			355		Wedding Dress for Hunters which helps level up for 14 days. (1ea)		0	
+9013	7317	1																			900		Tuxedo for Sorcerers which increases all stats for 30 days. (1ea)		0	
+9014	7316	1																			600		Tuxedo for Sorcerers which increases all stats for 14 days. (1ea)		0	
+9015	7315	1																			355		Tuxedo for Sorcerers which helps level up for 14 days. (1ea)		0	
+9016	7350	1																			365		Santa Claus Suit for Berserkers which helps level up for 14 days. (1ea)		0	
+9017	7351	1																			420	Event	Santa Claus Suit for Berserkers which increases all stats for 14 days. (1ea)		0	
+9018	7352	1																			1057		Santa Claus Suit for Berserkers which increases all stats for 30 days. (1ea)		0	
+9019	7355	1																			365		Santa Claus Suit for Hunters which helps level up for 14 days. (1ea)		0	
+9020	7356	1																			420	Event	Santa Claus Suit for Hunters which increases all stats for 14 days. (1ea)		0	
+9021	7357	1																			1057		Santa Claus Suit for Hunters which increases all stats for 30 days. (1ea)		0	
+9022	7360	1																			365		Santa Claus Suit for Sorcerers which helps level up for 14 days. (1ea)		0	
+9023	7361	1																			420	Event	Santa Claus Suit for Sorcerers which increases all stats for 14 days. (1ea)		0	
+9024	7362	1																			1057		Santa Claus Suit for Sorcerers which increases all stats for 30 days. (1ea)		0	
+9025	11234	1																			900		Yellow Jumpsuit for Berserkers which increases all stats for 30 days. (1ea)		0	
+9026	11233	1																			600		Yellow Jumpsuit for Berserkers which increases all stats for 14 days. (1ea)		0	
+9027	11232	1																			360		Yellow Jumpsuit for Berserkers which helps level up for 14 days. (1ea)		0	
+9028	11237	1																			900		Yellow Jumpsuit for Hunters which increases all stats for 30 days. (1ea)		0	
+9029	11236	1																			600		Yellow Jumpsuit for Hunters which increases all stats for 14 days. (1ea)		0	
+9030	11235	1																			360		Yellow Jumpsuit for Hunters which helps level up for 14 days. (1ea)		0	
+9031	11240	1																			900		Yellow Jumpsuit for Sorcerers which increases all stats for 30 days. (1ea)		0	
+9032	11239	1																			600		Yellow Jumpsuit for Sorcerers which increases all stats for 14 days. (1ea)		0	
+9033	11238	1																			360		Yellow Jumpsuit for Sorcerers which helps level up for 14 days. (1ea)		0	
+9034	9156	1																			900		Monk's Robe for Berserkers which increases all stats for 30 days. (1ea)		0	
+9035	9155	1																			600		Monk's Robe for Berserkers which increases all stats for 14 days. (1ea)		0	
+9036	9154	1																			365		Monk's Robe for Berserkers which helps level up for 14 days. (1ea)		0	
+9037	9159	1																			900		Nun's Habit for Hunters which increases all stats for 30 days. (1ea)		0	
+9038	9158	1																			600		Nun's Habit for Hunters which increases all stats for 14 days. (1ea)		0	
+9039	9157	1																			365		Nun's Habit for Hunters which helps level up for 14 days. (1ea)		0	
+9040	9162	1																			900		Monk's Robe for Sorcerers which increases all stats for 30 days. (1ea)		0	
+9041	9161	1																			600		Monk's Robe for Sorcerers which increases all stats for 14 days. (1ea)		0	
+9042	9160	1																			365		Monk's Robe for Sorcerers which helps level up for 14 days. (1ea)		0	
+9043	12974	1																			600		Ghost Armor for Berserkers which increases all stats for 14 days. (1ea)		0	
+9044	12975	1																			600		Ghost Armor for Hunters which increases all stats for 14 days. (1ea)		0	
+9045	12976	1																			600		Ghost Armor for Sorcerers which increases all stats for 14 days. (1ea)		0	
+9046	11186	1																			900		Cowboy Outfit for Berserkers which increases all stats for 30 days. (1ea)		0	
+9047	11185	1																			600		Cowboy Outfit for Berserkers which increases all stats for 14 days. (1ea)		0	
+9048	11184	1																			365		Cowboy Outfit for Berserkers which helps level up for 14 days. (1ea)		0	
+9049	7272	1																			900		Maid Garments for Hunters which increases all stats for 30 days. (1ea)		0	
+9050	7271	1																			600		Maid Garments for Hunters which increases all stats for 14 days. (1ea)		0	
+9051	7270	1																			365		Maid Garments for Hunters which helps level up for 14 days. (1ea)		0	
+9052	11189	1																			900		Cowboy Outfit for Sorcerers which increases all stats for 30 days. (1ea)		0	
+9053	11188	1																			600		Cowboy Outfit for Sorcerers which increases all stats for 14 days. (1ea)		0	
+9054	11187	1																			365		Cowboy Outfit for Sorcerers which helps level up for 14 days. (1ea)		0	
+9055	11204	1																			900		Bold Armor for Berserkers which increases all stats for 30 days. (1ea)		0	
+9056	11203	1																			600		Bold Armor for Berserkers which increases all stats for 14 days. (1ea)		0	
+9057	11202	1																			365		Bold Armor for Berserkers which helps level up for 14 days. (1ea)		0	
+9058	11207	1																			900		Bold Armor for Hunters which increases all stats for 30 days. (1ea)		0	
+9059	11206	1																			600		Bold Armor for Hunters which increases all stats for 14 days. (1ea)		0	
+9060	11205	1																			365		Bold Armor for Hunters which helps level up for 14 days. (1ea)		0	
+9061	11210	1																			900		Bold Armor for Sorcerers which increases all stats for 30 days. (1ea)		0	
+9062	11209	1																			600		Bold Armor for Sorcerers which increases all stats for 14 days. (1ea)		0	
+9063	11208	1																			365		Bold Armor for Sorcerers which helps level up for 14 days. (1ea)		0	
+9064	11566	1																			649		Frenzied Panda for Berserkers which increases all stats for 14 days. (1ea)		0	
+9065	11568	1																			649		Frenzied Panda for Hunters which increases all stats for 14 days. (1ea)		0	
+9066	11570	1																			649		Frenzied Panda for Sorcerers which increases all stats for 14 days. (1ea)		0	
+9067	7738	1																			1510		Superior Swim Briefs for Berserkers - 30 days (1ea) 		0	
+9068	7737	1																			810		Superior Swim Briefs for Berserkers - 14 days (1ea) 		0	
+9069	7736	1																			365		Balanced Swim Briefs for Berserkers - 14 days (1ea)		0	
+9070	7743	1																			1510		Superior Two-piece Swimsuit for Hunters - 30 days (1ea) 		0	
+9071	7742	1																			810		Superior Two-piece Swimsuit for Hunters - 14 days (1ea) 		0	
+9072	7741	1																			365		Balanced Two-piece Swimsuit for Hunters - 14 days (1ea)		0	
+9073	7748	1																			1510		Superior Swim Jammers for Sorcerers - 30 days (1ea) 		0	
+9074	7747	1																			810		Superior Swim Jammers for Sorcerers - 14 days (1ea) 		0	
+9075	7746	1																			365		Balanced Swim Jammers for Sorcerers - 14 days (1ea)		0	
+9076	7690	1																			900		Superior Swim Trunks Swimsuit for Berserkers - 30 days (1ea) 		0	
+9077	7689	1																			600		Superior Swim Trunks Swimsuit for Berserkers - 14 days (1ea) 		0	
+9078	7695	1																			900		Superior One-piece Swimsuit for Hunters - 30 days (1ea) 		0	
+9079	7694	1																			600		Superior One-piece Swimsuit for Hunters - 14 days (1ea) 		0	
+9080	7700	1																			900		Superior Swim Trunks Swimsuit for Sorcerers - 30 days (1ea) 		0	
+9081	7699	1																			600		Superior Swim Trunks Swimsuit for Sorcerers - 14 days (1ea) 		0	
+9082	31012	1																			900		Superior Oriental Garments for Berserkers - 30 days (1ea) 		0	
+9083	31011	1																			600		Superior Oriental Garments for Berserkers - 14 days (1ea) 		0	
+9084	31010	1																			365		Balanced Oriental Garments for Berserkers - 14 days (1ea) 		0	
+9085	31015	1																			900		Superior Oriental Garments for Hunters - 30 days (1ea) 		0	
+9086	31014	1																			600		Superior Oriental Garments for Hunters - 14 days (1ea) 		0	
+9087	31013	1																			365		Balanced Oriental Garments for Hunters - 14 days (1ea) 		0	
+9088	31018	1																			900		Superior Oriental Garments for Sorcerers - 30 days (1ea) 		0	
+9089	31017	1																			600		Superior Oriental Garments for Sorcerers - 14 days (1ea) 		0	
+9090	31016	1																			365		Balanced Oriental Garments for Sorcerers - 14 days (1ea) 		0	
+9091	12514	1																			900	New	Superior Devil Costume for Berserkers - 30 days (1ea)			
+9092	12513	1																			600	New	Superior Devil Costume for Berserkers - 14 days (1ea)			
+9093	12512	1																			365	New	Balanced Devil Costume for Berserkers - 14 days (1ea)			
+9094	12526	1																			900	New	Superior Devil Costume for Hunters - 30 days (1ea)			
+9095	12525	1																			600	New	Superior Devil Costume for Hunters - 14 days (1ea)			
+9096	12524	1																			365	New	Balanced Devil Costume for Hunters - 14 days (1ea)			
+9097	12517	1																			900	New	Superior Devil Costume for Sorcerers - 30 days (1ea)			
+9098	12516	1																			600	New	Superior Devil Costume for Sorcerers - 14 days (1ea)			
+9099	12515	1																			365	New	Balanced Devil Costume for Sorcerers - 14 days (1ea)			
+9100	11885	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for Berserkers - 30 days			
+9101	11884	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for Berserkers - 14 days			
+9102	11887	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for Hunters - 30 days			
+9103	11886	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for Hunters - 14 days			
+9104	11889	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for Sorcerers - 30 days			
+9105	11888	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for Sorcerers - 14 days			
+9112	57139	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Berserker - 30 days		0	1
+9113	57140	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Hunter - 30 days		0	1
+9114	57141	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Sorcerer - 30 days		0	1
+9115	57149	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Berserker - 14 days		0	1
+9116	57150	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Hunter - 14 days		0	1
+9117	57151	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Sorcerer - 14 days		0	1
+9118	57159	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Berserker - 30 days		0	1
+9119	57160	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Hunter - 30 days		0	1
+9120	57161	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Sorcerer - 30 days		0	1
+9121	57169	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Berserker - 14 days		0	1
+9122	57170	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Hunter - 14 days		0	1
+9123	57171	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Sorcerer - 14 days		0	1
+10001	7708	1																			340		One-piece Swimsuit for Rangers which helps level up for 14 days. (1ea)		0	
+10002	7713	1																			340		One-piece Swimsuit for Elementalists which helps level up for 14 days. (1ea)		0	
+10003	7703	1																			340		One-piece Swimsuit for Swashbucklers which helps level up for 14 days. (1ea)		0	
+10004	7801	1																			350		Guardian Armor for Rangers which helps level up for 14 days. (1ea)		0	
+10005	7806	1																			350		Guardian Armor for Elementalists which help level up for 14 days. (1ea)		0	
+10006	7796	1																			350		Guardian Armor for Swashbucklers which helps level up for 14 days. (1ea)		0	
+10007	7322	1																			900		Wedding Dress for Swashbucklers which increases all stats for 30 days. (1ea)		0	
+10008	7321	1																			600		Wedding Dress for Swashbucklers which increases all stats for 14 days. (1ea)		0	
+10009	7320	1																			355		Wedding Dress for Swashbucklers which helps level up for 14 days. (1ea)		0	
+10010	7327	1																			900		Wedding Dress for Rangers which increases all stats for 30 days. (1ea)		0	
+10011	7326	1																			600		Wedding Dress for Rangers which increases all stats for 14 days. (1ea)		0	
+10012	7325	1																			355		Wedding Dress for Rangers which helps level up for 14 days. (1ea)		0	
+10013	7332	1																			900		Wedding Dress for Elementalists which increases all stats for 30 days. (1ea)		0	
+10014	7331	1																			600		Wedding Dress for Elementalists which increases all stats for 14 days. (1ea)		0	
+10015	7330	1																			355		Wedding Dress for Elementalists which helps level up for 14 days. (1ea)		0	
+10016	7365	1																			365		Santa Claus Suit for Swashbucklers which helps level up for 14 days. (1ea)		0	
+10017	7366	1																			420	Event	Santa Claus Suit for Swashbucklers which increases all stats for 14 days. (1ea)		0	
+10018	7367	1																			1057		Santa Claus Suit for Swashbucklers which increases all stats for 30 days. (1ea)		0	
+10019	7370	1																			365		Santa Claus Suit for Rangers which helps level up for 14 days. (1ea)		0	
+10020	7371	1																			420	Event	Santa Claus Suit for Rangers which increases all stats for 14 days. (1ea)		0	
+10021	7372	1																			1057		Santa Claus Suit for Rangers which increases all stats for 30 days. (1ea)		0	
+10022	7375	1																			365		Santa Claus Suit for Elementalists which helps level up for 14 days. (1ea)		0	
+10023	7376	1																			420	Event	Santa Claus Suit for Elementalists which increases all stats for 14 days. (1ea)		0	
+10024	7377	1																			1057		Santa Claus Suit for Elementalists which increases all stats for 30 days. (1ea)		0	
+10025	11243	1																			900		Yellow Jumpsuit for Swashbucklers which increases all stats for 30 days. (1ea)		0	
+10026	11242	1																			600		Yellow Jumpsuit for Swashbucklers which increases all stats for 14 days. (1ea)		0	
+10027	11241	1																			360		Yellow Jumpsuit for Swashbucklers which helps level up for 14 days. (1ea)		0	
+10028	11246	1																			900		Yellow Jumpsuit for Rangers which increases all stats for 30 days. (1ea)		0	
+10029	11245	1																			600		Yellow Jumpsuit for Rangers which increases all stats for 14 days. (1ea)		0	
+10030	11244	1																			360		Yellow Jumpsuit for Rangers which helps level up for 14 days. (1ea)		0	
+10031	11249	1																			900		Yellow Jumpsuit for Elementalists which increases all stats for 30 days. (1ea)		0	
+10032	11248	1																			600		Yellow Jumpsuit for Elementalists which increases all stats for 14 days. (1ea)		0	
+10033	11247	1																			360		Yellow Jumpsuit for Elementalists which helps level up for 14 days. (1ea)		0	
+10034	9165	1																			900		Nun's Habit for Swashbucklers which increases all stats for 30 days. (1ea)		0	
+10035	9164	1																			600		Nun's Habit for Swashbucklers which increases all stats for 14 days. (1ea)		0	
+10036	9163	1																			365		Nun's Habit for Swashbucklers which helps level up for 14 days. (1ea)		0	
+10037	9168	1																			900		Nun's Habit for Rangers which increases all stats for 30 days. (1ea)		0	
+10038	9167	1																			600		Nun's Habit for Rangers which increases all stats for 14 days. (1ea)		0	
+10039	9166	1																			365		Nun's Habit for Rangers which helps level up for 14 days. (1ea)		0	
+10040	9171	1																			900		Nun's Habit for Elementalists which increases all stats for 30 days. (1ea)		0	
+10041	9170	1																			600		Nun's Habit for Elementalists which increases all stats for 14 days. (1ea)		0	
+10042	9169	1																			365		Nun's Habit for Elementalists which helps level up for 14 days. (1ea)		0	
+10043	12977	1																			600		Ghost Armor for Swashbucklers which increases all stats for 14 days. (1ea)		0	
+10044	12978	1																			600		Ghost Armor for Rangers which increases all stats for 14 days. (1ea)		0	
+10045	12979	1																			600		Ghost Armor for Elementalists which increases all stats for 14 days. (1ea)		0	
+10046	7277	1																			900		Maid Garments for Swashbucklers which increases all stats for 30 days. (1ea)		0	
+10047	7276	1																			600		Maid Garments for Swashbucklers which increases all stats for 14 days. (1ea)		0	
+10048	7275	1																			365		Maid Garments for Swashbucklers which helps level up for 14 days. (1ea)		0	
+10049	7282	1																			900		Maid Garments for Rangers which increases all stats for 30 days. (1ea)		0	
+10050	7281	1																			600		Maid Garments for Rangers which increases all stats for 14 days. (1ea)		0	
+10051	7280	1																			365		Maid Garments for Rangers which helps level up for 14 days. (1ea)		0	
+10052	7287	1																			900		Maid Garments for Elementalists which increases all stats for 30 days. (1ea)		0	
+10053	7286	1																			600		Maid Garments for Elementalists which increases all stats for 14 days. (1ea)		0	
+10054	7285	1																			365		Maid Garments for Elementalists which helps level up for 14 days. (1ea)		0	
+10055	11213	1																			900		Bold Armor for Swashbucklers which increases all stats for 30 days. (1ea)		0	
+10056	11212	1																			600		Bold Armor for Swashbucklers which increases all stats for 14 days. (1ea)		0	
+10057	11211	1																			365		Bold Armor for Swashbucklers which helps level up for 14 days. (1ea)		0	
+10058	11216	1																			900		Bold Armor for Rangers which increases all stats for 30 days. (1ea)		0	
+10059	11215	1																			600		Bold Armor for Rangers which increases all stats for 14 days. (1ea)		0	
+10060	11214	1																			365		Bold Armor for Rangers which helps level up for 14 days. (1ea)		0	
+10061	11219	1																			900		Bold Armor for Elementalists which increases all stats for 30 days. (1ea)		0	
+10062	11218	1																			600		Bold Armor for Elementalists which increases all stats for 14 days. (1ea)		0	
+10063	11217	1																			365		Bold Armor for Elementalists which helps level up for 14 days. (1ea)		0	
+10064	11572	1																			649		Frenzied Panda for Swashbucklers which increases all stats for 14 days. (1ea)		0	
+10065	11574	1																			649		Frenzied Panda for Rangers which increases all stats for 14 days. (1ea)		0	
+10066	11576	1																			649		Frenzied Panda for Elementalists which increases all stats for 14 days. (1ea)		0	
+10067	7753	1																			1510		Superior Two-piece Swimsuit for Swashbucklers - 30 days (1ea) 		0	
+10068	7752	1																			810		Superior Two-piece Swimsuit for Swashbucklers - 14 days (1ea) 		0	
+10069	7751	1																			365		Balanced Two-piece Swimsuit for Swashbucklers - 14 days (1ea)		0	
+10070	7758	1																			1510		Superior Two-piece Swimsuit for Rangers - 30 days (1ea) 		0	
+10071	7757	1																			810		Superior Two-piece Swimsuit for Rangers - 14 days (1ea) 		0	
+10072	7756	1																			365		Balanced Two-piece Swimsuit for Rangers - 14 days (1ea)		0	
+10073	7763	1																			1510		Superior Two-piece Swimsuit for Elementalists - 30 days (1ea) 		0	
+10074	7762	1																			810		Superior Two-piece Swimsuit for Elementalists - 14 days (1ea) 		0	
+10075	7761	1																			365		Balanced Two-piece Swimsuit for Elementalists - 14 days (1ea)		0	
+10076	7705	1																			900		Superior One-piece Swimsuit for Swashbucklers - 30 days (1ea) 		0	
+10077	7704	1																			600		Superior One-piece Swimsuit for Swashbucklers - 14 days (1ea) 		0	
+10078	7710	1																			900		Superior One-piece Swimsuit for Rangers - 30 days (1ea) 		0	
+10079	7709	1																			600		Superior One-piece Swimsuit for Rangers - 14 days (1ea) 		0	
+10080	7715	1																			900		Superior One-piece Swimsuit for Elementalists - 30 days (1ea) 		0	
+10081	7714	1																			600		Superior One-piece Swimsuit for Elementalists - 14 days (1ea) 		0	
+10082	31021	1																			900		Superior Oriental Garments for Swashbucklers - 30 days (1ea) 		0	
+10083	31020	1																			600		Superior Oriental Garments for Swashbucklers - 14 days (1ea) 		0	
+10084	31019	1																			365		Balanced Oriental Garments for Swashbucklers - 14 days (1ea) 		0	
+10085	31024	1																			900		Superior Oriental Garments for Rangers - 30 days (1ea) 		0	
+10086	31023	1																			600		Superior Oriental Garments for Rangers - 14 days (1ea) 		0	
+10087	31022	1																			365		Balanced Oriental Garments for Rangers - 14 days (1ea) 		0	
+10088	31027	1																			900		Superior Oriental Garments for Elementalists - 30 days (1ea) 		0	
+10089	31026	1																			600		Superior Oriental Garments for Elementalists - 14 days (1ea) 		0	
+10090	31025	1																			365		Balanced Oriental Garments for Elementalists - 14 days (1ea) 		0	
+10091	12535	1																			900	New	Superior Devil Costume for Swashbucklers - 30 days (1ea)			
+10092	12534	1																			600	New	Superior Devil Costume for Swashbucklers - 14 days (1ea)			
+10093	12533	1																			365	New	Balanced Devil Costume for Swashbucklers - 14 days (1ea)			
+10094	12530	1																			900	New	Superior Devil Costume for Rangers - 30 days (1ea)			
+10095	12529	1																			600	New	Superior Devil Costume for Rangers - 14 days (1ea)			
+10096	12527	1																			365	New	Balanced Devil Costume for Rangers - 14 days (1ea)			
+10097	12532	1																			900	New	Superior Devil Costume for Elementalists - 30 days (1ea)			
+10098	12528	1																			600	New	Superior Devil Costume for Elementalists - 14 days (1ea)			
+10099	12531	1																			365	New	Balanced Devil Costume for Elementalists - 14 days (1ea)			
+10100	11891	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for Swashbucklers - 30 days			
+10101	11890	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for Swashbucklers - 14 days			
+10102	11893	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for Rangers - 30 days			
+10103	11892	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for Rangers - 14 days			
+10104	11895	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for Elementalists - 30 days			
+10105	11894	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for Elementalists - 14 days			
+10112	57142	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Swashbuckler - 30 days		0	1
+10113	57143	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Ranger - 30 days		0	1
+10114	57144	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Elementalist - 30 days		0	1
+10115	57152	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Swashbuckler - 14 days		0	1
+10116	57153	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Ranger - 14 days		0	1
+10117	57154	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Elementalist - 14 days		0	1
+10118	57162	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Swashbuckler - 30 days		0	1
+10119	57163	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Ranger - 30 days		0	1
+10120	57164	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Elementalist - 30 days		0	1
+10121	57172	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Swashbuckler - 14 days		0	1
+10122	57173	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Ranger - 14 days		0	1
+10123	57174	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Elementalist - 14 days		0	1
+11001	31030	1																			900		Superior Oriental Garments for DragonScions - 30 days (1ea) 		0	
+11002	31029	1																			600		Superior Oriental Garments for DragonScions - 14 days (1ea) 		0	
+11003	31028	1																			365		Balanced Oriental Garments for DragonScions - 14 days (1ea) 		0	
+11004	9815	1																			365	Event	Santa Claus Suit for Dragonscion which helps level up for 14 days. (1ea)		0	
+11005	9816	1																			420	Event	Santa Claus Suit for Dragonscion which increases all stats for 14 days. (1ea)		0	
+11006	9817	1																			1057	Event	Santa Claus Suit for Dragonscion which increases all stats for 30 days. (1ea)		0	
+11007	12520	1																			900	New	Superior Devil Costume for DragonScions - 30 days (1ea)			
+11008	12519	1																			600	New	Superior Devil Costume for DragonScions - 14 days (1ea)			
+11009	12518	1																			365	New	Balanced Devil Costume for DragonScions - 14 days (1ea)			
+11010	11897	1																			630	Event	Limited Offer - 30%off Frenzied Swimsuit for DragonScions - 30 days			
+11011	11896	1																			420	Event	Limited Offer - 30%off Frenzied Swimsuit for DragonScions - 14 days			
+11017	57145	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Dragonscion - 30 days		0	1
+11018	57155	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Angry Black Pumpkin Head for Dragonscion - 14 days		0	1
+11019	57165	1	57186	1	57187	1															450	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Dragonscion- 30 days		0	1
+11020	57175	1	57186	1	57187	1															300	Event	Limitted Offer! Absolute Weeping Black Pumpkin Head for Dragonscion- 14 days		0	1
+20001	6195	1																			0	GPREMIUM	Max. HP +40% for 60 min. Free item for a Premium Service user. (1ea)		40	
+20002	6196	1																			0	GPREMIUM	Attack Speed +20% for 60 min. Free item for a Premium Service user. (1ea)		40	
+20003	6197	1																			0	GPREMIUM	Defense +10 for 60 min. Free item for a Premium Service user. (1ea)		40	
+20004	6198	1																			0	GPREMIUM	Movement Speed +25% for 60 min. Free item for a Premium Service user. (1ea)		40	
+20005	6199	1																			0	GPREMIUM	Dodge+28%,Skill Block+20% for 60 min. Free item for a Premium Service user. (1ea)		40	
+20011	12969	1																			0	GPREMIUM	Scroll to summon Premium-Pet for a Premium Service User Only. (1ea)		40	
+1065	42082	1	9009	1	9012	1	7716	1													200	Event	Super Talismans Package to advance your experience for a day		0	
+1066	42082	1	9009	1	9012	1	7716	1	42083	1	42083	1	42083	1							200	Event	3 Serazarans included! Super Talismans Package for Trainees		0	
+1067	42084	1	11256	1	11256	1	11082	999	6273	99											999	Event	Limited Offer 2 Marvel Scrolls Package at a reduced price		0	
+1068	42085	1	6242	1	6242	1	11082	999	6273	99											728	Event	Limited Offer 2 Wing Chests Package at a reduced price		0	1
+1069	42086	1	9141	1	9141	1	11082	999	6273	99											728	Event	Limited Offer 2 Cloak Chests Package at a reduced price		0	1
+1070	42087	1	9142	1	9142	1	9142	1	11082	999	6273	99									630	Event	Limited Offer 3 Ring Spirit Chests Package at a reduced price		0	1
+1071	7436	99																			2551	Event	Limited Time Offer 99 Fortune Gate Passes at a reduced price			1
+2001	11060	10000																			63	Event	Low Price Lens Stone for Users below Lv 40		0	
+2002	11061	10																			106	Event	Low Price Resurrection Orb for Users below Lv 40		0	
+2003	11032	5																			99	Event	Low Price Blessed Buff Potion for Users below Lv 40		0	
+2004	11033	1																			60	Event	Low Price Talisman of Awakening for Users below Lv 40		0	
+2005	11048	1	11060	10000	11061	10	11032	5	11018	1											540	Event	Low Price Superior Item package for Knights below Lv 40		0	
+2006	11049	1	11060	10000	11061	10	11032	5	11019	1											540	Event	Low Price Superior Item package for Archers below Lv 40		0	
+2007	11050	1	11060	10000	11061	10	11032	5	11020	1											540	Event	Low Price Superior Item package for Mages below Lv 40		0	
+2008	11051	1	11060	10000	11061	10	11032	5	11021	1											540	Event	Low Price Superior Item package for Berserkers below Lv 40		0	
+2009	11052	1	11060	10000	11061	10	11032	5	11022	1											540	Event	Low Price Superior Item package for Hunters below Lv 40		0	
+2010	11053	1	11060	10000	11061	10	11032	5	11023	1											540	Event	Low Price Superior Item package for Sorcerers below Lv 40		0	
+2011	11054	1	11060	10000	11061	10	11032	5	11024	1											540	Event	Low Price Superior Item package for Swashbucklers below Lv 40		0	
+2012	11055	1	11060	10000	11061	10	11032	5	11025	1											540	Event	Low Price Superior Item package for Rangers below Lv 40		0	
+2013	11056	1	11060	10000	11061	10	11032	5	11026	1											540	Event	Low Price Superior Item package for Elementalists below Lv 40		0	
+2014	11057	1	11060	10000	11061	10	11032	5	11027	1											540	Event	Low Price Superior Item package for DragonScions below Lv 40		0	
+2015	50127	1																			10	Event	A special ticket which brings huge reward for the win of Amaterasu (1ea)		0	
+2016	50127	10																			100	Event	A special ticket which brings huge reward for the win of Amaterasu (10ea)		0	
+2017	50127	50																			500	Event	A special ticket which brings huge reward for the win of Amaterasu (50ea)		0	
+2018	50128	1																			10	Event	A special ticket which brings huge reward for the win of DivisionRune (1ea)		0	
+2019	50128	10																			100	Event	A special ticket which brings huge reward for the win of DivisionRune (10ea)		0	
+2020	50128	50																			500	Event	A special ticket which brings huge reward for the win of DivisionRune (50ea)		0	
+2021	50129	1																			10	Event	A special ticket which brings huge reward for the win of Freresdarmes (1ea)		0	
+2022	50129	10																			100	Event	A special ticket which brings huge reward for the win of Freresdarmes (10ea)		0	
+2023	50129	50																			500	Event	A special ticket which brings huge reward for the win of Freresdarmes (50ea)		0	
+2024	50130	1																			10	Event	A special ticket which brings huge reward for the win of Legacy (1ea)		0	
+2025	50130	10																			100	Event	A special ticket which brings huge reward for the win of Legacy (10ea)		0	
+2026	50130	50																			500	Event	A special ticket which brings huge reward for the win of Legacy (50ea)		0	
+8106	20557	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for Knights - 30 days		0	
+8107	20547	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for Knights - 14 days		0	
+8108	20558	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for Archers - 30 days		0	
+8109	20548	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for Archers - 14 days		0	
+8110	20559	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for Mages - 30 days		0	
+8111	20549	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for Mages - 14 days		0	
+9106	20560	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for Berserkers - 30 days		0	
+9107	20550	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for Berserkers - 14 days		0	
+9108	20561	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for Hunters - 30 days		0	
+9109	20551	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for Hunters - 14 days		0	
+9110	20562	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for Sorcerers - 30 days		0	
+9111	20552	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for Sorcerers - 14 days		0	
+10106	20563	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for Swashbucklers - 30 days		0	
+10107	20553	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for Swashbucklers - 14 days		0	
+10108	20564	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for Rangers - 30 days		0	
+10109	20554	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for Rangers - 14 days		0	
+10110	20565	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for Elementalists - 30 days		0	
+10111	20555	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for Elementalists - 14 days		0	
+11015	20566	1																			630	Event	Limited Offer! Frenzied Pumpkin Head for DragonScions - 30 days		0	
+11016	20556	1																			420	Event	Limited Offer! Frenzied Pumpkin Head for DragonScions - 14 days		0	

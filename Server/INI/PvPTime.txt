@@ -1,0 +1,5 @@
+Status	Time
+ready	16:55
+start	17:00
+reward	17:10
+rewardend	17:20

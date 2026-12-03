@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="EUC-KR" standalone="yes"?>
+<!-- TPack 관련 설정 파일 -->
+<!-- TPack 혜택을 더 추가하고 싶으면 <Benefit> 밑에다가 노드를 추가합니다. -->
+<!-- 그리고 꼭 서버 프로그래머에게 말씀해주세요. -->
+<TPack>
+	<Benefit>
+		<Exp>20</Exp>
+		<Drop>20</Drop>
+		<Gheld>20</Gheld>
+		<Convert>20</Convert>
+		<Charisma>100</Charisma>
+	</Benefit>
+</TPack>
