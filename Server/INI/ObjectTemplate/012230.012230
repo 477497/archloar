@@ -1,0 +1,23 @@
+[12230]
+ModuleData1=ApmObject
+Name=ºñ¹Ðµ¿±¼ µ¢Äð³ª¹«01
+ObjectType=257
+ModuleData2=AgcmObject
+Category=Tree1
+ObjectType=256
+COLLISION_DFF=M2_tr_C_07.rws
+RidableMaterialType=0
+OCTREE_MAXBBOX=-36.227425:137.274307:-153.783661:-36.227425:137.274307:45.584114:45.877819:137.274307:-153.783661:45.877819:137.274307:45.584114
+DFF=0:M2_tr_C_07.rws
+BSPHERE=0:-66.207802:96.129097:274.44101:1712.699951
+DID_NOT_FINISH_KOREA=1
+DID_NOT_FINISH_CHINA=1
+DID_NOT_FINISH_WESTERN=1
+DID_NOT_FINISH_JAPAN=1
+ModuleData3=ApmEventManager
+ModuleData4=AgcmEventEffect
+EnumEnd=0
+ModuleData5=AgcmPreLODManager
+EnumEnd=0
+ModuleData6=AgcmGeometryDataManager
+EnumEnd=0
