@@ -1,0 +1,2311 @@
+<?xml version="1.0" encoding="EUC-KR" standalone="yes"?>
+<NpcDialog>
+	<MessageBox>
+		<Group_1>
+			<Message_1>Can&apos;t exchange items in this state. Cancel metamorphosis and try again.</Message_1>
+			<Message_2>Click [OK] to transport.</Message_2>
+			<Message_4>Can&apos;t use the Chaotic Frontier portal while you&apos;re transformed or mounted. Cancel metamorphosis or mount and try again.</Message_4>
+			<Message_5>You don&apos;t have the passport.</Message_5>
+			<Message_6>Alert) - Can&apos;t use the Chaotic Frontier portal while transformed or mounted. Cancel metamorphosis or mount and try again.</Message_6>
+			<Message_7>Click [OK] to move to the town.</Message_7>
+		</Group_1>
+		<Group_2>
+			<Message_1>Alert) - Can&apos;t use the portal while transformed or mounted. Cancel metamorphosis or mount and try again.</Message_1>
+			<Message_2>Click [OK] to move to the Guild Battle Square.</Message_2>
+			<Message_3>You don&apos;t have the Oracle Ticket.</Message_3>
+			<Message_4>This is only for the users from level 21 to 30.</Message_4>
+			<Message_5>This is only for the users from level 31 to 40.</Message_5>
+			<Message_6>This is only for the users from level 41 to 50.</Message_6>
+			<Message_7>This is only for the users from level 51 to 60.</Message_7>
+			<Message_8>This is only for the users from level 61 to 70.</Message_8>
+			<Message_9>This is only for the users from level 71 to 80.</Message_9>
+			<Message_10>This is only for the users from level 81 to 99.</Message_10>
+			<Message_11>This is only for the Human race.</Message_11>
+			<Message_12>This is only for the Knight, Berserker and Swashbuckler classes.</Message_12>
+			<Message_13>This is only for the Archer, Hunter and Ranger classes.</Message_13>
+			<Message_14>This is only for the Mage, Sorcerer and Elementalist classes.</Message_14>
+			<Message_15>10 Gold Coins of the Rich can be traded for 5000 Lens Stones. Would you proceed?</Message_15>
+			<Message_16>1 Gold Coin of the Rich can be traded for 99 Med. Elemental Potions. Would you proceed?</Message_16>
+			<Message_17>This is only for the Orc race.</Message_17>
+			<Message_18>This is only for the MoonElf race.</Message_18>
+		</Group_2>
+		<Group_5> <!--support_event.lua-->
+			<Message_1>Your level does not belong to this Level Up event.</Message_1>
+			<Message_2>Level Up event item has been granted.</Message_2>
+			<Message_3>Level Up event item already has been granted.</Message_3>
+			<Message_4>Either the account or character is not suitable to this event.</Message_4>
+			<Message_5>The inventory does not have enough slots to store.</Message_5>
+			<Message_6>The items for 1st place of TOP 10 guilds have been granted to guild master.</Message_6>	
+			<Message_7>The item already has been granted to either the account or character.</Message_7>
+			<Message_8>The items for 1st place guild have been granted to guild member.</Message_8>
+			<Message_9>The items for 2nd place guild have been granted to guild master.</Message_9>
+			<Message_10>The items for 2nd place guild have been granted to guild member.</Message_10>
+			<Message_11>The items for 3rd to 5th place guilds have been granted to guild master.</Message_11>
+			<Message_12>The items for 3rd to 5th place guilds have been granted to guild member.</Message_12>
+			<Message_13>The items for 6th to 10th place guilds have been granted to guild master.</Message_13>
+			<Message_14>The items for 6th to 10th place guilds have been granted to guild member.</Message_14>
+			<Message_15>The Event item has been granted.</Message_15>
+			<Message_16>Your level does not belong to this event.</Message_16>
+			<Message_17>The Event item already has been granted.</Message_17>
+		</Group_5>
+		<Group_3> <!--support_event.lua-->
+			<Message_1>Swash can be exchanged to Red Sign Ring&lt;5days&gt;Do you want to exchange?</Message_1>
+			<Message_2>Buckler can be exchanged to Necklace of Survival&lt;5days&gt;Do you want to exchange?</Message_2>
+			<Message_3>Swashbuckler can be exchanged to Barom Ring&lt;10days&gt;,Necklace of Fortune&lt;10days&gt;Do you want to exchange?</Message_3>
+			<Message_6>The Guild prizes have been granted to guild master.</Message_6>
+			<Message_7>The Guild prizes have been granted to guild member.</Message_7>
+			<Message_8>The Attendance event item has been granted.</Message_8>
+			<Message_9>The Migration Gift item has been granted.</Message_9>
+			<Message_12>Your today&apos;s attendance is checked.</Message_12>
+			<Message_14>Item exchange has completed.</Message_14>
+			<Message_15>Cannot be proceed the item exchange. Make sure the number of carrying items are correct, and try again.</Message_15>
+			<Message_20>4 Stamps can be exchanged to Lucky Charm&lt;1day&gt;Do you want to exchange?</Message_20>
+			<Message_21>9 Stamps can be exchanged to Talisman of Awakening&lt;1day&gt;Do you want to exchange?</Message_21>
+			<Message_22>14 Stamps can be exchanged to Talisman of Heavenly Luck&lt;3days&gt;Do you want to exchange?</Message_22>
+			<Message_23>23 Stamps can be exchanged to Cloak of Elemental Mastery&lt;14days&gt;Do you want to exchange?</Message_23>
+			<Message_24>The gifts will be given to whom completes for the real-time transfer from Oct 15.</Message_24>
+			<Message_25>5 Stamps can be exchanged to 1 Kitty Lv 1 &lt;1days&gt; Do you want to exchange?</Message_25>
+			<Message_26>8 Stamps can be exchanged to 1 Kitty Lv 2 &lt;1days&gt; Do you want to exchange?</Message_26>
+			<Message_27>12 Stamps can be exchanged to 1 Fragment of Ashtal and Doggy Lv 3 &lt;1days&gt; Do you want to exchange?</Message_27>
+			<Message_28>15 Stamps can be exchanged to 1 Scion Prayer Stone and Doggy Lv 4 &lt;1days&gt; Do you want to exchange?</Message_28>
+			<Message_29>The gift for Forum Event Winner has been granted.</Message_29>
+			<Message_30>World Championship registration is not yet available. Details of this event is available on the web.</Message_30>
+			<Message_31>Your character profile will be copied to event server when you press OK. (Attention! You can register only once.)</Message_31>
+			<Message_32>Click [OK] to complete the World Championship application.</Message_32>
+			<Message_33>Your request to enter the World Championship is now submitted.</Message_33>
+			<Message_34>You have now completed the World Championship application.</Message_34>
+			<Message_35>Time Attack Event Winners&apos; Gifts have been granted.</Message_35>	
+			<Message_36>Empty the inventory slot at least 1 or more.</Message_36>
+			<Message_37>Returned Warriors&apos; gifts have been granted.</Message_37>
+			<Message_38>Returned Warriors&apos; gifts are limited between level 10 to 99.</Message_38>
+			<Message_39>Empty the inventory slot at least 2 or more.</Message_39>
+			<Message_40>Presents for the VIP have been given.</Message_40>
+			<Message_41>Returned Warriors&apos; gifts are limited between level 30 to 99.</Message_41>
+			<Message_42>Empty the inventory slot at least 4 or more.</Message_42>
+			<Message_43>Empty the inventory slot at least 3 or more.</Message_43>
+			<Message_44>Archon Transfer event item has been granted.</Message_44>
+			<Message_45>10 Stamps can be exchanged to 1 Attack Prayer Stone&lt;Lv5&gt; and Stamina Prayer Stone&lt;Lv5&gt; Do you want to exchange?</Message_45>
+			<Message_46>15 Stamps can be exchanged to 1 Attack Prayer Stone&lt;Lv5&gt; and Stamina Prayer Stone&lt;Lv5&gt; and Physical Resistance Prayer Stone&lt;Lv5&gt; Do you want to exchange?</Message_46>
+			<Message_47>24 Stamps can be exchanged to 1 Attack Prayer Stone&lt;Lv5&gt; and Stamina Prayer Stone&lt;Lv5&gt; and Physical Resistance Prayer Stone&lt;Lv5&gt; and Critical Hit Prayer Stone&lt;Lv5&gt; and Quickness Prayer Stone&lt;Lv5&gt; Do you want to exchange?</Message_47>
+			<Message_48>Only be exchanged once a day.</Message_48>
+			<Message_49>Would you exchange 1 Red-Bean Sherbet, Green Tea Sherbet, and Fruit Ice for 1 Attendance Stamp?</Message_49>
+			<Message_50>Reward for Recruitee event item has been granted.</Message_50>
+			<Message_51>Reward for Recruiter event item has been granted.</Message_51>
+			<Message_52>Moonelf’s Blessing has been casted.</Message_52>
+			<Message_53>Either Metamorphosis condition or not a Moonelf race character is not suitable for this event.</Message_53>
+			<Message_54>Moonelf Gifts for new lvl70s has been granted.</Message_54>
+			<Message_55>Empty the inventory slot at least 10 or more.</Message_55>
+			<Message_56>The reward has been granted.</Message_56>
+		</Group_3>
+		<Group_800>
+			<Message_1>Event will be available on June 03, 2010</Message_1>
+		</Group_800>
+		<Group_1000><!-- 이름 변경 주문서 -->
+			<Message_1>Soon as you confirm, changing the character name is available on the Character Selection window.</Message_1>
+			<Message_2>Archlord cannot use this service.</Message_2>
+			<Message_3>If you are part of a guild, you cannot use this service.</Message_3>
+			<Message_4>If your item is put out on sale, you can&apos;t use this service.</Message_4>
+			<Message_5>You do not have a Incantation Letter of Name Change.</Message_5>
+			<Message_6>Soon as you confirm, changing the character name is available.</Message_6>
+			<Message_7>Please wait.</Message_7>
+			<Message_8>Failed to change the name.</Message_8>
+			<Message_9>Wanted villain can&apos;t use this service.</Message_9>
+		</Group_1000>
+		<Group_13> <!--월드컵 이벤트-->
+			<Message_1>20 Trading Cards are needed to exchange with 1 National Symbol for selected country.</Message_1> 
+			<Message_2>12 Trading Cards are needed to exchange with 1 National Symbol for selected country.</Message_2>
+			<Message_3>6 Trading Cards are needed to exchange with 1 National Symbol for selected country.</Message_3>
+			<Message_4>3 Trading Cards are needed to exchange with 1 National Symbol for selected country.</Message_4>
+			<Message_5>1 Trading Cards are needed to exchange with 1 National Symbol for selected country.</Message_5>
+			<Message_6>Item exchange completed.</Message_6>
+			<Message_7>Item exchange cannot be made. Check the number of items you have and try again.</Message_7>
+			<Message_8>The Soccer Balls can only be exchanged once a day.</Message_8>
+			<Message_9>You can exchange 10 Soccer Balls into 1 Global Soccer Event Daily Attendance Stamp. Do you want to proceed?</Message_9>
+			<Message_10>10 Daily Attendance Stamps will be exchanged into 1 Fragment of Ashtal and 1 Scion Prayer Stone. Do you want to proceed?</Message_10>
+			<Message_11>15 Daily Attendance Stamps will be exchanged into 2 Fragments of Ashtal and 2 Scion Prayer Stones. Do you want to proceed?</Message_11>
+			<Message_12>20 Daily Attendance Stamps will be exchanged into 3 Fragments of Ashtal and 3 Scion Prayer Stones. Do you want to proceed?</Message_12>
+		</Group_13>
+		<Group_20> <!--버디시스템-->
+			<Message_1>You need to hold more than 2 villain points.</Message_1>
+			<Message_2>You need to achieve level 2 in all crafting skills including Collecting, Cooking and Alchemy.</Message_2>
+			<Message_3>You need to become a guild member.</Message_3>
+			<Message_4>You need to reach level 35 or more.</Message_4>
+			<Message_5>You need to hold more than one level 35 Mount in the inventory.</Message_5>
+			<Message_6>You need to hold more than 40 villain points.</Message_6>
+			<Message_7>You need to remove all villain points that you hold.</Message_7>
+			<Message_8>You must purchase 1 Catapult Bomb and store it in your inventory.</Message_8>
+			<Message_9>You need to reach up to level 65 or more.</Message_9>
+			<Message_10>You need to hold every types of Chaotic Frontier passports and the Elemental World Passports.</Message_10>
+			<Message_11>You need to achieve level 8 in all crafting skills including Collecting, Cooking and Alchemy.</Message_11>
+			<Message_12>You need to reach up to level 70 or more.</Message_12>
+			<Message_13>You need to hold more than 100 villain point.</Message_13>
+			<Message_20>The Buddy Challenge reward has been granted.</Message_20>
+			<Message_21>Either account or character is not a part of the Buddy System.</Message_21>
+			<Message_22>You must complete the previous mission to begin the next.</Message_22>
+			<Message_23>The rewards are provided only when your buddy is online.</Message_23>
+			<Message_24>Leave at least one empty slot in your inventory as well as your Buddy&apos;s.</Message_24>
+			<Message_25>Leave at least two empty slots in your inventory as well as your Buddy&apos;s.</Message_25>	
+		</Group_20>
+		<Group_21> <!--버디시스템 리뉴얼-->
+			<Message_1>You need to reach up to level 15 or more.</Message_1>
+			<Message_2>Leave at least three empty slots in your inventory as well as your Buddy&apos;s.</Message_2>
+			<Message_3>Leave at least four empty slots in your inventory as well as your Buddy&apos;s.</Message_3>
+			<Message_4>You need to hold more than 50 leathers, claws and organs in the inventory.</Message_4>
+			<Message_5>You need to hold more than 10 Race Trumpets.</Message_5>
+			<Message_6>You need to reach up to level 35 or more.</Message_6>
+			<Message_7>Leave at least six empty slots in your inventory as well as your Buddy&apos;s.</Message_7>
+			<Message_8>Cancel metamorphosis and try again.</Message_8>
+			<Message_9>The Buddy Challenge reward items and gold have been granted.</Message_9>
+			<Message_10>The Buddy Challenge reward items and EXP have been granted.</Message_10>
+			<Message_11>You need to hold more than 100 Bone Powder of Chaos in the inventory.</Message_11>
+			<Message_12>You need to hold more than one level 61 Mount in the inventory.</Message_12>
+			<Message_13>You need to reach up to level 60 or more.</Message_13>
+			<Message_14>You need to reach up to level 70 or more.</Message_14>
+			<Message_15>You need to hold more than 1,000 Charisma points.</Message_15>
+			<Message_16>You need to hold more than 5,000 Charisma points.</Message_16>
+			<Message_17>You need to hold more than 10,000 Charisma points.</Message_17>
+			<Message_18>Empty the inventory slot at least 5 or more.</Message_18>
+			<Message_19>You need to hold more than 50 Finest Leathers, Finest Bells and Finest Stems in the inventory.</Message_19>
+			<Message_20>You need to hold more than 10 River stews, Storm stews and Seared stews in the inventory.</Message_20>
+			<Message_21>You need to reach up to level 80 or more.</Message_21>
+			<Message_22>You need to hold more than 10 Wiseman stones in the inventory.</Message_22>
+			<Message_23>You need to hold more than 20,000 Charisma points.</Message_23>
+			<Message_24>You need to reach up to level 90 or more.</Message_24>
+			<Message_25>You need to achieve level 8 in all crafting skills including Collecting, Cooking and Alchemy.</Message_25>
+			<Message_26>Leave at least eleven empty slots in your inventory as well as your Buddy&apos;s.</Message_26>
+			<Message_27>You need to hold more than 30,000 Charisma points.</Message_27>
+			<Message_28>Cancel you or your Buddy&apos;s Metamorphosis and try again.</Message_28>
+		</Group_21>
+		<Group_22> <!--프리미엄티켓교환-->
+			<Message_1>Would you exchange Premium Ticket for Brilliant Rocky Ring?</Message_1>
+			<Message_2>Would you exchange Premium Ticket for Brilliant Red Sign Ring?</Message_2>
+			<Message_3>Would you exchange Premium Ticket for Brilliant Barom Ring?</Message_3>
+			<Message_4>Would you exchange Premium Ticket for Brilliant Shuta Ring?</Message_4>
+			<Message_5>Would you exchange Premium Ticket for Brilliant Flying Ring?</Message_5>
+			<Message_6>Would you exchange Premium Ticket for Brilliant Pargon Ring?</Message_6>
+			<Message_8>Would you exchange Premium Ticket for Brilliant Blode Ring?</Message_8>	
+			<Message_9>Would you exchange Premium Ticket for Brilliant Haul Ring?</Message_9>
+			<Message_10>Would you exchange Premium Ticket for Brilliant Logo Ring?</Message_10>
+			<Message_11>Would you exchange Premium Ticket for Brilliant Ohkeros Ring?</Message_11>	
+			<Message_12>Would you exchange Premium Ticket for Brilliant Gaudius Ring?</Message_12>	
+			<Message_14>Would you exchange Premium Ticket for Intelligent Rocky Ring?</Message_14>
+			<Message_15>Would you exchange Premium Ticket for Intelligent Red Sign Ring?</Message_15>
+			<Message_16>Would you exchange Premium Ticket for Intelligent Barom Ring?</Message_16>
+			<Message_17>Would you exchange Premium Ticket for Intelligent Shuta Ring?</Message_17>
+			<Message_18>Would you exchange Premium Ticket for Intelligent Flying Ring?</Message_18>
+			<Message_19>Would you exchange Premium Ticket for Intelligent Pargon Ring?</Message_19>
+			<Message_21>Would you exchange Premium Ticket for Intelligent Blode Ring?</Message_21>	
+			<Message_22>Would you exchange Premium Ticket for Intelligent Haul Ring?</Message_22>
+			<Message_23>Would you exchange Premium Ticket for Intelligent Logo Ring?</Message_23>
+			<Message_24>Would you exchange Premium Ticket for Intelligent Ohkeros Ring?</Message_24>	
+			<Message_25>Would you exchange Premium Ticket for Intelligent Gaudius Ring?</Message_25>	
+			<Message_27>Would you exchange Premium Ticket for Glorious Rocky Ring?</Message_27>
+			<Message_28>Would you exchange Premium Ticket for Glorious Red Sign Ring?</Message_28>
+			<Message_29>Would you exchange Premium Ticket for Glorious Barom Ring?</Message_29>
+			<Message_30>Would you exchange Premium Ticket for Glorious Shuta Ring?</Message_30>
+			<Message_31>Would you exchange Premium Ticket for Glorious Flying Ring?</Message_31>
+			<Message_32>Would you exchange Premium Ticket for Glorious Pargon Ring?</Message_32>
+			<Message_34>Would you exchange Premium Ticket for Glorious Blode Ring?</Message_34>	
+			<Message_35>Would you exchange Premium Ticket for Glorious Haul Ring?</Message_35>
+			<Message_36>Would you exchange Premium Ticket for Glorious Logo Ring?</Message_36>
+			<Message_37>Would you exchange Premium Ticket for Glorious Ohkeros Ring?</Message_37>	
+			<Message_38>Would you exchange Premium Ticket for Glorious Gaudius Ring?</Message_38>
+			<Message_40>Would you exchange Premium Ticket for Brilliant Necklace of Survival?</Message_40>
+			<Message_41>Would you exchange Premium Ticket for Brilliant Necklace of Fortune?</Message_41>
+			<Message_42>Would you exchange Premium Ticket for Brilliant Release Necklace?</Message_42>
+			<Message_43>Would you exchange Premium Ticket for Brilliant Lilin Necklace?</Message_43>
+			<Message_44>Would you exchange Premium Ticket for Brilliant Podon Necklace?</Message_44>
+			<Message_45>Would you exchange Premium Ticket for Brilliant Karkaen Necklace?</Message_45>
+			<Message_47>Would you exchange Premium Ticket for Brilliant Darila Necklace?</Message_47>
+			<Message_48>Would you exchange Premium Ticket for Brilliant Biglos Necklace?</Message_48>
+			<Message_49>Would you exchange Premium Ticket for Brilliant Guardimesh Necklace?</Message_49>
+			<Message_50>Would you exchange Premium Ticket for Brilliant Zucker Necklace?</Message_50>
+			<Message_51>Would you exchange Premium Ticket for Brilliant Shocker Necklace?</Message_51>
+			<Message_52>Would you exchange Premium Ticket for Brilliant Luke Necklace?</Message_52>
+			<Message_54>Would you exchange Premium Ticket for Intelligent Necklace of Survival?</Message_54>
+			<Message_55>Would you exchange Premium Ticket for Intelligent Necklace of Fortune?</Message_55>
+			<Message_56>Would you exchange Premium Ticket for Intelligent Release Necklace?</Message_56>
+			<Message_57>Would you exchange Premium Ticket for Intelligent Lilin Necklace?</Message_57>
+			<Message_58>Would you exchange Premium Ticket for Intelligent Podon Necklace?</Message_58>
+			<Message_59>Would you exchange Premium Ticket for Intelligent Karkaen Necklace?</Message_59>
+			<Message_61>Would you exchange Premium Ticket for Intelligent Darila Necklace?</Message_61>
+			<Message_62>Would you exchange Premium Ticket for Intelligent Biglos Necklace?</Message_62>
+			<Message_63>Would you exchange Premium Ticket for Intelligent Guardimesh Necklace?</Message_63>
+			<Message_64>Would you exchange Premium Ticket for Intelligent Zucker Necklace?</Message_64>
+			<Message_65>Would you exchange Premium Ticket for Intelligent Shocker Necklace?</Message_65>
+			<Message_66>Would you exchange Premium Ticket for Intelligent Luke Necklace?</Message_66>
+			<Message_68>Would you exchange Premium Ticket for Glorious Necklace of Survival?</Message_68>
+			<Message_69>Would you exchange Premium Ticket for Glorious Necklace of Fortune?</Message_69>
+			<Message_70>Would you exchange Premium Ticket for Glorious Release Necklace?</Message_70>
+			<Message_71>Would you exchange Premium Ticket for Glorious Lilin Necklace?</Message_71>
+			<Message_72>Would you exchange Premium Ticket for Glorious Podon Necklace?</Message_72>
+			<Message_73>Would you exchange Premium Ticket for Glorious Karkaen Necklace?</Message_73>
+			<Message_75>Would you exchange Premium Ticket for Glorious Darila Necklace?</Message_75>
+			<Message_76>Would you exchange Premium Ticket for Glorious Biglos Necklace?</Message_76>
+			<Message_77>Would you exchange Premium Ticket for Glorious Guardimesh Necklace?</Message_77>
+			<Message_78>Would you exchange Premium Ticket for Glorious Zucker Necklace?</Message_78>
+			<Message_79>Would you exchange Premium Ticket for Glorious Shocker Necklace?</Message_79>
+			<Message_80>Would you exchange Premium Ticket for Glorious Luke Necklace?</Message_80>
+		</Group_22>
+		<Group_23> <!--1주년기념이벤트-->
+			<Message_1>Buff of Gold has been casted.</Message_1>
+			<Message_2>Your character level is not suitable for this event.</Message_2>
+			<Message_3>Currently it is not time for Infinity Monster Hunt Event.</Message_3>
+			<Message_4>The progress has failed, because there isn&apos;t enough empty slots in your inventory and chantra bag.</Message_4>
+		</Group_23>
+		<Group_10> <!--1주년기념이벤트-->
+			<Message_9>Santa Claus Avatar has already been presented to you.</Message_9>
+			<Message_10>You already have received the Santa Clause Avatar.</Message_10>
+		</Group_10>
+		<Group_24> <!--발렌타인이벤트-->
+			<Message_1>20 Chocolates of Affection can be exchanged to Attack Prayer Stone&lt;Lv5&gt; Do you want to exchange?</Message_1>
+			<Message_2>20 Chocolates of Affection can be exchanged to Physical Resistance Prayer Stone&lt;Lv5&gt; Do you want to exchange?</Message_2>
+			<Message_3>20 Chocolates of Affection can be exchanged to Critical Hit Prayer Stone&lt;Lv5&gt; Do you want to exchange?</Message_3>
+			<Message_4>20 Chocolates of Affection can be exchanged to Quickness Prayer Stone&lt;Lv5&gt; Do you want to exchange?</Message_4>
+		</Group_24>
+		<Group_6> <!--epic_move.lua-->
+			<Message_1>변신상태에서는 히로익존이동이 불가능합니다. 변신 해제하신 후에 이용바랍니다.</Message_1>
+			<Message_2>확인버튼을 누르시면 이동합니다.</Message_2>
+			<Message_3>히로익존은 90레벨 이상의 캐릭터만 이동할 수 있습니다.</Message_3>
+			<Message_4>히로익존에서 사용할 수 없는 세트 아이템을 착용하고 있습니다. 해제하신 후에 이용바랍니다.</Message_4>
+			<Message_5>다른 파티가 퀘스트 진행중입니다. 남은시간은 %d분 입니다.</Message_5>
+			<Message_6>퀘스트 수락은 파티리더만 할 수 있습니다.</Message_6>
+			<Message_7>다른 파티가 먼저 진입 하셨습니다.</Message_7>		
+		</Group_6>
+		<Group_11> <!--아크로드 결정전-->
+			<Message_1>아크로드 결정전은 매달 마지막주 주말에 행해집니다.</Message_1>
+		</Group_11>
+		<Group_12> <!--배틀 스퀘어-->
+			<Message_1>던젼에 진입할 수 있는 레벨이 아닙니다.</Message_1>
+			<Message_2>배틀 스퀘어 초보 도전자 타이틀을 획득하지 않으면 진입할 수 없습니다.</Message_2>
+			<Message_3>배틀 스퀘어 중급 도전자 타이틀을 획득하지 않으면 진입할 수 없습니다.</Message_3>
+			<Message_4>배틀 스퀘어 상급 도전자 타이틀을 획득하지 않으면 진입할 수 없습니다.</Message_4>
+			<Message_5>배틀 스퀘어 전문가 타이틀을 획득하지 않으면 진입할 수 없습니다.</Message_5>
+			<Message_6>배틀 스퀘어 인도자 타이틀을 획득하지 않으면 진입할 수 없습니다.</Message_6>
+			<Message_7>배틀 스퀘어 정복자 타이틀을 획득하지 않으면 진입할 수 없습니다.</Message_7>
+		</Group_12>
+	</MessageBox>
+	<Menu>
+		<Menu_1>
+			<TITLE>Event</TITLE>
+			<Dialog>Welcome, adventurer. I am an official for Archlord events. Come and visit me anytime if you need any rewards related to on-going events! Enjoy your adventures in the continent of Chantra and may your journey be blessed.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>17</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Buddy System</TEXT>
+			</Button>
+			<Button>
+				<EID>1</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Premium Ticket Exchange</TEXT>
+			</Button>
+			<Button>
+				<EID>30</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gold Blessing for Novice</TEXT>
+			</Button>
+			<Button>
+				<EID>80</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Valentine&apos;s Day Event</TEXT>
+			</Button>
+			<Button>
+				<EID>3</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.1~35</TEXT>
+			</Button>
+			<Button>
+				<EID>4</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.40~99</TEXT>
+			</Button>
+			<Button>
+				<EID>8</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Event Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_1>
+		<Menu_2>
+			<TITLE>Event</TITLE>
+			<Dialog>Welcome, adventurer. I am an official for Archlord events. Come and visit me anytime if you need any rewards related to on-going events! Enjoy your adventures in the continent of Chantra and may your journey be blessed.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>15</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Migration Gift</TEXT>
+			</Button>
+			<Button>
+				<EID>5</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Guild of the Month</TEXT>
+			</Button>
+			<Button>
+				<EID>2100</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for Forum Event</TEXT>
+			</Button>
+			<Button>
+				<EID>16</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_2>
+		<Menu_3>
+			<TITLE>Reward for Recruiter</TITLE>
+			<Dialog>Recruiter can obtain rewards depends on how many recruitees have completed the Buddy mission: Level 70.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>701</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>1 Recruitee reached Lv70</TEXT>
+			</Button>
+			<Button>
+				<EID>702</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>2 Recruitee reached Lv70</TEXT>
+			</Button>
+			<Button>
+				<EID>703</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>3 Recruitee reached Lv70</TEXT>
+			</Button>
+			<Button>
+				<EID>704</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>4 Recruitee reached Lv70</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_3>
+		<Menu_4>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>41</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Unique Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>42</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Unique Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>43</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Unique Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>44</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Unique Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>45</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Unique Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>46</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Unique Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_4>
+		<Menu_8>
+			<TITLE>(Add)I Love Moonelf Reward</TITLE>
+			<Dialog>In thanks to your return and support we have prepared special rewards. If you have received our letter, please click on the button to receive them.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>400</EID>
+				<STEP>1</STEP>
+				<TEXT>Receive Rewards</TEXT>
+			</Button>
+			<Button>
+				<EID>500</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Loyal customer support</TEXT>
+			</Button>
+			<Button>
+				<EID>600</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>VIP customer support</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_8>
+		<Menu_410>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>401</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Rocky Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>402</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Red Sign Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>403</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Barom Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>404</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Shuta Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>405</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Flying Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>406</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Pargon Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>407</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_410>
+		<Menu_411>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>408</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Blode Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>409</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Haul Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>410</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Logo Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>411</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Ohkeros Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>412</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Gaudius Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>413</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_411>
+		<Menu_412>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>414</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Rocky Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>415</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Red Sign Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>416</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Barom Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>417</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Shuta Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>418</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Flying Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>419</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Pargon Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>420</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_412>
+		<Menu_413>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>421</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Blode Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>422</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Haul Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>423</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Logo Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>424</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Ohkeros Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>425</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Gaudius Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>426</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_413>
+		<Menu_414>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>427</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Rocky Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>428</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Red Sign Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>429</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Barom Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>430</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Shuta Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>431</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Flying Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>432</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Pargon Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>433</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_414>
+		<Menu_415>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>434</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Blode Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>435</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Haul Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>436</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Logo Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>437</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Ohkeros Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>438</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Gaudius Ring</TEXT>
+			</Button>
+			<Button>
+				<EID>439</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_415>
+		<Menu_416>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>440</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Necklace of Survival</TEXT>
+			</Button>
+			<Button>
+				<EID>441</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Necklace of Fortune</TEXT>
+			</Button>
+			<Button>
+				<EID>442</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Release Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>443</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Lilin Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>444</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Podon Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>445</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Karkaen Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>446</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_416>
+		<Menu_417>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>447</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Darila Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>448</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Biglos Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>449</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Guardimesh Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>450</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Zucker Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>451</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Shocker Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>452</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Brilliant Luke Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>453</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_417>
+		<Menu_418>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>454</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Necklace of Survival</TEXT>
+			</Button>
+			<Button>
+				<EID>455</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Necklace of Fortune</TEXT>
+			</Button>
+			<Button>
+				<EID>456</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Release Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>457</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Lilin Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>458</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Podon Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>459</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Karkaen Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>460</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_418>
+		<Menu_419>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>461</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Darila Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>462</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Biglos Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>463</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Guardimesh Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>464</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Zucker Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>465</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Shocker Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>466</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Intelligent Luke Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>467</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_419>
+		<Menu_420>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>468</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Necklace of Survival</TEXT>
+			</Button>
+			<Button>
+				<EID>469</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Necklace of Fortune</TEXT>
+			</Button>
+			<Button>
+				<EID>470</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Release Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>471</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Lilin Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>472</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Podon Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>473</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Karkaen Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>474</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_420>
+		<Menu_421>
+			<TITLE>Exchange</TITLE>
+			<Dialog>If you are obtaining a Premium Ticket, you can exchange it to a unique accessory through the Event NPC in real-time.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>475</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Darila Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>476</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Biglos Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>477</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Guardimesh Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>478</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Zucker Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>479</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Shocker Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>480</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Glorious Luke Necklace</TEXT>
+			</Button>
+			<Button>
+				<EID>481</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_421>
+		<Menu_6>
+			<TITLE>The Return of Warriors</TITLE>
+			<Dialog>Welcome back to Archlord! In thanks to your return, we prepared stunning rewards. If you have got our invitation letter, please click on the button to receive them.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>400</EID>
+				<STEP>1</STEP>
+				<TEXT>Receive Rewards</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_6>
+		<Menu_7>
+			<TITLE>Presents for VIP</TITLE>
+			<Dialog>To thank our Chantra Shop loyal patrons, we would like to reward VIP customers free presents.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>5000</EID>
+				<STEP>1</STEP>
+				<TEXT>Item Grant</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_7>
+		<Menu_20>
+			<TITLE>Gift Event</TITLE>
+			<Dialog>Level Up event gifts will be given to Archlord players from level 1 to 35.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>101</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 1</TEXT>
+			</Button>
+			<Button>
+				<EID>110</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 10</TEXT>
+			</Button>
+			<Button>
+				<EID>120</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 20</TEXT>
+			</Button>
+			<Button>
+				<EID>130</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 30</TEXT>
+			</Button>
+			<Button>
+				<EID>135</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 35</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_20>
+		<Menu_21>
+			<TITLE>Gift Event</TITLE>
+			<Dialog>Level Up event gifts will be given to Archlord players from level 40 to 99.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>140</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 40</TEXT>
+			</Button>
+			<Button>
+				<EID>145</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 45</TEXT>
+			</Button>
+			<Button>
+				<EID>150</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 50</TEXT>
+			</Button>
+			<Button>
+				<EID>155</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 55</TEXT>
+			</Button>
+			<Button>
+				<EID>160</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts to over level 60</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_21>
+		<Menu_22>
+			<TITLE>Guild of the Month</TITLE>
+			<Dialog>Selected [Supreme &amp; Fresh] Guild&apos;s all members will grant prizes.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>1100</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>For Guild Master</TEXT>
+			</Button>
+			<Button>
+				<EID>1101</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>For Guild Member</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_22>
+		<Menu_23>
+			<TITLE>Transfer Event</TITLE>
+			<Dialog>We will give away gift to Codemasters players whoever applies for the transfer service.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>2000</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Migration Gift</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_23>
+		<Menu_11>
+			<TITLE>Optional Service</TITLE>
+			<Dialog>This is the representative NPC to provide optional services. You may change your character name by using an Incantation Letter of Name Change.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>1</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Character Name Change</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_11>
+		<Menu_50>
+			<TITLE>Item Exchange</TITLE>
+			<Dialog>You can exchange your in-game money with Chantra items. Select an item category from menu to proceed.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>1</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Lens stone Exchange</TEXT>
+			</Button>
+			<Button>
+				<EID>2</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Elemental Potion Exchange</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_50>
+		<Menu_61>
+			<TITLE>Portal Menu</TITLE>
+			<Dialog>Chaotic Frontier is the portal menu. Chaotic Frontier Region to select the menu can be moved and when you use a single document that is consumed to Chaotic Frontier.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>1</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Forest of Scream [31~40]</TEXT>
+			</Button>
+			<Button>
+				<EID>2</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Land of Ice [41~47]</TEXT>
+			</Button>
+			<Button>
+				<EID>3</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Dungeon 1F [48~55]</TEXT>
+			</Button>
+			<Button>
+				<EID>4</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Dungeon 2F [56~60]</TEXT>
+			</Button>
+			<Button>
+				<EID>5</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Forest of Pain [61~68]</TEXT>
+			</Button>
+			<Button>
+				<EID>6</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Tower of Despair [69~70]</TEXT>
+			</Button>
+			<Button>
+				<EID>8</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_61>
+		<Menu_30>
+			<TITLE>Gift Event</TITLE>
+			<Dialog>In celebration of successful transfer to archon server. We will provide diversity unique gift according to the characters level. The gifts are limited to Archon server users only and the level basic date is 21 April. The reward will be given out starting from 29 April.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>6000</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts Event</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_30>
+		<Menu_70>
+			<TITLE>Buddy System</TITLE>
+			<Dialog>Make your friend as a Buddy and challenge for each mission with him. As each mission completes, both of you will get rewarded at once!</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>20</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Buddy List</TEXT>
+			</Button>
+			<Button>
+				<EID>21</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Buddy Challenges</TEXT>
+			</Button>
+			<Button>
+				<EID>700</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Reward for Recruitee</TEXT>
+			</Button>
+			<Button>
+				<EID>2</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Reward for Recruiter</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_70>
+		<Menu_71>
+			<TITLE>Buddy Challenges</TITLE>
+			<Dialog>Make your friend as a Buddy and challenge for each mission with him. As each mission completes, both of you will get rewarded at once!</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>31</EID>
+				<STEP>1</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>1: Level 15</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>2</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>2: Crafting Trainee</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>3</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>3: Guild Recruit</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>4</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>4: Work Day and Night</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>5</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>5: Voice of the Race</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>6</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>6: Level 35</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>7</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>7: Mount up</TEXT>
+			</Button>
+			<Button>
+				<EID>60</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_71>
+		<Menu_72>
+			<TITLE>Buddy Challenges</TITLE>
+			<Dialog>Make your friend as a Buddy and challenge for each mission with him. As each mission completes, both of you will get rewarded at once!</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>31</EID>
+				<STEP>8</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>8: Charisma Challenger</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>9</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>9: Bone Collector</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>10</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>10: Average Rouge</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>11</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>11: Well Behaved</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>12</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>12: Bomb Expert</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>13</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>13: Charisma Rival</TEXT>
+			</Button>
+			<Button>
+				<EID>60</EID>
+				<STEP>1</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>60</EID>
+				<STEP>2</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_72>
+		<Menu_73>
+			<TITLE>Buddy Challenges</TITLE>
+			<Dialog>Make your friend as a Buddy and challenge for each mission with him. As each mission completes, both of you will get rewarded at once!</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>31</EID>
+				<STEP>14</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>14: Level 60</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>15</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>15: Armored Mount</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>16</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>16: The Explorer</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>17</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>17: Notorious Rogue</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>18</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>18: Best Behavior</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>19</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>19: Level 70</TEXT>
+			</Button>
+			<Button>
+				<EID>60</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>60</EID>
+				<STEP>3</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_73>
+		<Menu_74>
+			<TITLE>Buddy Challenges</TITLE>
+			<Dialog>Make your friend as a Buddy and challenge for each mission with him. As each mission completes, both of you will get rewarded at once!</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>31</EID>
+				<STEP>20</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>20: Charisma Duelist</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>21</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>21: Only the Finest</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>22</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>22: Stew Gourmet</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>23</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>23: Level 80</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>24</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>24: Professional Alchemist</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>25</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>25: Charisma Gladiator</TEXT>
+			</Button>
+			<Button>
+				<EID>60</EID>
+				<STEP>2</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>60</EID>
+				<STEP>4</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Next Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_74>
+		<Menu_75>
+			<TITLE>Buddy Challenges</TITLE>
+			<Dialog>Make your friend as a Buddy and challenge for each mission with him. As each mission completes, both of you will get rewarded at once!</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>31</EID>
+				<STEP>26</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>26: Level 90</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>27</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>27: Grand Master of Crafting</TEXT>
+			</Button>
+			<Button>
+				<EID>31</EID>
+				<STEP>28</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>28: Charisma Grand Master</TEXT>
+			</Button>
+			<Button>
+				<EID>60</EID>
+				<STEP>3</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Previous Page</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_75>
+		<Menu_101>
+			<TITLE>Challenges 1</TITLE>
+			<Dialog>Challenge: Reach to level 15</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>201</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_101>
+		<Menu_102>
+			<TITLE>Challenges 2</TITLE>
+			<Dialog>Challenge: Become level 2 in all 3 Crafting skills</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>202</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_102>
+		<Menu_103>
+			<TITLE>Challenges 3</TITLE>
+			<Dialog>Challenge: Become a Guild member or leader</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>203</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_103>
+		<Menu_104>
+			<TITLE>Challenges 4</TITLE>
+			<Dialog>Challenge: Collect more than 50 of Leather, Claw, and Organ (each)</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>204</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_104>
+		<Menu_105>
+			<TITLE>Challenges 5</TITLE>
+			<Dialog>Challenge: Obtain 10 or more Race Trumpet</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>205</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_105>
+		<Menu_106>
+			<TITLE>Challenges 6</TITLE>
+			<Dialog>Challenge: Reach to level 35</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>206</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_106>
+		<Menu_107>
+			<TITLE>Challenges 7</TITLE>
+			<Dialog>Challenge: Obtain an 35 level mount from Animal breeder</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>207</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_107>
+		<Menu_108>
+			<TITLE>Challenges 8</TITLE>
+			<Dialog>Challenge: Get more than 1,000 Charisma points</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>208</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_108>
+		<Menu_109>
+			<TITLE>Challenges 9</TITLE>
+			<Dialog>Challenge: Collect more than 100 of Bone powder of chaos</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>209</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_109>
+		<Menu_110>
+			<TITLE>Challenges 10</TITLE>
+			<Dialog>Challenge: Hold more than 40 Villain point</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>210</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_110>
+		<Menu_111>
+			<TITLE>Challenges 11</TITLE>
+			<Dialog>Challenge: Remove all Villain point</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>211</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_111>
+		<Menu_112>
+			<TITLE>Challenges 12</TITLE>
+			<Dialog>Challenge: Obtain 1 Catapult bomb</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>212</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_112>
+		<Menu_113>
+			<TITLE>Challenges 13</TITLE>
+			<Dialog>Challenge: Get more than 5,000 Charisma points</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>213</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_113>
+		<Menu_114>
+			<TITLE>Challenges 14</TITLE>
+			<Dialog>Challenge: Reach to level 60</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>214</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_114>
+		<Menu_115>
+			<TITLE>Challenges 15</TITLE>
+			<Dialog>Challenge: Obtain an 61 level mount from Animal breeder</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>215</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_115>
+		<Menu_116>
+			<TITLE>Challenges 16</TITLE>
+			<Dialog>Challenge: Hold every types of Chaotic frontier and Elemental world passports (total of 8)</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>216</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_116>
+		<Menu_117>
+			<TITLE>Challenges 17</TITLE>
+			<Dialog>Challenge: Hold more than 100 Villain point</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>217</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_117>
+		<Menu_118>
+			<TITLE>Challenges 18</TITLE>
+			<Dialog>Challenge: Remove all Villain point</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>218</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_118>
+		<Menu_119>
+			<TITLE>Challenges 19</TITLE>
+			<Dialog>Challenge: Reach to level 70</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>219</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_119>
+		<Menu_120>
+			<TITLE>Challenges 20</TITLE>
+			<Dialog>Challenge: Get more than 10,000 Charisma points</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>220</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_120>
+		<Menu_121>
+			<TITLE>Challenges 21</TITLE>
+			<Dialog>Challenge: Collect more than 50 Finest Leather, Bell, and Stem (each)</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>221</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_121>
+		<Menu_122>
+			<TITLE>Challenges 22</TITLE>
+			<Dialog>Challenge: Cook up 10 or more River, Storm, and Seared Stew (each)</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>222</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_122>
+		<Menu_123>
+			<TITLE>Challenges 23</TITLE>
+			<Dialog>Challenge: Reach to level 80</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>223</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_123>
+		<Menu_124>
+			<TITLE>Challenges 24</TITLE>
+			<Dialog>Challenge: Collect more than 10 Wiseman stone</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>224</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_124>
+		<Menu_125>
+			<TITLE>Challenges 25</TITLE>
+			<Dialog>Challenge: Get more than 20,000 Charisma points</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>225</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_125>
+		<Menu_126>
+			<TITLE>Challenges 26</TITLE>
+			<Dialog>Challenge: Reach to level 90</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>226</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_126>
+		<Menu_127>
+			<TITLE>Challenges 27</TITLE>
+			<Dialog>Challenge: Become level 8 in all 3 Crafting skills</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>227</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_127>
+		<Menu_128>
+			<TITLE>Challenges 28</TITLE>
+			<Dialog>Challenge: Get more than 30,000 Charisma points</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>228</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Complete</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_128>
+		<Menu_910>
+			<TITLE>Gift Event</TITLE>
+			<Dialog>Level Up event gifts will be given to Archlord players from level 25 to 51. (Zian World Only)</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>925</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.25~31</TEXT>
+			</Button>
+			<Button>
+				<EID>932</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.32~36</TEXT>
+			</Button>
+			<Button>
+				<EID>937</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.37~41</TEXT>
+			</Button>
+			<Button>
+				<EID>942</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.42~46</TEXT>
+			</Button>
+			<Button>
+				<EID>947</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.47~51</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_910>
+		<Menu_911>
+			<TITLE>Gift Event</TITLE>
+			<Dialog>Level Up event gifts will be given to Archlord players from level 52 to 99. (Zian World Only)</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>952</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.52~56</TEXT>
+			</Button>
+			<Button>
+				<EID>957</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.57~61</TEXT>
+			</Button>
+			<Button>
+				<EID>962</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.62~66</TEXT>
+			</Button>
+			<Button>
+				<EID>967</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.67~71</TEXT>
+			</Button>
+			<Button>
+				<EID>972</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Gifts for lvl.72~99</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_911>
+		<Menu_33>
+			<TITLE>Christmas Santa</TITLE>
+			<Dialog>Merry Christmas! However painful and distressed you are, still Christmas is an enjoyable day. Do you have any Santa&apos;s Bell with you? I&apos;ll exchange it for a useful item, how would you like it?</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>230</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Exchange 10 Santa&apos;s Bells</TEXT>
+			</Button>
+			<Button>
+				<EID>231</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Exchange 15 Santa&apos;s Bells</TEXT>
+			</Button>
+			<Button>
+				<EID>232</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Exchange 20 Santa&apos;s Bells</TEXT>
+			</Button>
+			<Button>
+				<EID>234</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Exchange for Rudolf Pet Box</TEXT>
+			</Button>
+			<Button>
+				<EID>235</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Santa Claus Avatar Gift</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_33>
+		<Menu_34>
+			<TITLE>Gold Blessing</TITLE>
+			<Dialog>Take 1-hour long Gold Blessing buff along your journey. This 100% bonus gold drop rate can be given to limited Archlord players from level 1 to 50 only.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>29</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Receive</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_34>
+		<Menu_35>
+			<TITLE>Valentine&apos;s Day Event</TITLE>
+			<Dialog>Show your love and save GMs Lovesick! GMs can be cured only if you share your special Valentine&apos;s day chocolate. You can give 70 Chocolate of Affection and take reward by selecting a Prayer Stone button from the list below.</Dialog>
+			<UIType>1</UIType>
+			<Button>
+				<EID>81</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Attack Prayer Stone</TEXT>
+			</Button>
+			<Button>
+				<EID>82</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Physical Res. Prayer Stone</TEXT>
+			</Button>
+			<Button>
+				<EID>83</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Critical Hit Prayer Stone</TEXT>
+			</Button>
+			<Button>
+				<EID>84</EID>
+	       			 <STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Quickness Prayer Stone</TEXT>
+			</Button>
+			<Button>
+				<EID>0</EID>
+				<STEP>0</STEP>
+				<ItemTID></ItemTID>
+				<TEXT>Leave</TEXT>
+			</Button>
+		</Menu_35>
+	    	<Menu_25>
+	      		<TITLE>타이틀 관리</TITLE>
+	      		<Dialog>타이틀 관리인입니다. 당신 만의 타이틀을 달고 새롭게 태어나보세요.</Dialog>
+	     		<UIType>1</UIType>
+	      		<Button>
+	        		<EID>1</EID>
+	        		<STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>타이틀 관리</TEXT>
+	      		</Button>
+			<Button>
+	        		<EID>2</EID>
+	        		<STEP>0</STEP>
+	        		<ItemTID></ItemTID>
+	        		<TEXT>Exit</TEXT>
+	      		</Button>
+	    	</Menu_25>
+	</Menu>
+</NpcDialog>
