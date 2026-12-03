@@ -1,0 +1,7 @@
+[17:20:42] [string "INI\Lua\EventConfig.lua"]:30: bad argument #1 to 'pairs' (table expected, got nil)
+[17:21:42] [string "INI\Lua\EventConfig.lua"]:30: bad argument #1 to 'pairs' (table expected, got nil)
+[17:22:42] [string "INI\Lua\EventConfig.lua"]:30: bad argument #1 to 'pairs' (table expected, got nil)
+[17:23:42] [string "INI\Lua\EventConfig.lua"]:30: bad argument #1 to 'pairs' (table expected, got nil)
+[17:24:42] [string "INI\Lua\EventConfig.lua"]:30: bad argument #1 to 'pairs' (table expected, got nil)
+[17:25:42] [string "INI\Lua\EventConfig.lua"]:30: bad argument #1 to 'pairs' (table expected, got nil)
+[17:26:42] [string "INI\Lua\EventConfig.lua"]:30: bad argument #1 to 'pairs' (table expected, got nil)

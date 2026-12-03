@@ -1,0 +1,71 @@
+SymInit: Symbol-SearchPath: '.;C:\EP8Server;C:\EP8Server;C:\Windows;C:\Windows\system32;SRV*C:\websymbols*http://msdl.microsoft.com/download/symbols;', symOptions: 530, UserName: 'ALDEV'
+OS-Version: 6.2.9200 () 0x110-0x3
+C:\EP8Server\AlefLoginServer.exe:AlefLoginServer.exe (0000000140000000), size: 4448256 (result: 0), SymType: 'PDB', PDB: 'C:\EP8Server\AlefLoginServer.exe'
+C:\Windows\SYSTEM32\ntdll.dll:ntdll.dll (00007FF8A27D0000), size: 1896448 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\ntdll.dll', fileVersion: 6.2.14393.5427
+C:\Windows\System32\KERNEL32.DLL:KERNEL32.DLL (00007FF89FE10000), size: 708608 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\KERNEL32.DLL', fileVersion: 6.2.14393.5786
+C:\Windows\System32\KERNELBASE.dll:KERNELBASE.dll (00007FF89F590000), size: 2220032 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\KERNELBASE.dll', fileVersion: 6.2.14393.5850
+C:\Windows\System32\USER32.dll:USER32.dll (00007FF8A0590000), size: 1466368 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\USER32.dll', fileVersion: 6.2.14393.4169
+C:\Windows\System32\win32u.dll:win32u.dll (00007FF89F910000), size: 122880 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\win32u.dll', fileVersion: 6.2.14393.51
+C:\Windows\System32\GDI32.dll:GDI32.dll (00007FF8A20C0000), size: 212992 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\GDI32.dll', fileVersion: 6.2.14393.4169
+C:\Windows\System32\gdi32full.dll:gdi32full.dll (00007FF89FBE0000), size: 1589248 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\gdi32full.dll', fileVersion: 6.2.14393.5850
+C:\Windows\System32\ADVAPI32.dll:ADVAPI32.dll (00007FF8A2480000), size: 679936 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\ADVAPI32.dll', fileVersion: 6.2.14393.5850
+C:\Windows\System32\msvcrt.dll:msvcrt.dll (00007FF89FD70000), size: 647168 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\msvcrt.dll', fileVersion: 7.0.14393.2457
+C:\Windows\System32\sechost.dll:sechost.dll (00007FF8A03B0000), size: 372736 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\sechost.dll', fileVersion: 6.2.14393.5850
+C:\Windows\System32\RPCRT4.dll:RPCRT4.dll (00007FF8A0470000), size: 1171456 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\RPCRT4.dll', fileVersion: 6.2.14393.5921
+C:\Windows\System32\ole32.dll:ole32.dll (00007FF8A2530000), size: 1282048 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\ole32.dll', fileVersion: 6.2.14393.5921
+C:\Windows\System32\combase.dll:combase.dll (00007FF8A2110000), size: 2908160 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\combase.dll', fileVersion: 6.2.14393.5850
+C:\Windows\System32\ucrtbase.dll:ucrtbase.dll (00007FF89F7B0000), size: 999424 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\ucrtbase.dll', fileVersion: 6.2.14393.3659
+C:\Windows\System32\bcryptPrimitives.dll:bcryptPrimitives.dll (00007FF89EDF0000), size: 442368 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\bcryptPrimitives.dll', fileVersion: 6.2.14393.4770
+C:\Windows\System32\OLEAUT32.dll:OLEAUT32.dll (00007FF8A02F0000), size: 786432 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\OLEAUT32.dll', fileVersion: 6.2.14393.4402
+C:\Windows\System32\msvcp_win.dll:msvcp_win.dll (00007FF89ECA0000), size: 638976 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\msvcp_win.dll', fileVersion: 6.2.14393.2999
+C:\Windows\System32\WS2_32.dll:WS2_32.dll (00007FF8A2050000), size: 434176 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\WS2_32.dll', fileVersion: 6.2.14393.3241
+C:\Windows\System32\PSAPI.DLL:PSAPI.DLL (00007FF8A2040000), size: 32768 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\PSAPI.DLL', fileVersion: 6.2.14393.0
+C:\Windows\SYSTEM32\WINMM.dll:WINMM.dll (00007FF89D000000), size: 143360 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\WINMM.dll', fileVersion: 6.2.14393.0
+C:\Windows\SYSTEM32\ODBC32.dll:ODBC32.dll (00007FF8905E0000), size: 716800 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\ODBC32.dll', fileVersion: 6.2.14393.3471
+C:\Windows\SYSTEM32\MSWSOCK.dll:MSWSOCK.dll (00007FF89E4D0000), size: 380928 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\MSWSOCK.dll', fileVersion: 6.2.14393.3659
+C:\Windows\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FF894F20000), size: 1646592 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\dbghelp.dll', fileVersion: 6.2.14321.1024
+C:\Windows\SYSTEM32\DPAPI.dll:DPAPI.dll (00007FF89E0C0000), size: 40960 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\DPAPI.dll', fileVersion: 6.2.14393.0
+C:\Windows\SYSTEM32\WINMMBASE.dll:WINMMBASE.dll (00007FF89CFD0000), size: 176128 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\WINMMBASE.dll', fileVersion: 6.2.14393.0
+C:\Windows\SYSTEM32\VERSION.dll:VERSION.dll (00007FF896810000), size: 40960 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\VERSION.dll', fileVersion: 6.2.14393.0
+C:\Windows\System32\cfgmgr32.dll:cfgmgr32.dll (00007FF89EE60000), size: 270336 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\cfgmgr32.dll', fileVersion: 6.2.14393.0
+C:\Windows\SYSTEM32\dbgcore.DLL:dbgcore.DLL (00007FF894EB0000), size: 167936 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\dbgcore.DLL', fileVersion: 6.2.14321.1024
+C:\Windows\System32\IMM32.DLL:IMM32.DLL (00007FF8A2790000), size: 188416 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\IMM32.DLL', fileVersion: 6.2.14393.0
+C:\Windows\system32\napinsp.dll:napinsp.dll (00007FF8911D0000), size: 90112 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\napinsp.dll', fileVersion: 6.2.14393.0
+C:\Windows\SYSTEM32\DNSAPI.dll:DNSAPI.dll (00007FF89E250000), size: 663552 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\DNSAPI.dll', fileVersion: 6.2.14393.4350
+C:\Windows\System32\NSI.dll:NSI.dll (00007FF8A27C0000), size: 32768 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\NSI.dll', fileVersion: 6.2.14393.3297
+C:\Windows\SYSTEM32\IPHLPAPI.DLL:IPHLPAPI.DLL (00007FF89E200000), size: 229376 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\IPHLPAPI.DLL', fileVersion: 6.2.14393.2339
+C:\Windows\System32\winrnr.dll:winrnr.dll (00007FF8911F0000), size: 57344 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\winrnr.dll', fileVersion: 6.2.14393.0
+C:\Windows\system32\NLAapi.dll:NLAapi.dll (00007FF89A7C0000), size: 98304 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\NLAapi.dll', fileVersion: 6.2.14393.5127
+C:\Windows\System32\fwpuclnt.dll:fwpuclnt.dll (00007FF899670000), size: 434176 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\fwpuclnt.dll', fileVersion: 6.2.14393.0
+C:\Windows\SYSTEM32\bcrypt.dll:bcrypt.dll (00007FF89EB50000), size: 176128 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\bcrypt.dll', fileVersion: 6.2.14393.5648
+C:\Windows\System32\rasadhlp.dll:rasadhlp.dll (00007FF8980C0000), size: 40960 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\rasadhlp.dll', fileVersion: 6.2.14393.0
+C:\Windows\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FF89E680000), size: 94208 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\CRYPTSP.dll', fileVersion: 6.2.14393.2969
+C:\Windows\system32\rsaenh.dll:rsaenh.dll (00007FF89E080000), size: 208896 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\rsaenh.dll', fileVersion: 6.2.14393.4467
+C:\Windows\SYSTEM32\CRYPTBASE.dll:CRYPTBASE.dll (00007FF89E6A0000), size: 45056 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\CRYPTBASE.dll', fileVersion: 6.2.14393.0
+C:\Windows\SYSTEM32\SspiCli.dll:SspiCli.dll (00007FF89E880000), size: 180224 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\SspiCli.dll', fileVersion: 6.2.14393.5427
+c:\archlord\branches\ep8\modules\autility\auxcrashreport\stackwalker.cpp (944): StackWalker::ShowCallstack
+c:\archlord\branches\ep8\modules\autility\auxcrashreport\exceptionhandler.cpp (116): CheckCurrentThreadCallStack
+c:\archlord\branches\ep8\modules\autility\auxcrashreport\exceptionhandler.cpp (930): RecordExceptionInfo
+ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF89F5EB917)
+00007FF89F5EB917 (KERNELBASE): (filename not available): UnhandledExceptionFilter
+ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF8A287E003)
+00007FF8A287E003 (ntdll): (filename not available): memset
+ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF8A2866786)
+00007FF8A2866786 (ntdll): (filename not available): _C_specific_handler
+ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF8A287A72D)
+00007FF8A287A72D (ntdll): (filename not available): _chkstk
+ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF8A28049D3)
+00007FF8A28049D3 (ntdll): (filename not available): RtlImageNtHeaderEx
+ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF8A287989A)
+00007FF8A287989A (ntdll): (filename not available): KiUserExceptionDispatcher
+F:\SP\vctools\crt_bld\SELF_64_AMD64\crt\src\AMD64\memcpy.asm (390): memcpy
+c:\archlord\branches\ep8\modules\autility\austrtable\austrtable.cpp (126): AuStrTable::Load
+c:\archlord\branches\ep8\modules\aserver\agsmloginclient\agsmloginclient.cpp (54): AgsmLoginClient::AgsmLoginClient
+c:\archlord\branches\ep8\server\alefloginserver\serverengine.cpp (254): ServerEngine::OnRegisterModule
+c:\archlord\branches\ep8\server\alefloginserver\alefloginserver.cpp (87): DoConsole
+c:\archlord\branches\ep8\server\alefloginserver\alefloginserver.cpp (58): main
+f:\sp\vctools\crt_bld\self_64_amd64\crt\src\crt0.c (327): __tmainCRTStartup
+ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF89FE184D4)
+00007FF89FE184D4 (KERNEL32): (filename not available): BaseThreadInitThunk
+ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF8A2821791)
+00007FF8A2821791 (ntdll): (filename not available): RtlUserThreadStart

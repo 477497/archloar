@@ -1,0 +1,9 @@
+[12:26:04] ShrinePoint Open : ID = 流明(108~120), OpenHour = 12, Result = 1
+[12:47:06] ShrinePoint Open : ID = 流明(108~120), OpenHour = 12, Result = 1
+[12:49:57] ShrinePoint Open : ID = 流明(108~120), OpenHour = 12, Result = 1
+[13:00:00] ShrinePoint Open : ID = 迪梵索(108~120), OpenHour = 13, Result = 1
+[13:04:58] ShrinePoint End : ID = 流明(108~120), EndHour = 13
+[13:04:58] ShrinePoint Battle Draw : ID = 流明(108~120), Hour = 13
+[13:04:59] ShrinePoint Change to Normal : ID = 流明(108~120), Hour = 13
+[13:13:05] ShrinePoint Open : ID = 迪梵索(108~120), OpenHour = 13, Result = 1
+[13:35:27] ShrinePoint Open : ID = 迪梵索(108~120), OpenHour = 13, Result = 1

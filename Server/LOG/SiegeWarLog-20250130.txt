@@ -1,0 +1,8 @@
+[15:54:00] Loaded Castle Info From DB CastleName[Arthian], OwnerGuild[] GuildMasterID[]
+[15:54:00] Loaded Castle Info From DB CastleName[Drayger], OwnerGuild[] GuildMasterID[]
+[15:54:00] Loaded Castle Info From DB CastleName[Inflame], OwnerGuild[] GuildMasterID[]
+[15:54:00] Loaded Castle Info From DB CastleName[Rensphere], OwnerGuild[] GuildMasterID[]
+[15:54:00] Loaded Castle Info From DB CastleName[Traqua], OwnerGuild[] GuildMasterID[]
+[15:54:00] Loading Saved Siege Object Info...
+[15:54:00] Siege war is not going on !!!
+[15:54:00] Loading Saved Siege Object Info...

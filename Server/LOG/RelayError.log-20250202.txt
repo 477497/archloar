@@ -1,0 +1,18 @@
+[1[:20:42] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+17:20:42] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[17:20:42] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[17:20:42] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[17:20:42] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[17:20:42] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+17:20:42] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[17:20:42] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[17:20:42] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+

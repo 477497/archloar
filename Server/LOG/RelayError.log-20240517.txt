@@ -1,0 +1,164 @@
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:37] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:315
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[[1:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+
+[21:27:49] DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:353
+

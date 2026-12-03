@@ -1,0 +1,61 @@
+[12:25:57] AsDP8Client::Open(192.168.141.129:11004[1]) - connected
+
+[12:25:57] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11004
+[12:25:57] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[12:25:59] AsDP8Client::Open(192.168.141.129:11002[2]) - connected
+
+[12:25:59] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11002
+[12:25:59] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[12:34:45] [AgsmInterServerLink::_Disconnect][487] - 192.168.141.129:11002
+[12:34:45] [ServerEngine::CBDisconnectServer][1641] - 192.168.141.129:11002
+[12:46:57] AsDP8Client::Open(192.168.141.129:11004[1]) - connected
+
+[12:46:57] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11004
+[12:46:57] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[12:46:59] AsDP8Client::Open(192.168.141.129:11002[2]) - connected
+
+[12:46:59] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11002
+[12:46:59] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[12:47:19] [AgsmInterServerLink::_Disconnect][487] - 192.168.141.129:11002
+[12:47:19] [ServerEngine::CBDisconnectServer][1641] - 192.168.141.129:11002
+[12:47:50] AsDP8Client::Open(192.168.141.129:11002[2]) - connected
+
+[12:47:50] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11002
+[12:47:50] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[12:48:37] [AgsmInterServerLink::_Disconnect][487] - 192.168.141.129:11002
+[12:48:37] [ServerEngine::CBDisconnectServer][1641] - 192.168.141.129:11002
+[12:48:42] [AgsmInterServerLink::_Disconnect][487] - 192.168.141.129:11008
+[12:49:49] AsDP8Client::Open(192.168.141.129:11004[1]) - connected
+
+[12:49:49] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11004
+[12:49:49] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[12:50:49] AsDP8Client::Open(192.168.141.129:11002[2]) - connected
+
+[12:50:49] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11002
+[12:50:49] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[12:53:37] [AgsmInterServerLink::_Disconnect][487] - 192.168.141.129:11002
+[12:53:37] [ServerEngine::CBDisconnectServer][1641] - 192.168.141.129:11002
+[13:05:13] [AgsmInterServerLink::_Disconnect][487] - 192.168.141.129:11004
+[13:05:13] [ServerEngine::CBDisconnectServer][1641] - 192.168.141.129:11004
+[13:12:57] AsDP8Client::Open(192.168.141.129:11004[1]) - connected
+
+[13:12:57] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11004
+[13:12:57] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[13:12:59] AsDP8Client::Open(192.168.141.129:11002[2]) - connected
+
+[13:12:59] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11002
+[13:12:59] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[13:26:54] [AgsmInterServerLink::_Disconnect][487] - 192.168.141.129:11002
+[13:26:54] [ServerEngine::CBDisconnectServer][1641] - 192.168.141.129:11002
+[13:28:03] [AgsmInterServerLink::_Disconnect][487] - 192.168.141.129:11004
+[13:28:03] [ServerEngine::CBDisconnectServer][1641] - 192.168.141.129:11004
+[13:35:20] AsDP8Client::Open(192.168.141.129:11004[1]) - connected
+
+[13:35:20] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11004
+[13:35:20] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[13:35:23] AsDP8Client::Open(192.168.141.129:11002[2]) - connected
+
+[13:35:23] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11002
+[13:35:23] [AgsmInterServerLink::_OnConnect][585] - connected 192.168.141.129:11008
+[13:37:18] [AgsmInterServerLink::_Disconnect][487] - 192.168.141.129:11002
+[13:37:18] [ServerEngine::CBDisconnectServer][1641] - 192.168.141.129:11002

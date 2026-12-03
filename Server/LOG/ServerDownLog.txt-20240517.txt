@@ -1,0 +1,6 @@
+[21:27:37] AsDP8Client::Open(192.168.141.129:11004[1]) - connected
+
+[21:27:37] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11004
+[21:27:39] AsDP8Client::Open(192.168.141.129:11002[2]) - connected
+
+[21:27:39] [AgsmInterServerLink::_Connect][440] - 192.168.141.129:11002
