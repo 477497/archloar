@@ -2486,6 +2486,11 @@ ApWorldSector *	ApmMap::SetupSector		( INT32 sectorindex_x , INT32 sectorindex_y
 	ASSERT( NULL != pSector );
 	
 	// 섹터를 셋업함..
+	{ // CreateModuleData only zero-fills and ApWorldSector ctor never runs; construct vector members explicitly (needed for MSVC2022 debug iterators)
+		typedef decltype( pSector->m_arrayDimension ) DimVec_t; typedef decltype( pSector->m_vecBlockLine ) BlockVec_t;
+		new ( &pSector->m_arrayDimension ) DimVec_t();
+		new ( &pSector->m_vecBlockLine ) BlockVec_t();
+	}
 	VERIFY( pSector->SetupSector( sectorindex_x , sectorindex_y , sectorindex_z ) );
 
 	// 로드 리스트에 추가함..
@@ -2662,6 +2667,11 @@ BOOL	ApmMap::DeleteSectorReal		( ApWorldSector	* pSector )//메모리 에서 제거
 	//pSector->m_Mutex.Destroy()	;
 
 	// 메모리에서 제거함..
+	{ // vectors are never constructed by CreateModuleData (ZeroMemory only); destroy them explicitly
+		typedef decltype( pSector->m_arrayDimension ) DimVec_t; typedef decltype( pSector->m_vecBlockLine ) BlockVec_t;
+		pSector->m_arrayDimension.~DimVec_t();
+		pSector->m_vecBlockLine.~BlockVec_t();
+	}
 	ApModule::DestroyModuleData( pSector , SECTOR_DATA );
 
 	return TRUE;

@@ -107,6 +107,8 @@ BOOL AgsmProduct::OnDestroy()
 		 ppAgsdProductItemSet; 
 		 ppAgsdProductItemSet = (AgsdProductItemSet **) m_csAdminItemSet.GetObjectSequence(&lIndex))
 		{
+		for (INT32 lLvlIdx = 0; lLvlIdx < AGPMPRODUCT_MAX_LEVEL; ++lLvlIdx) // destroy the vectors constructed in StreamReadProductItemSet
+			(*ppAgsdProductItemSet)->m_LevelSet[lLvlIdx].~ProductResultItems();
 		DestroyModuleData(*ppAgsdProductItemSet, AGSMPRODUCT_DATATYPE_ITEM_SET);
 		}
 
@@ -174,7 +176,8 @@ BOOL AgsmProduct::StreamReadProductItemSet(CHAR *pszFile, BOOL bDecryption)
 				return FALSE;
 
 			pTemp->m_lID = lSetID;
-			pTemp->m_LevelSet.MemSetAll();
+		for (INT32 lLvlIdx = 0; lLvlIdx < AGPMPRODUCT_MAX_LEVEL; ++lLvlIdx) // CreateModuleData only zero-fills; construct the vectors explicitly
+			new ( &pTemp->m_LevelSet[lLvlIdx] ) ProductResultItems();
 			m_csAdminItemSet.Add(pTemp);
 			pAgsdProductItemSet = pTemp;
 			}

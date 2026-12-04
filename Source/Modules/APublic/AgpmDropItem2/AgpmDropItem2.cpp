@@ -691,9 +691,18 @@ BOOL AgpmDropItem2::CBStreamEndItemOption(PVOID pvData, PVOID pvClass, PVOID pvC
 	AuAutoLock	lock(pThis->m_csCSectionOptionProbability);
 	if (!lock.Result()) return FALSE;
 
-	memset(pThis->m_acsDropOptions, 0, sizeof(pThis->m_acsDropOptions));
-	memset(pThis->m_acsRefineryOptions, 0, sizeof(pThis->m_acsRefineryOptions));
-	memset(pThis->m_acsGachaOptions, 0, sizeof(pThis->m_acsGachaOptions));
+	{ // memset wipes std::vector internals (MSVC2022 debug iterator proxy); reset each element instead
+		AgpdDropItemOption* apOptArr[3] = { &pThis->m_acsDropOptions[0][0][0], &pThis->m_acsRefineryOptions[0][0][0], &pThis->m_acsGachaOptions[0][0][0] };
+		const size_t anOptCnt[3] = { sizeof(pThis->m_acsDropOptions) / sizeof(AgpdDropItemOption), sizeof(pThis->m_acsRefineryOptions) / sizeof(AgpdDropItemOption), sizeof(pThis->m_acsGachaOptions) / sizeof(AgpdDropItemOption) };
+		for (int k = 0; k < 3; ++k)
+			for (size_t i = 0; i < anOptCnt[k]; ++i)
+			{
+				AgpdDropItemOption& r = apOptArr[k][i];
+				if (r.m_ppRateTable) delete [] r.m_ppRateTable;
+				r.m_ppRateTable = NULL; r.m_lRateTableCount = 0; r.m_lTotalRate = 0;
+				r.m_vtOptions.clear();
+			}
+	}
 
 	for (AgpaItemOptionTemplate::iterator it = pThis->m_pcsAgpmItem->csOptionTemplateAdmin.begin();
 		it != pThis->m_pcsAgpmItem->csOptionTemplateAdmin.end(); ++it)

@@ -634,6 +634,11 @@ AgpdSkillTemplate* AgpmSkill::CreateSkillTemplate()
 
 		pcsSkillTemplate->m_bHighLevelSkill				= 0;
 		pcsSkillTemplate->m_bHeroicSkill				= 0;
+	{ // CreateModuleData only zero-fills; construct the vector array explicitly (needed for MSVC2022 debug iterators)
+		typedef vector<INT32> AddTIDVec_t;
+		for (INT32 lVecIdx = 0; lVecIdx < AGPMSKILL_MAX_SKILL_CAP; ++lVecIdx)
+			new ( &pcsSkillTemplate->m_allAdditionalSkillTID[lVecIdx] ) AddTIDVec_t();
+	}
 	}
 
 	return pcsSkillTemplate;
@@ -651,6 +656,11 @@ BOOL AgpmSkill::DestroySkillTemplate(AgpdSkillTemplate *pcsSkillTemplate)
 
 	pcsSkillTemplate->m_Mutex.Destroy();
 
+	{ // vectors were constructed by placement new in CreateSkillTemplate; destroy them explicitly
+		typedef vector<INT32> AddTIDVec_t;
+		for (INT32 lVecIdx = 0; lVecIdx < AGPMSKILL_MAX_SKILL_CAP; ++lVecIdx)
+			pcsSkillTemplate->m_allAdditionalSkillTID[lVecIdx].~AddTIDVec_t();
+	}
 	return DestroyModuleData((PVOID) pcsSkillTemplate, AGPMSKILL_DATA_TYPE_TEMPLATE);
 }
 
