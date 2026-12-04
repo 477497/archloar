@@ -27,3 +27,7 @@ Debug Global/
 Release Global/
 
 *.bak
+
+# Server runtime output
+Server/DUMP/
+Server/LOG/
