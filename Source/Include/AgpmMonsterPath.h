@@ -68,8 +68,8 @@ public:
 	INT							DelMonsterPath		( const string& strSpawnName , AuPOS Position );
 
 	// Get
-	inline STMonsterPathInfoPtr	GetMonsterPath		( const string& strSpawnName	);
-	inline INT					GetMonsterPathCount	( VOID );							//	°¹¼ö
+	STMonsterPathInfoPtr	GetMonsterPath		( const string& strSpawnName	);
+	INT					GetMonsterPathCount	( VOID );							//	°¹¼ö
 
 private:
 	BOOL						_LoadPath			( const string	&strFullPath	);									//	LoadPath ³»ºÎ¿¡¼­ »ç¿ë

@@ -1766,7 +1766,7 @@ BOOL AgpmGuild::RemoveGuild(AgpdGuild* pcsGuild)
 }
 
 // GuildData 를 Admin 에서 받는다.
-inline AgpdGuild* AgpmGuild::GetGuild(CHAR* szGuildID)
+AgpdGuild* AgpmGuild::GetGuild(CHAR* szGuildID)
 {
 	if(!szGuildID)
 		return NULL;
@@ -2030,7 +2030,7 @@ BOOL AgpmGuild::DestroyGuildFromRemoveAdmin(AgpdGuild* pcsGuild)
 
 // 길드멤버를 얻는다.
 // pcsGuild 는 Lock 되어서 넘어온다.
-inline AgpdGuildMember* AgpmGuild::GetMember(AgpdGuild* pcsGuild, CHAR* szMemberID)
+AgpdGuildMember* AgpmGuild::GetMember(AgpdGuild* pcsGuild, CHAR* szMemberID)
 {
 	if(!pcsGuild || !szMemberID)
 		return NULL;
@@ -2044,7 +2044,7 @@ inline AgpdGuildMember* AgpmGuild::GetMember(AgpdGuild* pcsGuild, CHAR* szMember
 
 // 마스터를 얻는다.
 // pcsGuild 는 Lock 되어서 넘어온다.
-inline AgpdGuildMember* AgpmGuild::GetMaster(AgpdGuild* pcsGuild)
+AgpdGuildMember* AgpmGuild::GetMaster(AgpdGuild* pcsGuild)
 {
 	if(!pcsGuild)
 		return NULL;

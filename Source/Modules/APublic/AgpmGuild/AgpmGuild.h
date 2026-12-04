@@ -847,7 +847,7 @@ public:
 	// AgpaGuild 를 관리
 	BOOL AddGuild(AgpdGuild* pcsGuild);
 	BOOL RemoveGuild(AgpdGuild* pcsGuild);
-	inline AgpdGuild* GetGuild(CHAR* szGuildID);
+	AgpdGuild* GetGuild(CHAR* szGuildID);
 	inline AgpdGuild* GetGuildLock(CHAR* szGuildID);
 	AgpdGuild* GetGuildLock(CHAR* szGuildID, AuAutoLock& pLock);
 	INT32 GetGuildCount();
@@ -859,8 +859,8 @@ public:
 	BOOL DestroyGuild(CHAR* szGuildID);							// 길드	해체
 	BOOL DestroyGuild(AgpdGuild* pcsGuild);						// 길드 해체
 	BOOL DestroyGuildFromRemoveAdmin(AgpdGuild* pcsGuild);		// 길드 메모리 해제
-	inline AgpdGuildMember* GetMember(AgpdGuild* pcsGuild, CHAR* szMemberID);
-	inline AgpdGuildMember* GetMaster(AgpdGuild* pcsGuild);
+	AgpdGuildMember* GetMember(AgpdGuild* pcsGuild, CHAR* szMemberID);
+	AgpdGuildMember* GetMaster(AgpdGuild* pcsGuild);
 	inline INT32 GetMemberCount(AgpdGuild* pcsGuild);
 	INT32 GetAllMemberCount(AgpdGuild* pcsGuild);
 	INT32 GetOnlineMemberCount(AgpdGuild* pcsGuild);

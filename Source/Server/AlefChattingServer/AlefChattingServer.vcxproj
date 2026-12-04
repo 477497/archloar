@@ -79,7 +79,7 @@
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
-    <Link><ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers><AdditionalDependencies>ApModules.lib;AgpModules.lib;AsNetworkLib.lib;AgsModules.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies><AdditionalLibraryDirectories>$(SolutionDir)lib\DXLib;$(SolutionDir)lib\Release;$(SolutionDir)lib\Release\Oracle_32bit;$(SolutionDir)lib\Release\DynCode_32bit;$(SolutionDir)lib\Release\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    <Link><ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers><AdditionalDependencies>ApModules.lib;AgpModules.lib;AsNetworkLib.lib;AgsModules.lib;HanGameForServer.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies><AdditionalLibraryDirectories>$(SolutionDir)lib\Release\HanGame\HanGameKorea;$(SolutionDir)lib\DXLib;$(SolutionDir)lib\Release;$(SolutionDir)lib\Release\Oracle_32bit;$(SolutionDir)lib\Release\DynCode_32bit;$(SolutionDir)lib\Release\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>

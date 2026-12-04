@@ -25,3 +25,5 @@ Release MFC/
 *.VC.opendb
 Debug Global/
 Release Global/
+
+*.bak
