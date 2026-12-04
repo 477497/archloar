@@ -395,10 +395,10 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
         // minimum.
         DWORD dwTemp ;
 		
-		// 扁夯利牢 农贰矫 沥焊甫 霉 扼牢俊 巢败辑 橇肺弊伐俊辑 佬扁 亮霸窃.
-		// 农贰矫橇肺技胶,农贰矫葛碘,农贰胶沏记 
+		// 将基本的崩溃信息留在第一行，便于程序读取。
+		// 崩溃进程,崩溃模块,崩溃函数 
 		{
-			// 橇肺技胶.
+			// 进程。
 			iCurr += BSUGetModuleBaseName ( GetCurrentProcess ( ) ,
 											NULL                  ,
 											g_szBuff              ,
@@ -412,7 +412,7 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
 														ExceptionAddress ) ;
 			ASSERT ( NULL != dwTemp ) ;
 
-			// 葛碘 ~
+			// 模块 ~
 			if ( NULL == dwTemp )
 			{
 				iCurr += wsprintf ( g_szBuff + iCurr , _T ( "<UNKNOWN>" ) );
@@ -427,7 +427,7 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
 
 			iCurr += wsprintf ( g_szBuff + iCurr , _T ( " " ) ) ;
 
-			// 沏记~
+			// 函数~
 			PIMAGEHLP_SYMBOL pSym = (PIMAGEHLP_SYMBOL)&g_stSymbol ;
 			FillMemory ( pSym , NULL , SYM_BUFF_SIZE ) ;
 			pSym->SizeOfStruct = sizeof ( IMAGEHLP_SYMBOL ) ;
@@ -465,9 +465,9 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
 									pSym->Name			) ;
 			}
 
-			// 付绊磊 叼滚弊侩 沥焊 场~.
+			// Magoja 调试用信息结束~.
 
-			// 付绊磊 (2004-07-27 坷饶 2:40:21) : 滚怜 沥焊 巢辫.
+			// Magoja (2004-07-27 下午 2:40:21) : 留下版本信息.
 			iCurr += wsprintf ( g_szBuff + iCurr    ,
 								_T ( " %d\n"		),
 								iVersion			) ;

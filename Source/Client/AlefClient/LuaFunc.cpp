@@ -18,9 +18,9 @@ LuaGlue	LG_AddCharacter( lua_State *L )
 	static	INT32	_sClientEventCharacterIndex = 0x0FF00001;
 	AuLua * pLua = AuLua::GetPointer();
 
-	// ÄÉ¸¯ÅÍ Ãß°¡ ÀÛ¾÷..
+	// Ìí¼Ó½ÇÉ«µÄ¹¤×÷..
 
-	INT32	nTID		= ( INT32 ) pLua->GetNumberArgument( 1 , 1 /*³²ÀÚ±Ã¼ö*/);
+	INT32	nTID		= ( INT32 ) pLua->GetNumberArgument( 1 , 1 /*ÄÐÐÔ¹­¼ýÊÖ*/);
 	const char *pName	= pLua->GetStringArgument( 2 , "Agent Smith" );
 
 	AgpdCharacter * pCharacter = NULL;
@@ -36,17 +36,17 @@ LuaGlue	LG_AddCharacter( lua_State *L )
 
 	if( NULL == pCharacter )
 	{
-		// 0ÀÌ¸é ¿¡·¯¸¦ ¸®ÅÏÇÔ.
+		// Îª 0 Ôò·µ»Ø´íÎó¡£
 		pLua->PushNumber( 0 );
 		return 1;
 	}
 
 	pCharacter->m_unCurrentStatus	= AGPDCHAR_STATUS_IN_GAME_WORLD;
 
-	// ±âº» ÀÌµ¿ ¼Óµµ ÁöÁ¤.
+	// Ö¸¶¨»ù±¾ÒÆ¶¯ËÙ¶È¡£
 	g_pcsAgpmFactors->SetValue(&pCharacter->m_csFactor, 6000, AGPD_FACTORS_TYPE_RESULT, AGPD_FACTORS_TYPE_CHAR_STATUS, AGPD_FACTORS_CHARSTATUS_TYPE_MOVEMENT_FAST);
 
-	// À§Ä¡ Á¶Àý
+	// µ÷ÕûÎ»ÖÃ
 	{
 		AgpdCharacter * pSelfCharacter = g_pcsAgcmCharacter->GetSelfCharacter();
 		if( pSelfCharacter )
@@ -58,11 +58,11 @@ LuaGlue	LG_AddCharacter( lua_State *L )
 		}
 	}
 		
-	// Face ¹Ù²Ù±â
+	// ¸ü»» Face
 
-	// Hair ¹Ù²Ù±â
+	// ¸ü»» Hair
 
-	// Å»°Í
+	// ×øÆï
 
 	// Equip
 
@@ -482,7 +482,7 @@ LuaGlue	LG_GotoSiegeZone( lua_State *L )
 LuaGlue	LG_StartCharPolyMorphByTID( lua_State *L )
 {
 	AuLua * pLua = AuLua::GetPointer();
-	// ½ºÄ«ÀÌ¼ÂÀ» ÁöÁ¤.
+	// Ö¸¶¨ Skyset¡£
 
 	INT32	nCID	= ( INT32 ) pLua->GetNumberArgument( 1 , 0 );
 	INT32	nTID	= ( INT32 ) pLua->GetNumberArgument( 2 , 0 );
@@ -504,7 +504,7 @@ LuaGlue	LG_StartCharPolyMorphByTID( lua_State *L )
 LuaGlue	LG_EndCharPolyMorph( lua_State *L )
 {
 	AuLua * pLua = AuLua::GetPointer();
-	// ½ºÄ«ÀÌ¼ÂÀ» ÁöÁ¤.
+	// Ö¸¶¨ Skyset¡£
 
 	INT32	nCID	= ( INT32 ) pLua->GetNumberArgument( 1 , 0 );
 
@@ -544,7 +544,7 @@ LuaGlue	LG_GetCharacterByTID( lua_State *L )
 		pcsCharacter;
 		pcsCharacter = g_pcsAgpmCharacter->GetCharSequence(&lIndex))
 	{
-		// ÄÉ¸¯ÅÍµé µ¹¸é¼­ ºí·¯Å· Á¤º¸ Ãâ·Â.
+		// ±éÀú½ÇÉ«£¬Êä³ö×èµ²ÐÅÏ¢¡£
 		AgpdCharacterTemplate	*pcsTemplate;
 		pcsTemplate = pcsCharacter->m_pcsCharacterTemplate;
 		if( pcsTemplate->m_lID == nTID )
@@ -595,7 +595,7 @@ LuaGlue	LG_SetTargetStruckEffect( lua_State *L )
 		AgpdFactor csFactor;
 		g_pcsAgpmFactors->InitFactor(&csFactor);
 
-		// ¿©±â¼­ À§¿¡¼­ ³ª¿Â µ¥¹ÌÁö¸¦ ½ÇÁ¦ Ä³¸¯ÅÍÀÇ status¿¡ ¹Ý¿µÇÑ´Ù.
+		// ÔÚÕâÀï½«ÉÏÃæµÃ³öµÄÉËº¦Êµ¼Ê·´Ó³µ½½ÇÉ«µÄ status ÉÏ¡£
 		AgpdFactor			*pcsUpdateFactorResult = (AgpdFactor *) g_pcsAgpmFactors->SetFactor(&csFactor, NULL, AGPD_FACTORS_TYPE_RESULT);
 		if (!pcsUpdateFactorResult)
 		{
@@ -644,8 +644,8 @@ LuaGlue	LG_UseGG	( lua_State *L )
 
 	MapPosition	aMapPos[] = {
 		{ 759174.0f , -768531.0f , "Programmer Zone" } ,	// Programmer Zone
-		{ -352800.0f , -47752.0f , "Siege Area" } , // °ø¼ºÁö¿ª
-		{ 760400.0f , 769200.0f , "Teranoa" } ,	// Å×¶ó³ë¾Æ
+		{ -352800.0f , -47752.0f , "Siege Area" } , // ¹¥³ÇÇøÓò
+		{ 760400.0f , 769200.0f , "Teranoa" } ,	// ÌØÀ­ÅµÑÇ
 		{ 0.0f , 0.0f , "Empty" } 
 	};
 	*/
@@ -670,7 +670,7 @@ LuaGlue	LG_UseGG	( lua_State *L )
 
 		map< INT32 , TeleportInfo >::iterator	iter;
 
-		// ¹®ÀÚ¿­ °Ë»ö..
+		// ×Ö·û´®ËÑË÷..
 		for( iter = g_cMyEngine.m_mapTeleportPoint.begin() ;
 			iter != g_cMyEngine.m_mapTeleportPoint.end();
 			iter++ )
@@ -687,7 +687,7 @@ LuaGlue	LG_UseGG	( lua_State *L )
 			}
 		}
 
-		// Ã³À½ 2¹ÙÀÌÆ® °Ë»ö
+		// ËÑË÷×î³õµÄ 2 ¸ö×Ö½Ú
 		if( !nDisplay )
 			for( iter = g_cMyEngine.m_mapTeleportPoint.begin() ;
 				iter != g_cMyEngine.m_mapTeleportPoint.end();
@@ -707,7 +707,7 @@ LuaGlue	LG_UseGG	( lua_State *L )
 
 		if( !nDisplay )
 		{
-			g_pEngine->LuaErrorMessage( "Ç¥½ÃÇÒ Æ÷ÀÎÆ®°¡ ¾ø½À´Ï´Ù" );
+			g_pEngine->LuaErrorMessage( "Ã»ÓÐ¿ÉÏÔÊ¾µÄµã" );
 		}
 	}
 	else
@@ -759,7 +759,7 @@ LuaGlue	LG_AddGG	( lua_State *L )
 
 	if( !strcmp( strEmpty , pName ) )
 	{
-		// ÀÌ¸§ÀÌ ¾øÀ¸¸é ¸®Á¯ ³×ÀÓ »ç¿ëÇÔ.
+		// Ã»ÓÐÃû³ÆÊ±Ê¹ÓÃÇøÓòÃû³Æ¡£
 		AgpdCharacter * pSelfCharacter = g_pcsAgcmCharacter->GetSelfCharacter();
 		if( pSelfCharacter )
 		{
@@ -772,10 +772,10 @@ LuaGlue	LG_AddGG	( lua_State *L )
 		}
 	}
 
-	// ÀÌ¸§ÀÌ ÀÖÀ¸¸é ÀÌ¸§¾²°í ¾øÀ¸¸é ¸®Á¯³×ÀÓ »ç¿ëÇÔ.
+	// ÓÐÃû³ÆÊ±Ê¹ÓÃÃû³Æ£¬Ã»ÓÐÔòÊ¹ÓÃÇøÓòÃû³Æ¡£
 	if( nX == 0 && nZ == 0 )
 	{
-		// ÁÂÇ¥°¡ 0 ÀÌ¸é ¼¿ÇÁÄÉ¸¯ÅÍ ÁÂÇ¥¸¦ »ç¿ëÇÔ.
+		// ×ø±êÎª 0 Ê±Ê¹ÓÃ×ÔÉí½ÇÉ«µÄ×ø±ê¡£
 		AgpdCharacter * pSelfCharacter = g_pcsAgcmCharacter->GetSelfCharacter();
 		if( pSelfCharacter )
 		{
@@ -809,11 +809,11 @@ LuaGlue	LG_DeleteGG	( lua_State *L )
 
 	if( !bRet )
 	{
-		g_pEngine->LuaErrorMessage( "Áö¿ï Æ÷ÀÎÆ®°¡ ¾ø½À´Ï´Ù." );
+		g_pEngine->LuaErrorMessage( "Ã»ÓÐ¿ÉÉ¾³ýµÄµã¡£" );
 	}
 	else
 	{
-		g_pEngine->LuaErrorMessage( "Æ÷ÀÎÆ®¸¦ »èÁ¦ÇÏ¿´½À´Ï´Ù." );
+		g_pEngine->LuaErrorMessage( "ÒÑÉ¾³ýµã¡£" );
 	}
 
 	return 0;

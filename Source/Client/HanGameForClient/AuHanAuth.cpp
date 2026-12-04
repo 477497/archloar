@@ -153,7 +153,7 @@ void	CAuHangAuth::Refresh()
 		if( dwCurrentTick - m_dwTick > s_dwTickMax )
 		{
 			//char szText[256];
-			//sprintf( szText, "%d∫– HanAuth Refresh\n", ( dwCurrentTick - m_dwTick ) / 1000 );
+			//sprintf( szText, "%d∑÷÷” HanAuth Refresh\n", ( dwCurrentTick - m_dwTick ) / 1000 );
 			//OutputDebugString( szText );
 
 			int nResult = 0;

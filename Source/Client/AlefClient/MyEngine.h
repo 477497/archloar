@@ -208,7 +208,7 @@
 #include "AgpmGuildWarehouse.h"
 #include "AgcmUIGuildWarehouse.h"
 
-//吝惫父 静带 葛碘捞唱 捞力 吝惫档 救敬促. tj@081013
+//仅中国使用过的模块，但现在中国也不再使用。 tj@081013
 //#include "AgpmGamble.h"
 
 #include "AgpmCasper.h"
@@ -240,7 +240,7 @@
 #include "AgpmWarInfo.h"
 #include "AgcmWarInfo.h"
 #include "AgcmUIWarInfo.h"
-#include "AgcmShrine.h"			//JK_浆扼牢赣瘤
+#include "AgcmShrine.h"			//JK_Shrine 合并
 #include "AgpmShrineBattle.h"
 
 #include "AgcmQuestJournal.h"
@@ -441,7 +441,7 @@ extern AgcmUISiegeWar		*g_pcsAgcmUISiegeWar;
 extern AgpmGuildWarehouse	*g_pcsAgpmGuildWarehouse;
 extern AgcmUIGuildWarehouse	*g_pcsAgcmUIGuildWarehouse;
 
-//吝惫父 静带 葛碘捞唱 捞力 吝惫档 救敬促. tj@081013
+//仅中国使用过的模块，但现在中国也不再使用。 tj@081013
 //extern AgpmGamble			*g_pcsAgpmGamble;
 
 extern AgcmUIGuild			*g_pcsAgcmUIGuild;
@@ -475,7 +475,7 @@ extern AgcmUINotice*		g_pcsAgcmUINotice;
 
 extern AgcmUIWorldmap*		g_pcsAgcmUIWorldmap;
 
-extern AgcmShrine*				g_pcsAgcmShrine;		//JK_浆扼牢赣瘤
+extern AgcmShrine*				g_pcsAgcmShrine;		//JK_Shrine 合并
 extern AgpmShrineBattle*		g_pcsAgpmShrineBattle;
 
 
@@ -503,10 +503,10 @@ public:
 	BOOL				OnInitialize();
 	void				OnTerminate();
 	BOOL				OnAddModule();
-	BOOL				OnAttachPlugins();	// 敲矾弊牢 楷搬 篮 咯扁辑
-	RpWorld *			OnCreateWorld(); // 岿靛甫 积己秦辑 府畔秦霖促.
-	RwCamera *			OnCreateCamera( RpWorld * pWorld );	// 皋牢 墨皋扼甫 Create秦霖促.
-	BOOL				OnCreateLight();	// 堡盔阑 积己秦辑. 滴 函荐俊 汲沥秦霖促. m_pLightAmbient , m_pLightDirect
+	BOOL				OnAttachPlugins();	// 在这里连接插件
+	RpWorld *			OnCreateWorld(); // 创建世界并返回。
+	RwCamera *			OnCreateCamera( RpWorld * pWorld );	// 创建主相机。
+	BOOL				OnCreateLight();	// 创建光源，并设置到这两个变量中。 m_pLightAmbient , m_pLightDirect
 	AgcWindow *			OnSetMainWindow()	{	return m_pMainWindow;	}
 
 	BOOL				OnRegisterModulePreCreateWorld()	{	return TRUE;	}

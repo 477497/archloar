@@ -24,7 +24,7 @@ CMyException::~CMyException()
 	}
 }
 
-// 叼滚弊 沥焊眠啊
+// 添加调试信息
 extern UINT32 g_uDebugLastRemoveCharacterTID;		// AgcmCharacter.cpp
 extern UINT32 g_uRemoveUpdateInfoFromClump2Error;	// AgcmRender.cpp
 extern int	g_DebugHashKey;							// AgcmRender.cpp
@@ -35,7 +35,7 @@ extern DWORD g_DebugHashTableSibling[R_HASH_SIZE];
 extern DWORD g_DebugHashTableNext[R_HASH_SIZE];
 LONG __stdcall CMyException::ExceptionHandler( EXCEPTION_POINTERS* pExPtrs )
 {
-	// 快急 葛靛 倒妨初扁
+	// 先还原模式
 	((MyEngine*)m_pEngine)->m_pMainWindow->ReturnScreenMode();
 
 	// some network-related clean-ups
@@ -116,11 +116,11 @@ LONG __stdcall CMyException::ExceptionHandler( EXCEPTION_POINTERS* pExPtrs )
 		for(unsigned int i = 0 ; i < pManager->vecValue.size(); ++i)
 		{
 			pManager->vecValue[i]->LogString(buf2);
-			strcat_s( buf2, 511, "\r\n" ); // 俺青 巩磊 眠啊.
+			strcat_s( buf2, 511, "\r\n" ); // 添加换行符。
 			strncat_s( buf, 65536, buf2, sizeof(buf) - strlen(buf) - 1 );
 		}
 
-		CSLogManager::Print( buf );		// 眠啊沥焊.. 妮胶咆 沥焊 乐栏搁 眠啊.
+		CSLogManager::Print( buf );		// 附加信息.. 如果有调用栈信息则添加.
 	}
 
 	DWORD	dwClientVersion = 0;
@@ -145,7 +145,7 @@ LONG __stdcall CMyException::ExceptionHandler( EXCEPTION_POINTERS* pExPtrs )
 	sprintf_s( buf2, 512, "\r\nClient Version: %d",dwClientVersion );
 	strcat_s( buf, 65536, buf2 );
 
-	// 辑厚胶 瘤开 沥焊 眠啊.
+	// 添加服务地区信息。
 	sprintf_s( buf2, 512, "\r\nService Area: %d\r\n", g_eServiceArea );
 	strcat_s( buf, 65536, buf2 );
 

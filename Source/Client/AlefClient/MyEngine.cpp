@@ -64,7 +64,7 @@
 #ifdef _AREA_JAPAN_
 	#include "AuJapaneseClientAuth.h"
 	#include "AuGameInfoJpn.h"
-	#include "libHGPSHELP.hpp"	//老夯 霸烙 橇肺技胶 皑矫 俊捞怜飘
+	#include "libHGPSHELP.hpp"	// 日本游戏进程监控代理
 
 	HMODULE g_hgpshelp = NULL;
 
@@ -348,7 +348,7 @@ AgcmUISiegeWar			*g_pcsAgcmUISiegeWar	= NULL;
 AgpmGuildWarehouse		*g_pcsAgpmGuildWarehouse = NULL;
 AgcmUIGuildWarehouse	*g_pcsAgcmUIGuildWarehouse = NULL;
 
-//吝惫父 静带 葛碘捞唱 捞力 吝惫档 救敬促. tj@081013
+// 仅中国使用过的模块，现在中国也不再使用。tj@081013
 //AgpmGamble				*g_pcsAgpmGamble = NULL;
 
 AgcmUISearch			*g_pcsAgcmUISearch		= NULL;
@@ -382,7 +382,7 @@ AgcmUIWorldmap			*g_pcsAgcmUIWorldmap = NULL;
 AgcmUIQuestJournal		*g_pcsAgcmUIQuestJournal	=	NULL;
 AgcmQuestJournal		*g_pcsAgcmQuestJournal		=	NULL;
 
-AgcmShrine					*g_pcsAgcmShrine				= NULL;//JK_浆扼牢赣瘤
+AgcmShrine					*g_pcsAgcmShrine				= NULL;// JK_Shrine 合并
 AgpmShrineBattle*		g_pcsAgpmShrineBattle			= NULL;
 
 
@@ -434,7 +434,7 @@ BOOL CALLBACK FindAutoProgram( HWND hWnd, LPARAM lParam )
 {
 	CHAR*	 szName	= (CHAR *) lParam;
 	GetWindowText( hWnd, szName, 127 );
-	if( strstr(szName, "钮付快胶") || strstr(szName, "qmouse") || strstr(szName, "酒农乓") || strstr(szName, "ArcTerm") )
+	if( strstr(szName, "\305\245\270\266\277\354\275\272") || strstr(szName, "qmouse") || strstr(szName, "\276\306\305\251\305\322") || strstr(szName, "ArcTerm") )	// 保留 CP949 字节转义：Q鼠标/ArcTerm 的韩文窗口名
 		return FALSE;
 
 	return TRUE;
@@ -453,7 +453,7 @@ BOOL	KillAutoPrograms()
 	if ( SearchAutoProgram( szName ) )
 	{
 		char szText[256];
-		sprintf( szText, "厚沥惑利牢 橇肺弊伐 (%s)阑 皑瘤窍咯 霸烙阑 辆丰钦聪促.", szName );
+		sprintf( szText, "检测到异常程序 (%s)，游戏将退出。", szName );
 		g_pEngine->MessageDialog( NULL, szText );
 		RsEventHandler(rsQUITAPP, NULL);
 	}
@@ -469,9 +469,9 @@ BOOL	__AgcmRender_DebugInfo_PreRenderCallback( PVOID pData, PVOID pClass, PVOID 
 
 MyEngine::MyEngine() : CMyException( this )
 {
-	m_bEmulationFullscreen =  (g_eServiceArea == AP_SERVICE_AREA_CHINA || g_eServiceArea == AP_SERVICE_AREA_TAIWAN) ? TRUE : FALSE;	//吝惫篮 IME锭巩俊 碍力 钱胶农赴
+	m_bEmulationFullscreen =  (g_eServiceArea == AP_SERVICE_AREA_CHINA || g_eServiceArea == AP_SERVICE_AREA_TAIWAN) ? TRUE : FALSE;	// 中国因 IME 问题强制全屏
 
-	// 叼滚弊皋矫瘤啊 呈公 腹酒辑 鞘夸且锭 难辑 焊档废 钦聪促. by 付绊磊
+	// 调试信息太多，需要时再开启查看。by Magoja
 	g_bUseTrace = FALSE;
 
 	PatchPatcher();
@@ -482,7 +482,7 @@ MyEngine::MyEngine() : CMyException( this )
 	m_hCursor		= NULL;
 	m_szLoginServer = NULL;
 
-	// Lua Glue 沏记 殿废..
+	// 注册 Lua Glue 函数..
 	AuLua * pLua = AuLua::GetPointer();
 	for(int i=0; MVLuaGlue[i].name; i++)
 	{
@@ -507,7 +507,7 @@ MyEngine::~MyEngine()
 #endif
 }
 
-BOOL		MyEngine::OnAttachPlugins	()	// 敲矾弊牢 楷搬 篮 咯扁辑
+BOOL		MyEngine::OnAttachPlugins	()	// 插件在此处连接
 {
     if( !RpWorldPluginAttach() )		return FALSE;
 	if( !RpMatFXPluginAttach() )		return FALSE;
@@ -575,7 +575,7 @@ RwCamera *	MyEngine::OnCreateCamera( RpWorld * pWorld )
 	return CreateCamera( pWorld );
 }
 
-BOOL		MyEngine::OnCreateLight		()	// 堡盔阑 积己秦辑. 滴 函荐俊 汲沥秦霖促. m_pLightAmbient , m_pLightDirect
+BOOL		MyEngine::OnCreateLight		()	// 创建光源，并设置到两个变量中。m_pLightAmbient , m_pLightDirect
 {
 	ASSERT( m_pWorld );
 
@@ -632,8 +632,8 @@ BOOL MyEngine::OnRegisterModule()
 	g_AuCircularBuffer.Init(2048 * 1024);
 	g_AuCircularOutBuffer.Init(100 * 1024);
 	
-	RemoveDebugLogFile();	// 捞傈 角青茄 饶 巢篮 叼滚弊 颇老捞 乐栏搁 瘤款促.
-	SetMaxConnection(10, 2048000);	// Client Socket狼 楷搬 啊瓷茄 弥措 肮荐甫 汲沥茄促.
+	RemoveDebugLogFile();	// 若存在上次运行遗留的调试文件则删除。
+	SetMaxConnection(10, 2048000);	// 设置 Client Socket 可连接的最大数量。
 
 	REGISTER_MODULE( g_pcsAgpmConfig		, AgpmConfig			)
 	REGISTER_MODULE( g_pcsAgcmResourceLoader, AgcmResourceLoader	)
@@ -641,7 +641,7 @@ BOOL MyEngine::OnRegisterModule()
 	REGISTER_MODULE( g_pcsApmMap			, ApmMap				)
 	REGISTER_MODULE( g_pcsApmOcTree			, ApmOcTree				)
 	
-	if (g_pcsApmOcTree)	g_pcsApmOcTree->m_bOcTreeEnable = TRUE;			// 促弗 镑狼 onAddModule俊辑 曼绊且荐 乐促..
+	if (g_pcsApmOcTree)	g_pcsApmOcTree->m_bOcTreeEnable = TRUE;			// 其他地方的 onAddModule 中可以引用..
 	
 	REGISTER_MODULE( g_pcsAgcmOcTree		, AgcmOcTree			)
 	REGISTER_MODULE( g_pcsAgcmPostFX		, AgcmPostFX			)
@@ -705,7 +705,7 @@ BOOL MyEngine::OnRegisterModule()
 	REGISTER_MODULE( g_pcsAgpmTax, AgpmTax)
 	REGISTER_MODULE( g_pcsAgpmGuildWarehouse, AgpmGuildWarehouse)
 
-	//吝惫父 静带 葛碘捞唱 捞力 吝惫档 救敬促. tj@081013
+	// 仅中国使用过的模块，现在中国也不再使用。tj@081013
 	//if (g_eServiceArea == AP_SERVICE_AREA_CHINA)
 	//	REGISTER_MODULE( g_pcsAgpmGamble, AgpmGamble)
 	
@@ -825,7 +825,7 @@ BOOL MyEngine::OnRegisterModule()
 	REGISTER_MODULE( g_pcsAgpmWarInfo, AgpmWarInfo);
 	REGISTER_MODULE( g_pcsAgcmWarInfo, AgcmWarInfo);
 
-	REGISTER_MODULE( g_pcsAgpmShrineBattle, AgpmShrineBattle );//JK_浆扼牢赣瘤
+	REGISTER_MODULE( g_pcsAgpmShrineBattle, AgpmShrineBattle );// JK_Shrine 合并
 	REGISTER_MODULE( g_pcsAgcmShrine, AgcmShrine );
 	REGISTER_MODULE( g_pcsAgpmEventCharCustomize	, AgpmEventCharCustomize		)
 	REGISTER_MODULE( g_pcsAgpmEventPointLight		, AgpmEventPointLight			)
@@ -872,16 +872,16 @@ BOOL MyEngine::OnRegisterModule()
 
 	if( bUsePathSearch )
 	{
-		// 付绊磊 (2005-05-02 坷饶 3:34:36) : 
-		// 叼泛配府甫 府拿矫宏窍霸 八荤窃.
-		pPackingManager->LoadReferenceFile(NULL);			// NULL捞搁 泅犁 叼泛配府甫 荤侩茄促..
+		// Magoja (2005-05-02 下午 3:34:36) :
+		// 递归检查目录。
+		pPackingManager->LoadReferenceFile(NULL);			// 为 NULL 时使用当前目录..
 	}
 	else
 	{
-		// 付绊磊 (2005-05-02 坷饶 3:34:47) : 
-		// 瘤沥等 叼泛配府狼 饭欺繁胶父 佬绢甸烙.
+		// Magoja (2005-05-02 下午 3:34:47) :
+		// 仅读取指定目录的 reference。
 
-		// 泅犁 叼泛配府 备绢晨..
+		// 获取当前目录..
 		char	strCurrentFolder[255];
 		GetCurrentDirectory( sizeof(strCurrentFolder), strCurrentFolder );
 
@@ -932,7 +932,7 @@ BOOL MyEngine::OnRegisterModule()
 	#ifdef _DEBUG
 	{
 		char str[ 256 ];
-		sprintf( str , "LoadReferenceFile 累诀 : %.1f 檬 吧覆\n" , ( FLOAT )( ::GetTickCount() - uStart ) / 1000.0f );
+		sprintf( str , "LoadReferenceFile 耗时 : %.1f 秒\n" , ( FLOAT )( ::GetTickCount() - uStart ) / 1000.0f );
 		OutputDebugString( str );
 	}
 	#endif
@@ -1034,7 +1034,7 @@ BOOL MyEngine::OnRegisterModule()
 
 	if (AGCMMAP_THIS)
 	{
-		// 付绊磊 (2003-12-09 坷饶 2:51:36) : 妮府傈 妮氦眠啊!
+		// Magoja (2003-12-09 下午 2:51:36) : 添加了碰撞回调！
 		AGCMMAP_THIS->SetCollisionAtomicCallback( AgcmObject::CBGetCollisionAtomic );
 		AGCMMAP_THIS->SetCollisionAtomicCallbackFromAtomic( AgcmObject::CBGetCollisionAtomicFromAtomic );
 
@@ -1207,7 +1207,7 @@ BOOL MyEngine::OnRegisterModule()
 
 	if(g_pcsAgpmGuild)
 	{
-		g_pcsAgpmGuild->SetMaxGuild(5);		// 1俺肺绰 何练且 瘤档 隔扼辑 弥措 5俺鳖瘤
+		g_pcsAgpmGuild->SetMaxGuild(5);		// 一个可能不够，所以最多 5 个
 	}
 
 	if (g_pcsAgpmWorld)
@@ -1315,7 +1315,7 @@ BOOL MyEngine::OnRegisterModule()
 		pcmTitle->OnInitialize();
 	}
 
-	// Device check饶 shader积己
+	// Device 检查后创建 shader
 	m_cAcuDeviceCheck.InitMyDevice();
 
 	m_cAcuParticleDraw.Init();
@@ -1324,14 +1324,14 @@ BOOL MyEngine::OnRegisterModule()
 	RpMTextureEnableLinearFog(TRUE);
 	RpMTextureCreateShaders();
 
-	// 葛电 葛碘捞 霖厚等 矫痢俊辑 促矫 茄锅 可记阑 肺爹秦林磊.. 捞傈 矫痢篮 呈公 弧扼 葛碘捞 绝促..
+	// 所有模块准备完毕后，再加载一次选项.. 之前的时机过早，模块还不存在..
 	g_pcsAgcmUIOption->InitGameOption();
 	return TRUE;
  }
 
 BOOL MyEngine::OnPostInitialize()
 {
-	// 2004.12.7 扁霖 size(距 12.0mb)
+	// 2004.12.7 基准 size(约 12.0mb)
 	VERIFY(g_pcsAgpmSkill->InitMemoryPool(0,100,"AgpmSkill(1)"));		// 216 byte * 100 =			  21600
 	VERIFY(g_pcsAgpmItem->InitMemoryPool(0,800,"AgpmItem(1)"));			// 1008 byte * 800 =		 806400
 	VERIFY(g_pcsApmObject->InitMemoryPool(0,3500,"ApmObject(1)"));		// 1340 byte * 3500 =		4690000
@@ -1339,16 +1339,16 @@ BOOL MyEngine::OnPostInitialize()
 	VERIFY(g_pcsAgpmCharacter->InitMemoryPool(0, 1000,"AgpmCharacter(1)"));	// 8296	byte * 300 =	2488800
 	
 	//. 2006. 2. 14. Nonstopdj
-	//. ApmOctree 扁霖size甫 疵覆. 32000 -> 44000
-	VERIFY(g_pcsApmOcTree->InitMemoryPool(0,44000,"ApmOcTree(1)"));			// 80 byte * 44000(rootlist 咯盒)
-						//			(茄俺狼 rootlist寸 啊龙荐 乐绰 弥措 node 绰 64..)) =			2560000
+	// . 扩大 ApmOctree 基准 size。32000 -> 44000
+	VERIFY(g_pcsApmOcTree->InitMemoryPool(0,44000,"ApmOcTree(1)"));			// 80 byte * 44000(rootlist 余量)
+						// (每个 rootlist 最多可持有 64 个 node..)) =			2560000
 	return	TRUE;
 }
 
 BOOL MyEngine::OnInit()
 {
 	m_cAcuFrameMemory.Create();
-	m_cAcuFrameMemory.InitManager(1024000);				// 1024 kb 且寸
+	m_cAcuFrameMemory.InitManager(1024000);				// 分配 1024 kb
 
 	myfirewall::On();
 
@@ -1370,11 +1370,11 @@ BOOL MyEngine::OnInit()
 	char* cmdLine = GetCommandLine();
 	if( !g_cHanAuthKor.Initialize( TRUE, cmdLine, CAuHangAuth::eHangAuthClient ) )
 	{
-		char* szString = "2007.11.22 何磐 酒农肺靛啊 [茄霸烙]栏肺 辑厚胶 傈券登菌嚼聪促.\n\
-酒农肺靛 立加篮 傍侥权其捞瘤甫 烹秦 啊瓷钦聪促.\n\
-肚茄, 酒流 茄霸烙 傈券阑 窍瘤 臼栏脚 盒膊辑绰 馆靛矫 '茄霸烙 傈券 脚没'阑 秦林寂具 酒农肺靛 立加捞 啊瓷钦聪促.";
+		char* szString = "自 2007.11.22 起，ArchLord 已转由 [Hangame] 提供服务。\n\
+ArchLord 需通过官方网站登录。\n\
+此外，尚未转入 Hangame 的玩家，必须先提交“转入 Hangame 申请”才能登录 ArchLord。";
 
-		if( MessageBox( NULL, szString, "酒农肺靛", MB_OK ) )
+		if( MessageBox( NULL, szString, "ArchLord", MB_OK ) )
 			::ShellExecute( NULL, "open", "http://archlord.hangame.com/", NULL, NULL, SW_SHOW );
 
 		return FALSE;
@@ -1395,7 +1395,7 @@ BOOL MyEngine::OnInit()
 
 void	MyEngine::OnTerminate()
 {
-	// 快急 肺爹 胶饭靛甫 肛眠霸 茄促.
+	// 先停止加载线程。
 	g_pcsAgcmResourceLoader->OnPreDestroy();
 
 	INT16	nSize;
@@ -1406,10 +1406,10 @@ void	MyEngine::OnTerminate()
 	//@}
 
 #ifdef _AREA_JAPAN_
-	// 茄霸烙 瘤钎 包访 扁瓷. 荐笼茄 沥焊甫 辑滚肺 傈价茄促.
+	// Hangame 指标相关功能。将收集的信息发送到服务器。
 	g_jGameInfo.ExitGame( g_jAuth.GetMemberID() );
 #elif _AREA_KOREA_
-	// 茄霸烙 瘤钎 包访 扁瓷. 荐笼茄 沥焊甫 辑滚肺 傈价茄促.
+	// Hangame 指标相关功能。将收集的信息发送到服务器。
 	g_cHanAuthKor.Destory();
 #else
 	AuthManager().final_process();
@@ -1446,8 +1446,8 @@ void	MyEngine::OnTerminate()
 
 	RsRwTerminate();
 	//RwEngineClose();
-	//碍力 辆丰 恐 窍绰芭烙??
-	//捞芭锭巩俊 葛碘俊辑 棱篮 皋葛府 傈何 秦力 给窍绊 辆丰 登促 欢巢;;
+	// 为什么要强制退出？
+	// 因此模块中分配的内存无法全部释放，退出时会崩溃;;
 //	::ExitProcess( 0 );
 }
 
@@ -1502,7 +1502,7 @@ UINT32	MyEngine::OnWindowEventHandler	(HWND window, UINT message, WPARAM wParam,
 	{
 	case WM_ALEFPOSITIONWARP:
 		{
-			// 秦寸 谅钎肺 况橇~
+			// 传送到该坐标~
 
 			FLOAT	x , z;
 			x = * ( ( FLOAT * ) & wParam );
@@ -1524,25 +1524,25 @@ UINT32	MyEngine::OnWindowEventHandler	(HWND window, UINT message, WPARAM wParam,
 			
 			// TODO: Add your message handler code here and/or call default
 			char	lpstr[ 1024 ];
-			// 快急 割俺狼 颇老捞 靛贰弊 登绰 瘤 犬牢茄促.
+			// 先确认拖拽了几个文件。
 			UINT dragcount = ::DragQueryFile( hDropInfo , 0xffffffff , lpstr , 1024 );
 
 			if( dragcount > 0 )
 			{
-				// 葛滴促 八荤 窍妨搁
+				// 如果要全部检查
 				for ( int i = 0 ; i < ( int )  dragcount ; i ++ )
 				{
 					::DragQueryFile( hDropInfo , i , lpstr , 1024 );
-					TRACE( "靛酚等 %d 锅掳 颇老 -'%s'\n" , i + 1 , lpstr );
+					TRACE( "拖放的第 %d 个文件 -'%s'\n" , i + 1 , lpstr );
 				}
 
-				// 捞 橇肺弊伐俊辑绰 力老 贸澜巴父 曼绊茄促.
+				// 本程序只参考第一个。
 				::DragQueryFile( hDropInfo , 0 , lpstr , 1024 );
 				
 				char	drive[ 256 ] , dir [ 256 ] , fname [ 256 ] , ext[ 256 ];
 				_splitpath( lpstr , drive, dir, fname, ext );
 
-				// 颇老捞抚 眉农..
+				// 检查文件名..
 				int nLen = 0;
 				while( nLen < (int)strlen( ext ) )
 				{
@@ -1590,10 +1590,10 @@ BOOL MyEngine::OnCameraResize( RwRect * pRect )
 	return bResult;
 }
 
-// 2004.01.15. 辫怕锐
+// 2004.01.15. Kim Tae-hee
 BOOL MyEngine::RemoveDebugLogFile()
 {
-	// 捞傈 Debug File Log 啊 乐栏搁 瘤款促.
+	// 如果存在之前的 Debug File Log 则删除。
 	char szPath[512];
 	if(GetCurrentDirectory(512, szPath) == 0)
 		return FALSE;
@@ -1605,7 +1605,7 @@ BOOL MyEngine::RemoveDebugLogFile()
 	{
 		if(!DeleteFile(ALEF_ERROR_FILENAME))
 		{
-			// 佬扁 傈侩捞搁 钱绊 瘤款促.
+			// 如果是只读则解除后删除。
 			DWORD dwAttr = GetFileAttributes(ALEF_ERROR_FILENAME);
 			if(dwAttr & FILE_ATTRIBUTE_READONLY)
 			{
@@ -1615,7 +1615,7 @@ BOOL MyEngine::RemoveDebugLogFile()
 		}
 	}
 
-	// Stack Walker Debug 颇老档 瘤款促.
+	// 同时删除 Stack Walker Debug 文件。
 	memset(szPath, 0, 512);
 	if(GetCurrentDirectory(512, szPath) == 0)
 		return FALSE;
@@ -1627,7 +1627,7 @@ BOOL MyEngine::RemoveDebugLogFile()
 	{
 		if(!DeleteFile(ALEF_STACKWALK_FILENAME))
 		{
-			// 佬扁 傈侩捞搁 钱绊 瘤款促.
+			// 如果是只读则解除后删除。
 			DWORD dwAttr = GetFileAttributes(ALEF_STACKWALK_FILENAME);
 			if(dwAttr & FILE_ATTRIBUTE_READONLY)
 			{
@@ -1664,7 +1664,7 @@ BOOL MyEngine::OnSelectDevice()
 
 	if( m_bEmulationFullscreen && g_pcsAgcmUIOption->m_bWindowed )
 	{
-		// 弊成 芒葛靛肺 剁框.
+		// 直接以窗口模式显示。
 		if( !RwEngineSetSubSystem(0) )		return FALSE;
 		if( !RwEngineSetVideoMode(0) )		return FALSE;
 
@@ -1834,9 +1834,9 @@ BOOL MyEngine::SetupOption()
 	g_pcsAgcmUIOption->SetStartMode( eStartupOption);
 	g_pcsAgcmUIOption->InitGameOption();
 
-	// 吝惫老锭 抛胶飘棺 叼滚弊 祈窍档废 /w 牢磊肺 努扼 剁快搁 芒葛靛肺 悼累窍霸 窃.
-	// 泅犁绰 公炼扒 俊鼓钱胶农赴栏肺 哆霸 登绢乐澜. 氢饶 饥促俊辑 妇捞 函秦 芒葛靛 剁快霸
-	// 夸没甸绢坷搁 捞芭肺 绢骂 窍搁 瞪淀...
+	// 中国版为方便测试和调试，使用 /w 参数启动客户端时以窗口模式运行。
+	// 目前固定以模拟全屏方式显示。将来盛大(Shanda)改变想法要求窗口模式时，
+	// 有要求的话用这个处理即可...
 	if( g_eServiceArea == AP_SERVICE_AREA_CHINA )
 		m_bEmulationFullscreen = strstr( szCommandLine, "/w") ? FALSE :TRUE;
 
@@ -1845,34 +1845,34 @@ BOOL MyEngine::SetupOption()
 
 // MyEngine::PatchPatcher
 //
-// 菩摹 努扼捞攫飘啊 胶胶肺甫 菩摹窍绰单 角菩沁阑版快
-// DOWNLOAD_PATCH_CLIENT_NAME(archlord.bak)捞 粮犁茄促.
+// 补丁客户端自身补丁失败时，
+// 存在 DOWNLOAD_PATCH_CLIENT_NAME(archlord.bak)。
 //
-// 1. PATCH_CLIENT_NAME甫 TEMP_PATCH_CLIENT_NAME肺 官槽促.
-// 2. DOWNLOAD_PATCH_CLIENT_NAME阑 PATCH_CLIENT_NAME栏肺 官槽促.
-// 3. TEMP_PATCH_CLIENT_NAME阑 昏力茄促.
+// 1. 将 PATCH_CLIENT_NAME 改名为 TEMP_PATCH_CLIENT_NAME。
+// 2. 将 DOWNLOAD_PATCH_CLIENT_NAME 改名为 PATCH_CLIENT_NAME。
+// 3. 删除 TEMP_PATCH_CLIENT_NAME。
 //
 BOOL MyEngine::PatchPatcher()
 {
-	// 促款肺靛 罐篮 菩摹 努扼捞攫飘啊 绝栏搁 弊成 逞绢埃促
+	// 如果没有已下载的补丁客户端则直接跳过
 	if ( !DoesFileExist(DOWNLOAD_PATCH_CLIENT_NAME) )
 		return TRUE;
 
-	// 98俊辑 patch client啊 酒流 角青吝老锭 捞抚捞 官差绰瘤 沥犬窍瘤 臼促.
-	// 2000捞惑捞扼搁 角青吝牢 颇老狼 捞抚档 荐沥啊瓷窍促.
+	// 98 下 patch client 仍在运行时能否改名并不确定。
+	// 2000 及以上即使是运行中的文件也可以改名。
 	MoveFile( PATCH_CLIENT_NAME, TEMP_PATCH_CLIENT_NAME );
 
 	if (0 == MoveFile( DOWNLOAD_PATCH_CLIENT_NAME, PATCH_CLIENT_NAME ))
-	{	// DOWNLOAD_PATCH_CLIENT_NAME阑 PATCH_CLIENT_NAME栏肺 官操绰单 角菩窍搁 盔惑 汗备
+	{	// 将 DOWNLOAD_PATCH_CLIENT_NAME 改名为 PATCH_CLIENT_NAME 失败时恢复原状
 		MoveFile( TEMP_PATCH_CLIENT_NAME, PATCH_CLIENT_NAME );
 	}
 
-	// 橇肺弊伐捞 角青吝捞咯辑 昏力俊 角菩茄促搁 炼陛 扁促赴饶俊 促矫 昏力甫 矫档茄促.
-	// 2000 捞惑俊辑绰 角青吝牢 颇老捞扼档 昏力啊 啊瓷窍促. 98阑 困茄 内靛
+	// 若因程序正在运行而删除失败，则稍等后再次尝试删除。
+	// 2000 及以上即使是运行中的文件也可以删除。这是为 98 写的代码
 	if (0 == DeleteFile( TEMP_PATCH_CLIENT_NAME ) && GetLastError() == ERROR_ACCESS_DENIED)
 	{
 		Sleep(200);
-		DeleteFile( TEMP_PATCH_CLIENT_NAME );	// 弊贰档 救瘤况瘤搁 促澜扁雀俊
+		DeleteFile( TEMP_PATCH_CLIENT_NAME );	// 仍删不掉则留待下次
 	}
 
 	return TRUE;
@@ -1903,7 +1903,7 @@ VOID MyEngine::SetupLanguage()
 	//{
 	//	strcpy_s( szTemp, sizeof(szTemp), "English" );
 	//}
-	//else // 抛胶飘 颇老捞 绝栏搁 饭瘤胶飘府俊辑 佬绰促
+	//else // 没有测试文件时从注册表读取
 	{
 		/*
 		TCHAR			szBuffer[256];
@@ -1990,7 +1990,7 @@ void	MyEngine::LuaErrorMessage( const char * pStr )
 	AgcChatManager::OnAddSystemMessage( ( char * ) pStr );
 }
 
-// 咯扁辑 各镜 颇老 昏力殿殿阑 贸府窍磊.
+// 在这里处理需要清理的无用文件等。
 void MyEngine::PostInit(void)
 {
 	if (AP_SERVICE_AREA_GLOBAL == g_eServiceArea)
@@ -2015,8 +2015,8 @@ TeleportInfo *	MyEngine::GetTeleportPoint( INT32 nIndex )
 	}
 	else
 	{
-		// iter->first 绰 INT32
-		// iter->second 绰 TeleportInfo
+		// iter->first 为 INT32
+		// iter->second 为 TeleportInfo
 		return &iter->second;
 	}
 }
@@ -2035,7 +2035,7 @@ TeleportInfo *	MyEngine::GetTeleportPoint( string strName )
 			return &stInfo;
 	}
 
-	// 绝阑锭..
+	// 没有时..
 	int nMatch = 0;
 	TeleportInfo *	pPoint;
 	for( iter = m_mapTeleportPoint.begin() ;
@@ -2059,7 +2059,7 @@ TeleportInfo *	MyEngine::GetTeleportPoint( string strName )
 	else
 	{
 		nMatch = 0;
-		// 臂磊 窍唱 八祸.. (2官捞飘)
+		// 查找一个字符.. (2 字节)
 		for( iter = m_mapTeleportPoint.begin() ;
 			iter != m_mapTeleportPoint.end();
 			iter++ )
@@ -2082,7 +2082,7 @@ TeleportInfo *	MyEngine::GetTeleportPoint( string strName )
 
 BOOL			MyEngine::AddTeleportPoint( INT32 nIndex , TeleportInfo &stInfo )
 {
-	// 乐带巴档 丹绢敬促.
+	// 也覆盖已有的。
 	m_mapTeleportPoint[ nIndex ] = stInfo;
 	return TRUE;
 }
@@ -2119,7 +2119,7 @@ BOOL			MyEngine::LoadTelportPoint( string strName )
 
 		nSectionCount	= iniManager.GetNumSection();	
 
-		// 抛边媚 眠啊窃..
+		// 添加纹理..
 
 		for( int i = 0 ; i < nSectionCount ; ++i  )
 		{
@@ -2159,7 +2159,7 @@ BOOL			MyEngine::SaveTelportPoint( string strName )
 		INT32			nIndex	= iter->first	;
 		TeleportInfo	&stInfo	= iter->second	;
 
-		// 技泼 苞沥.
+		// 设置过程。
 		char	strSection[ 256 ];
 		sprintf( strSection , "%d" , nIndex );
 		char	strPos[ 256 ];

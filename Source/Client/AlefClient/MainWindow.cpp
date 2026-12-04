@@ -59,7 +59,7 @@ BOOL	g_bRemove			= FALSE;
 
 static char* s_szDShowName = "Movie\\Intro.dat";
 
-// 老夯侩 Helper
+// 日本用 Helper
 #ifdef _AREA_JAPAN_
 
 	void JapanAutoLogin( AgcmLogin* login, AgcmUILogin* uiLogin )
@@ -103,7 +103,7 @@ BOOL	__CBCustomCommandCallBack (PVOID pData, PVOID pClass, PVOID pCustData)
 	{
 		if( pArg->GetArgCount() < 2 )
 		{
-			sprintf( strMessage , "欺胶棋萍宏 蔼 函版 牢磊 何练~" );
+			sprintf( strMessage , "透视值修改参数不足~" );
 			AgcChatManager::OnAddSystemMessage( strMessage , 0xffff0000 );
 		}
 		else
@@ -111,7 +111,7 @@ BOOL	__CBCustomCommandCallBack (PVOID pData, PVOID pClass, PVOID pCustData)
 			FLOAT fPerspect = (FLOAT)atof( pArg->GetParam(1) );
 			g_pEngine->SetProjection( fPerspect );
 
-			sprintf( strMessage , "欺胶棋萍宏 蔼 函版 (%f)" , fPerspect );
+			sprintf( strMessage , "透视值修改 (%f)" , fPerspect );
 			AgcChatManager::OnAddSystemMessage( strMessage , 0xffff0000 );
 		}
 
@@ -122,9 +122,9 @@ BOOL	__CBCustomCommandCallBack (PVOID pData, PVOID pClass, PVOID pCustData)
 		g_pEngine->SetWideScreen( !g_pEngine->GetWideScreen() );
 
 		if( g_pEngine->GetWideScreen() )
-			sprintf( strMessage , "客捞靛 胶农赴 葛靛肺 函版" );
+			sprintf( strMessage , "切换为宽屏模式" );
 		else
-			sprintf( strMessage , "老馆 胶农赴 葛靛肺 函版" );
+			sprintf( strMessage , "切换为普通屏幕模式" );
 
 		AgcChatManager::OnAddSystemMessage( strMessage , 0xffff0000 );
 		return TRUE;
@@ -133,7 +133,7 @@ BOOL	__CBCustomCommandCallBack (PVOID pData, PVOID pClass, PVOID pCustData)
 	{
 		if( pArg->GetArgCount() < 2 )
 		{
-			sprintf( strMessage , "欺胶棋萍宏 蔼 函版 牢磊 何练~" );
+			sprintf( strMessage , "透视值修改参数不足~" );
 			AgcChatManager::OnAddSystemMessage( strMessage , 0xffff0000 );
 		}
 		else
@@ -155,19 +155,19 @@ BOOL	__CBCustomCommandCallBack (PVOID pData, PVOID pClass, PVOID pCustData)
 	{
 		if( pArg->GetArgCount() < 2 )
 		{
-			sprintf( strMessage , "Lua 目盖靛 牢磊 何练" );
+			sprintf( strMessage , "Lua 命令参数不足" );
 			AgcChatManager::OnAddSystemMessage( strMessage , 0xffff0000 );
 		}
 		else
 		{
-			// 霉锅掳 牢磊啊 颇老匙烙牢瘤 盒籍
+			// 分析第一个参数是否为文件名
 			AuLua * pLua = AuLua::GetPointer();
 
 			char ext[ 256 ];
 			_splitpath( pArg->GetParam(1) , NULL , NULL , NULL , ext );
 			if( _stricmp( ext , ".LUA" ) == 0 )
 			{
-				// 颇老捞促.
+				// 是文件。
 				//pLua->RunScript( pArg->GetParam(1) );
 				g_pEngine->Lua_RunScript( pArg->GetParam(1) , FALSE );
 			}
@@ -289,7 +289,7 @@ BOOL	CScreenModeManager::SetFullScreen( int nWidth , int nHeight , int nDepth )
 	case DISP_CHANGE_SUCCESSFUL:
 		break;
 	default:
-		ASSERT( !"傈眉拳搁 函版角菩" );
+		ASSERT( !"全屏切换失败" );
 		return FALSE;
 	}
 
@@ -355,7 +355,7 @@ MainWindow::~MainWindow()
 	}
 }
 
-// 叼滚弊 飘饭捞胶 眉农侩..
+// 调试跟踪检查用..
 extern BOOL g_bUseTrace;
 static BOOL bLoadTemplates = FALSE;
 
@@ -365,18 +365,18 @@ BOOL MainWindow::LoadTemplates()
 
 	bLoadTemplates = TRUE;
 
-	// 付绊磊 (2005-05-31 坷饶 3:18:31) : 
-	// 橇肺颇老傅.
+	// Magoja (2005-05-31 下午 3:18:31) : 
+	// 性能分析。
 	UINT32	uStartTime		= GetTickCount();
 	UINT32	uLastCheckTime	= uStartTime	;
 	UINT32	uCurrentCheckTime = uStartTime	;
 	char	strFile[ 1024 ];
 
-	// 捞吧 TRUE肺 初栏搁 starting.log 俊 肺弊啊 扁废捞 凳.
+	// 将其设为 TRUE 时，日志会记录到 starting.log 中。
 	BOOL	bLoggingFile = FALSE;
 
 	if(g_pcsAgcmGrass)
-		VERIFY(g_pcsAgcmGrass->LoadGrassInfoFromINI("Ini/GrassTemplate.ini",m_bDecryption));			// 烙矫
+		VERIFY(g_pcsAgcmGrass->LoadGrassInfoFromINI("Ini/GrassTemplate.ini",m_bDecryption));			// 临时
 
 	g_pEngine->OnRender();
 
@@ -562,19 +562,19 @@ BOOL MainWindow::LoadTemplates()
 	if (g_pcsAgpmItem)
 	{
 		BOOL bResult = FALSE;
-		FILE* pFile = fopen(".\\ArchlordTest.ini", "r");	//抛胶飘 颇老 乐绰瘤 犬牢窍绊
-		if(!pFile)		// 绝栏搁
+		FILE* pFile = fopen(".\\ArchlordTest.ini", "r");	//确认是否存在测试文件，
+		if(!pFile)		// 如果没有
 		{
-			// 盒且等 颇老父 佬绰促
+			// 只读取分割后的文件
 			bResult = g_pcsAgpmItem->StreamReadTemplates( "Ini\\ItemTemplate", "INI\\ItemTemplateEntry.ini", NULL, m_bDecryption );
 		}
-		else			// 抛胶飘颇老捞 粮犁窍搁
+		else			// 如果测试文件存在
 		{
-			// 烹颇老 刚历 佬绢焊绊
+			// 先尝试读取整体文件，
 			bResult = g_pcsAgpmItem->StreamReadTemplate( "Ini\\ItemTemplateAll.ini", NULL, m_bDecryption );
 			if( !bResult )
 			{
-				// 烹颇老 佬扁俊 角菩窍搁 律暗 颇老 佬扁甫 矫档茄促.
+				// 如果读取整体文件失败，则尝试读取拆分后的文件。
 				bResult = g_pcsAgpmItem->StreamReadTemplates( "Ini\\ItemTemplate", "INI\\ItemTemplateEntry.ini", NULL, m_bDecryption );
 			}
 		}
@@ -608,7 +608,7 @@ BOOL MainWindow::LoadTemplates()
 
 	g_pEngine->OnRender();
 
-	//charactertemplate.ini 盒府..
+	//charactertemplate.ini 拆分..
 	if (g_pcsAgpmCharacter)
 	{
 		sprintf(strFile, "Ini\\%sCharacterTemplatePublic.ini", m_cMyEngine.m_szLanguage);
@@ -905,7 +905,7 @@ BOOL MainWindow::LoadTemplates()
 
 	}
 
-	//吝惫 酒农肺靛2.0俊辑 白喉昏力 supertj@081013
+	//中国 Archlord2.0 中删除了赌博功能 supertj@081013
 	//if (g_pcsAgpmGamble)
 	//	VERIFY(g_pcsAgpmGamble->StreamReadGamble("Ini\\GambleTable.txt", m_bDecryption));
 
@@ -1012,7 +1012,7 @@ BOOL MainWindow::LoadTemplates()
 
 	g_pEngine->OnRender();
 
-	// 吝惫 肺变芒 2D 葛靛
+	// 中国登录窗口 2D 模式
 	//if (g_pcsAgcmUILogin && g_eServiceArea == AP_SERVICE_AREA_CHINA)
 	//	g_pcsAgcmUILogin->SetSimpleUI();
 
@@ -1025,12 +1025,12 @@ BOOL MainWindow::LoadTemplates()
 	{
 		if( g_pcsApmMap->LoadTemplate( "Ini/" REGIONTEMPLATEFILE , m_bDecryption ) )
 		{
-			// 己傍
+			// 成功
 		}
 		else
 		{
-			// 角菩..
-			MD_SetErrorMessage( "府怜 袍敲复 颇老 佬扁 角菩~" );
+			// 失败..
+			MD_SetErrorMessage( "读取区域模板文件失败~" );
 		}		
 	}
 
@@ -1124,8 +1124,8 @@ BOOL MainWindow::LoadTemplates()
 
 	g_pEngine->OnRender();
 
-	// 付绊磊 (2005-05-31 坷饶 3:17:09) : 
-	// 咯扁辑 肺爹拳搁栏肺 官柴.
+	// Magoja (2005-05-31 下午 3:17:09) : 
+	// 从这里切换到加载画面。
 	if (g_pcsAgcmUILogin)
 		g_pcsAgcmUILogin->StartLoginProcess();
 
@@ -1280,7 +1280,7 @@ BOOL MainWindow::IsCompleteDShow( char* szName )
 	return TRUE;
 }
 
-// 檬扁拳 , 单捞鸥 荐笼 & 弊贰侨 单捞鸥 肺爹.	WindowUI 狼版快 Open蹬绰 矫痢, Full UI狼 版快 Setting蹬绰 矫痢.
+// 初始化、数据收集及图形数据加载。	WindowUI 时为 Open 的时刻， Full UI 时为 Setting 的时刻。
 BOOL MainWindow::OnInit()
 {
 	RwFrame		*pFrame = RwCameraGetFrame	( g_pEngine->m_pCamera	);
@@ -1345,7 +1345,7 @@ BOOL MainWindow::OnInit()
 	m_pIndex = new RwImVertexIndex[ 65535 ];
 
 	//m_cDShowMng.CreateDevice( (LPDIRECT3DDEVICE9)RwD3D9GetCurrentD3DDevice() );
-	//PlayDShow( s_szDShowName );		//捞固好促搁 弊成 Play 窍瘤 富绊 逞绢啊磊 ^^
+	//PlayDShow( s_szDShowName );		//如果已经看过，就不要播放，直接跳过吧 ^^
 
 	return TRUE;
 }
@@ -1369,7 +1369,7 @@ void MainWindow::ToggleFullScreenTest()
 	/*
 	if( IsFullScreen() )
 	{
-		// 倒妨初扁
+		// 还原
 		ReturnScreenMode();
 	}
 	else
@@ -1450,12 +1450,12 @@ void MainWindow::EnableTheaterMode()
 
 	if( m_bEnableTheaterMode )
 	{
-		print_ui_console( "迷康 葛靛甫 啊悼钦聪促 ']'滚瓢栏肺 柯坷橇窍技夸" );
-		print_ui_console( "Shift + ']' 且版快 纳腐磐 钎矫窃!" );
+		print_ui_console( "拍摄模式已启动，请用 ']' 按钮开关" );
+		print_ui_console( "按 Shift + ']' 时显示角色！" );
 	}
 	else
 	{
-		print_ui_console( "迷康 葛靛 荤侩窍瘤 臼嚼聪促" );
+		print_ui_console( "不使用拍摄模式" );
 	}
 }
 
@@ -1463,32 +1463,32 @@ void	MainWindow::ToggleMainThreadSleep()
 {
 	if( g_pEngine->GetDebugFlag() & AgcEngine::SLEEP_MAIN_THREAD )
 	{
-		// 敲贰弊 掺扁..
+		// 关闭标志..
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() & ~( AgcEngine::SLEEP_MAIN_THREAD | AgcEngine::SLEEP_BACK_THREAD ) );
-		print_ui_console( "浇赋 葛靛甫 荤侩窍瘤 臼嚼聪促." );
+		print_ui_console( "不使用休眠模式。" );
 	}
 	else
 	{
-		// 敲贰弊 难扁..
+		// 开启标志..
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() & ~( AgcEngine::SLEEP_MAIN_THREAD | AgcEngine::SLEEP_BACK_THREAD ) );
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() | AgcEngine::SLEEP_MAIN_THREAD );
-		print_ui_console( "F5 滚瓢栏肺 皋牢胶饭靛啊 悼累窍瘤 臼霸邓聪促." );
+		print_ui_console( "按 F5 按钮后，主线程将停止运行。" );
 	}
 }
 void	MainWindow::ToggleBackThreadSleep()
 {
 	if( g_pEngine->GetDebugFlag() & AgcEngine::SLEEP_BACK_THREAD )
 	{
-		// 敲贰弊 掺扁..
+		// 关闭标志..
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() & ~( AgcEngine::SLEEP_MAIN_THREAD | AgcEngine::SLEEP_BACK_THREAD ) );
-		print_ui_console( "浇赋 葛靛甫 荤侩窍瘤 臼嚼聪促." );
+		print_ui_console( "不使用休眠模式。" );
 	}
 	else
 	{
-		// 敲贰弊 难扁..
+		// 开启标志..
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() & ~( AgcEngine::SLEEP_MAIN_THREAD | AgcEngine::SLEEP_BACK_THREAD ) );
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() | AgcEngine::SLEEP_BACK_THREAD );
-		print_ui_console( "F5 滚瓢栏肺 归胶饭靛啊 悼累窍瘤 臼霸邓聪促." );
+		print_ui_console( "按 F5 按钮后，后台线程将停止运行。" );
 	}
 }
 
@@ -1496,15 +1496,15 @@ void		MainWindow::AutoHunt()
 {
 	if( g_pEngine->GetDebugFlag() & AgcEngine::AUTO_HUNTING )
 	{
-		// 敲贰弊 掺扁..
+		// 关闭标志..
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() & ~AgcEngine::AUTO_HUNTING );
-		print_ui_console( "磊悼 荤成阑 辆丰钦聪促." );
+		print_ui_console( "结束自动狩猎。" );
 	}
 	else
 	{
-		// 敲贰弊 难扁..
+		// 开启标志..
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() | AgcEngine::AUTO_HUNTING );
-		print_ui_console( "磊悼荤成阑 矫累钦聪促." );
+		print_ui_console( "开始自动狩猎。" );
 	}
 }
 
@@ -1512,15 +1512,15 @@ void	MainWindow::ToggleCameraAngle()
 {
 	if( g_pEngine->GetDebugFlag() & AgcEngine::CAMERA_ANGLE_CHANGE )
 	{
-		// 敲贰弊 掺扁..
+		// 关闭标志..
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() & ~AgcEngine::CAMERA_ANGLE_CHANGE );
-		print_ui_console( "巨臂 函拳扁瓷阑 辆丰钦聪促." );
+		print_ui_console( "结束视角变化功能。" );
 	}
 	else
 	{
-		// 敲贰弊 难扁..
+		// 开启标志..
 		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() | AgcEngine::CAMERA_ANGLE_CHANGE );
-		print_ui_console( "Control + Wheel肺 墨皋扼 巨臂阑 函拳钦聪促." );
+		print_ui_console( "使用 Control + 滚轮改变相机视角。" );
 	}
 }
 
@@ -1540,20 +1540,20 @@ BOOL MainWindow::OnIdle			( UINT32 ulClockCount )
 
 	if( g_eMiniDumpType == MiniDumpWithFullMemory && g_pEngine->GetDebugFlag() & AgcEngine::OBJECT_LOADING_ERROR )
 	{
-		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() & ~AgcEngine::OBJECT_LOADING_ERROR );		// 皋矫瘤 冠胶甫 剁款促..
+		g_pEngine->SetDebugFlag( g_pEngine->GetDebugFlag() & ~AgcEngine::OBJECT_LOADING_ERROR );		// 弹出消息框..
 		AgcChatManager::OnAddSystemMessage( "Object Loading Failed!" );
 		g_pEngine->Lua_Flush_Queue();
 	}
 
 
-	// 钱 皋葛府 待橇俊辑父 皋葛府眉农窃.
+	// 仅在完整内存转储时检查内存。
 	if( g_eMiniDumpType == MiniDumpWithFullMemory )
 		VideoMemoryCheck();
 
 	return TRUE;	
 }
 
-void MainWindow::OnClose()	// 付公府 , 弊贰侨 单捞鸥 副府令. WindowUI 狼 版快 Close蹬绰 矫痢,  FullUI狼 版快 促弗 UI啊 Setting蹬扁 傈.
+void MainWindow::OnClose()	// 收尾、释放图形数据。 WindowUI 时为 Close 的时刻，  FullUI 时为其他 UI 被 Setting 之前。
 {
 	ShowCursor(TRUE);
 
@@ -1637,37 +1637,37 @@ BOOL MainWindow::OnKeyDown( RsKeyStatus *ks	)
 	case rsF7:
 		{
 #ifdef _AREA_GLOBAL_
-			// 绢靛刮葛碘捞 肺靛登绢 乐瘤 臼栏搁
+			// 如果管理员模块尚未加载
 			if( !g_pcsAgcmAdmin->GetDLLModuleHandle() )
 			{
-				// 绢靛刮DLL 阑 肺爹窍绊 檬扁拳
+				// 加载并初始化管理员 DLL
 				if( g_pcsAgcmAdmin->StartAdminClient() )
 				{
-					// 捞亥飘甫 绢靛刮DLL 芒栏肺档 焊郴临荐 乐档废 楷搬窍绊..
+					// 连接以便事件也能发送到管理员 DLL 窗口..
 					SetDialogMSGFuncClass( g_pcsAgcmAdmin->CBIsDialogMessage, g_pcsAgcmAdmin );
 
 					ADMIN_CB fnOpenDlg = g_pcsAgcmAdmin->GetDLLFunction( "ADMIN_Main_OnOpenDlg" );
 					if( fnOpenDlg )
 					{
-						// 绢靛刮 DLL 芒阑 楷促.
+						// 打开管理员 DLL 窗口。
 						fnOpenDlg( NULL, NULL, NULL );
 					}
 				}
 			}
 			else
 			{
-				// 捞亥飘甫 绢靛刮DLL 芒栏肺档 焊郴临荐 乐档废 楷搬窍绊..
+				// 连接以便事件也能发送到管理员 DLL 窗口..
 				SetDialogMSGFuncClass( g_pcsAgcmAdmin->CBIsDialogMessage, g_pcsAgcmAdmin );
 
 				ADMIN_CB fnOpenDlg = g_pcsAgcmAdmin->GetDLLFunction( "ADMIN_Main_OnOpenDlg" );
 				if( fnOpenDlg )
 				{
-					// 绢靛刮 DLL 芒阑 楷促.
+					// 打开管理员 DLL 窗口。
 					fnOpenDlg( NULL, NULL, NULL );
 				}
 			}
 #else
-			// 辑滚肺 绢靛刮client 剁况档 瞪瘤 菩哦 焊辰促.
+			// 向服务器发送数据包，确认是否可以打开管理员 client。
 			g_pcsAgcmAdmin->SendAdminClientRequest();			
 #endif
 		}
@@ -1911,16 +1911,16 @@ BOOL MainWindow::OnKeyUp( RsKeyStatus *ks	)
 	return TRUE;
 }
 
-void MainWindow::OnPreRender( RwRaster* raster )	// 岿靛 坊歹窍扁傈.
+void MainWindow::OnPreRender( RwRaster* raster )	// 渲染世界之前。
 {
 	Update();
 }
 
-void MainWindow::OnRender( RwRaster *raster	)		// 坊歹绰 咯扁辑;
+void MainWindow::OnRender( RwRaster *raster	)		// 在这里渲染;
 {
 	PROFILE("MainWindow::OnRender");
 
-	//DShow甫 弊妨霖促 ^^
+	//绘制 DShow ^^
 
 	if (!g_bRemove)
 		AgcmUIManager2::CB_POST_RENDER(NULL, g_pcsAgcmUIManager2, NULL);
@@ -2112,7 +2112,7 @@ void MainWindow::OnRender( RwRaster *raster	)		// 坊歹绰 咯扁辑;
 
 #endif //_DEBUG
 
-	// 扼捞歹喉 沥焊..
+	// Ridable 信息..
 	if( m_bShowRidableInfo )
 	{
 		if( g_pcsAgcmCharacter->GetSelfCharacter() )
@@ -2130,7 +2130,7 @@ void MainWindow::OnRender( RwRaster *raster	)		// 坊歹绰 咯扁辑;
 			g_pcsAgcmFont->FontDrawStart(0);
 
 			char	str[ 256 ];
-			sprintf( str, "(%d,%d) 冀磐 (%d,%d) 郴何谅钎 : Ridable %d", pWorldSector->GetArrayIndexX() , pWorldSector->GetArrayIndexZ(), nSegmentX , nSegmentZ , nObjectCount );
+			sprintf( str, "(%d,%d) 扇区 (%d,%d) 内部坐标 : Ridable %d", pWorldSector->GetArrayIndexX() , pWorldSector->GetArrayIndexZ(), nSegmentX , nSegmentZ , nObjectCount );
 
 			int nLine = 0;
 
@@ -2231,7 +2231,7 @@ void MainWindow::OnWindowRender()
 	}
 }
 
-void MainWindow::OnPostRender	( RwRaster *raster	)	// 坊歹绰 咯扁辑;
+void MainWindow::OnPostRender	( RwRaster *raster	)	// 在这里渲染;
 {
 	PROFILE("MainWindow::OnPostRender()");
 }
@@ -2259,7 +2259,7 @@ void MainWindow::DrawGeometryGrid()
 
 	RwRenderStateSet(rwRENDERSTATETEXTURERASTER, NULL  );
 
-	// 谅钎 掘绢晨..
+	// 获取坐标..
 	FLOAT	fStartX , fStartZ;
 	INT32	nIndexX , nIndexZ;
 	pSectorCurrent->D_GetSegment( pos.x , pos.z , &nIndexX , &nIndexZ );
@@ -2272,12 +2272,12 @@ void MainWindow::DrawGeometryGrid()
 
 	if( m_lShowHeightGrid )
 	{
-		// 弊府靛 免仿
+		// 输出网格
 		//static	RwIm3DVertex	s_pVertexBuffer[ ( GRID_DEPTH	+ 1 ) * ( GRID_DEPTH	+ 1 ) ]; 
 		//static	RwImVertexIndex	s_pVertexIndex[ ( GRID_DEPTH	) * ( GRID_DEPTH	) * 4 * 2 ];
 		static	INT32		s_nType = 1;
 
-		// 泅犁 瘤屈狼 Wire Frame 阑 弊妨淋.
+		// 绘制当前地形的 Wire Frame。
 		INT32	r,g,b,a;
 
 		switch( s_nType )
@@ -2349,7 +2349,7 @@ void MainWindow::DrawGeometryGrid()
 
 	//if( m_lShowRidableObjectAvailable )
 	//{
-		// 弊府靛 免仿
+		// 输出网格
 
 		/*
 		RwRenderStateSet(rwRENDERSTATETEXTURERASTER, NULL  );
@@ -2426,7 +2426,7 @@ void MainWindow::DrawGeometryGrid()
 				nCountRidable = pSector->GetIndex( ApWorldSector::AWS_RIDABLEOBJECT , nIndexX , nIndexZ , pArrayID , SECTOR_MAX_COLLISION_OBJECT_COUNT );
 				nCountBlocking = pSector->GetIndex( ApWorldSector::AWS_COLLISIONOBJECT , nIndexX , nIndexZ , pArrayID , SECTOR_MAX_COLLISION_OBJECT_COUNT );
 
-				// 付绊磊 (2005-03-31 坷傈 11:35:00) : 弊公均档 父练窍瘤 臼栏搁..
+				// Magoja (2005-03-31 上午 11:35:00) : 如果都不满足..
 				if(	( m_lShowGeometryBlocking && !pSegment->stTileInfo.GetGeometryBlocking()  ) 	&&
 					( m_lShowRidableObjectAvailable && nCountRidable == 0		) &&
 					( m_lShowObjectBlocking && nCountBlocking == 0 )
@@ -2435,13 +2435,13 @@ void MainWindow::DrawGeometryGrid()
 				fXOrigin	= fX;
 				fZOrigin	= fZ;
 
-				// 臭捞 沥府秦狄..
+				// 整理好高度..
 				pHeight[ 0 ]	=	AGCMMAP_THIS->HP_GetHeight( fX					, fZ				);
 				pHeight[ 2 ]	=	AGCMMAP_THIS->HP_GetHeight( fX + MAP_STEPSIZE	, fZ				);
 				pHeight[ 6 ]	=	AGCMMAP_THIS->HP_GetHeight( fX					, fZ + MAP_STEPSIZE	);
 				pHeight[ 8 ]	=	AGCMMAP_THIS->HP_GetHeight( fX + MAP_STEPSIZE	, fZ + MAP_STEPSIZE	);
 
-				// 坷宏璃飘 喉矾欧 钎矫..
+				// 显示对象阻挡..
 				if( m_lShowGeometryBlocking )
 				{
 					if( pSegment->stTileInfo.GetGeometryBlocking() )
@@ -2484,10 +2484,10 @@ void MainWindow::DrawGeometryGrid()
 
 
 					/*
-					 // 坷宏璃飘 喉矾欧 喊肺 镜老 绝栏聪鳖 钎矫 积帆矫糯.
+					 // 对象阻挡几乎用不到，所以省略显示。
 					if( pSegment->stTileInfo.objectblock )
 					{
-						// 咯盒狼 弊府靛 沥焊 裙垫.
+						// 获取额外的网格信息。
 						pHeight[ 1 ]	=	( pHeight[ 0 ] + pHeight[ 2 ] ) * 0.5f;
 						pHeight[ 3 ]	=	( pHeight[ 0 ] + pHeight[ 6 ] ) * 0.5f;
 						pHeight[ 4 ]	=	( pHeight[ 2 ] + pHeight[ 6 ] ) * 0.5f;
@@ -2644,7 +2644,7 @@ void MainWindow::DrawGeometryGrid()
 					*/
 
 				}
-				// 坷宏璃飘 喉矾欧 钎矫..
+				// 显示对象阻挡..
 				if( m_lShowGeometryBlocking )
 				{
 					if( pSegment->stTileInfo.GetSkyBlocking() )
@@ -2686,7 +2686,7 @@ void MainWindow::DrawGeometryGrid()
 					}
 				}
 
-				// 扼捞歹喉 肮荐钎矫..
+				// 显示 Ridable 数量..
 				if( m_lShowRidableObjectAvailable && nCountRidable )
 				{
 					fHeight = pHeight[ 0 ] + GEOMETRY_BLOCKING_OFFSET;
@@ -2725,7 +2725,7 @@ void MainWindow::DrawGeometryGrid()
 					nTriangeCount	+= 2;
 				}
 
-				// 扼捞歹喉 肮荐钎矫..
+				// 显示 Ridable 数量..
 				if( m_lShowObjectBlocking && nCountBlocking )
 				{
 					fHeight = pHeight[ 0 ] + GEOMETRY_BLOCKING_OFFSET;
@@ -2792,7 +2792,7 @@ void MainWindow::DrawGeometryGrid()
 			pcsCharacter;
 			pcsCharacter = g_pcsAgpmCharacter->GetCharSequence(&lIndex))
 		{
-			// 纳腐磐甸 倒搁辑 喉矾欧 沥焊 免仿.
+			// 遍历角色，输出阻挡信息。
 			pcsTemplate = pcsCharacter->m_pcsCharacterTemplate;
 
 			if( pcsTemplate->IsBlocking() )
@@ -2887,7 +2887,7 @@ void MainWindow::DrawGeometryGrid()
 				}
 				else
 				{
-					// 角赴歹 妮府怜..
+					// 圆柱体碰撞..
 
 					RwSphere stSphere;
 					stSphere.center.x = pcsCharacter->m_stPos.x;
@@ -2948,7 +2948,7 @@ void MainWindow::DrawGeometryGrid()
 			{
 				ApWorldSector::AuLineBlock * pLine = &( *iTer );
 
-				// 般摹唱.
+				// 是否重叠。
 				{
 					BOOL	bFound = FALSE;
 
@@ -3042,7 +3042,7 @@ void MainWindow::DrawGeometryGrid()
 void	__RenderAtomicOutLine( RpAtomic * pAtomic )
 {
 #ifdef _DEBUG
-	// 付绊磊 (2004-02-04 坷饶 12:15:13) : 酒配雇 弃府扒 免仿.
+	// Magoja (2004-02-04 下午 12:15:13) : 输出 Atomic 多边形。
 	if( !pAtomic )			return;
 
 	RpGeometry * pGeometry = RpAtomicGetGeometry( pAtomic );
@@ -3054,7 +3054,7 @@ void	__RenderAtomicOutLine( RpAtomic * pAtomic )
 	static RwIm3DVertex pLineList[ 65536 ];
 	static RwImVertexIndex pIndex[ 65536 ];
 
-	// 滚咆胶 墨乔.
+	// 复制顶点。
 	for( int i = 0 ; i < pGeometry->numVertices ; ++i )
 	{
         RwIm3DVertexSetPos( pLineList + i, pMorphTarget->verts[i].x, pMorphTarget->verts[i].y + 50.0f, pMorphTarget->verts[i].z );
@@ -3089,7 +3089,7 @@ void MainWindow::IntensiveCrash()
 {
 	MD_SetErrorMessage( "IntensiveCrash()" );
 
-	// 狼档利牢 面倒..
+	// 有意的碰撞..
 	int *pNull = NULL;
 	*pNull = 0; // Crash
 }
@@ -3105,19 +3105,19 @@ void	MainWindow::AutoHuntIdle()
 		INT32 nTargetCID = pSelfCharacter->m_alTargetCID[ 0 ];
 		AgpdCharacter * pTarget = g_pcsAgpmCharacter->GetCharacter( nTargetCID );
 
-		// 磊悼 荤成 Process 
+		// 自动狩猎 Process 
 
-		// 泅犁 郴啊 鸥百阑 棱绊 乐绰巴捞 乐栏搁 Random Skill 角青.
-		// 鸥百阑 棱绊 乐绰 巴捞 绝栏搁 辟贸俊 阁胶磐 八祸秦辑 倒柳.
-		// 辟贸俊 鸥百捞 绝绰 版快 概农肺 胶鸥飘 瘤痢栏肺 捞悼.
+		// 如果我当前锁定了目标，则执行 Random Skill。
+		// 如果没有锁定目标，则搜索附近的怪物并冲锋。
+		// 如果附近没有目标，则移动到宏的起始点。
 
 		if( nTargetCID && pTarget && !pTarget->IsDead() )
 		{
-			// 鸥百阑 棱绊 乐绰 版快..
-			// 流立 努腐窍绊 罚待 胶懦阑 角青茄促.
+			// 锁定了目标的情况..
+			// 直接点击并执行随机技能。
 			g_pcsAgcmTargeting->TargetCID( nTargetCID , TRUE );
 
-			// 胶懦阑 荤侩茄促.
+			// 使用技能。
 
 			for( int i = 0 ; i < 6 ; i ++ )
 			{
@@ -3126,9 +3126,9 @@ void	MainWindow::AutoHuntIdle()
 		}
 		else
 		{
-			// 鸥百捞 绝蠢版快 
-			// 纳腐磐 府胶飘福 倒搁辑 阁胶磐甫 榜扼辑
-			// 鸥百栏肺 棱绰促.
+			// 没有目标的情况 
+			// 遍历角色列表，挑选怪物，
+			// 并将其锁定为目标。
 			AgpdCharacter			*pcsCharacterNearest = NULL ;
 			FLOAT					fNearestDistance = 999999999999999.0f;
 
@@ -3139,21 +3139,21 @@ void	MainWindow::AutoHuntIdle()
 				pcsCharacter;
 				pcsCharacter = g_pcsAgpmCharacter->GetCharSequence(&lIndex))
 			{
-				// 唱牢瘤
+				// 是否是自己
 				if( pcsCharacter == pSelfCharacter ) continue;
 
-				// 阁胶磐牢瘤 犬牢
+				// 确认是否是怪物
 				if( !g_pcsAgpmCharacter->IsMonster( pcsCharacter ) ) continue;
 
-				// 混酒乐绰瘤
+				// 是否存活
 
 				if( pcsCharacter->IsDead() ) continue;
 
-				// 芭府 犬牢
+				// 确认距离
 				FLOAT	fDistance;
 				fDistance = AUPOS_DISTANCE_XZ( pSelfCharacter->m_stPos , pcsCharacter->m_stPos );
 
-				// 15固磐 救率俊 巴父 八荤..
+				// 只检查 15 米以内的..
 				if( bFirst || ( fDistance < 1500.0f && fDistance < fNearestDistance )  )
 				{
 					bFirst = false;
@@ -3164,7 +3164,7 @@ void	MainWindow::AutoHuntIdle()
 
 			if( pcsCharacterNearest )
 			{
-				// 捞仇阑 菩扼..
+				// 攻击这个家伙..
 				g_pcsAgcmTargeting->TargetCID( pcsCharacterNearest->m_lID , TRUE );
 			}
 		}
@@ -3188,32 +3188,32 @@ BOOL	MainWindow::CBAdminClientLogin(PVOID pData, PVOID pClass, PVOID pCustData)
 	MainWindow* pThis = static_cast<MainWindow*>(pClass);
 	AgpdCharacter* pcsCharacter = static_cast<AgpdCharacter*>(pCustData);
 
-	// 绢靛刮葛碘捞 肺靛登绢 乐瘤 臼栏搁
+	// 如果管理员模块尚未加载
 	if( !g_pcsAgcmAdmin->GetDLLModuleHandle() )
 	{
-		// 绢靛刮DLL 阑 肺爹窍绊 檬扁拳
+		// 加载并初始化管理员 DLL
 		if( g_pcsAgcmAdmin->StartAdminClient() )
 		{
-			// 捞亥飘甫 绢靛刮DLL 芒栏肺档 焊郴临荐 乐档废 楷搬窍绊..
+			// 连接以便事件也能发送到管理员 DLL 窗口..
 			pThis->SetDialogMSGFuncClass( g_pcsAgcmAdmin->CBIsDialogMessage, g_pcsAgcmAdmin );
 
 			ADMIN_CB fnOpenDlg = g_pcsAgcmAdmin->GetDLLFunction( "ADMIN_Main_OnOpenDlg" );
 			if( fnOpenDlg )
 			{
-				// 绢靛刮 DLL 芒阑 楷促.
+				// 打开管理员 DLL 窗口。
 				fnOpenDlg( NULL, NULL, NULL );
 			}
 		}
 	}
 	else
 	{
-		// 捞亥飘甫 绢靛刮DLL 芒栏肺档 焊郴临荐 乐档废 楷搬窍绊..
+		// 连接以便事件也能发送到管理员 DLL 窗口..
 		pThis->SetDialogMSGFuncClass( g_pcsAgcmAdmin->CBIsDialogMessage, g_pcsAgcmAdmin );
 
 		ADMIN_CB fnOpenDlg = g_pcsAgcmAdmin->GetDLLFunction( "ADMIN_Main_OnOpenDlg" );
 		if( fnOpenDlg )
 		{
-			// 绢靛刮 DLL 芒阑 楷促.
+			// 打开管理员 DLL 窗口。
 			fnOpenDlg( NULL, NULL, NULL );
 		}
 	}

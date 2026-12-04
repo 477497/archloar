@@ -75,14 +75,14 @@ public:
 	MainWindow( MyEngine& cMyEngine );
 	virtual ~MainWindow();
 
-	BOOL	OnInit();	// 檬扁拳 , 单捞鸥 荐笼 & 弊贰侨 单捞鸥 肺爹.	WindowUI 狼版快 Open蹬绰 矫痢, Full UI狼 版快 Setting蹬绰 矫痢.
-	void	OnClose();	// 付公府 , 弊贰侨 单捞鸥 副府令. WindowUI 狼 版快 Close蹬绰 矫痢,  FullUI狼 版快 促弗 UI啊 Setting蹬扁 傈.
+	BOOL	OnInit();	// 初始化、数据收集及图形数据加载。	WindowUI 时为 Open 的时刻， Full UI 时为 Setting 的时刻。
+	void	OnClose();	// 收尾、释放图形数据。 WindowUI 时为 Close 的时刻，  FullUI 时为其他 UI 被 Setting 之前。
 
 	BOOL	OnIdle( UINT32 ulClockCount );
 
-	void	OnPreRender( RwRaster* raster	);	// 岿靛 坊歹窍扁傈.
-	void	OnRender( RwRaster* raster	);	// 坊歹绰 咯扁辑;
-	void	OnPostRender( RwRaster* raster	);	// 坊歹绰 咯扁辑;
+	void	OnPreRender( RwRaster* raster	);	// 渲染世界之前。
+	void	OnRender( RwRaster* raster	);	// 在这里渲染;
+	void	OnPostRender( RwRaster* raster	);	// 在这里渲染;
 	void	OnWindowRender();
 	
 	BOOL	OnKeyDown( RsKeyStatus *ks	);
@@ -110,7 +110,7 @@ public:
 	void	ReportApMemory();
 
 	void	VideoMemoryCheck();
-	void	DrawGeometryGrid();		// 瘤屈 弊府靛 免仿侩. 叼滚弊 傈侩.
+	void	DrawGeometryGrid();		// 输出地形网格用. 仅用于调试.
 
 	static	BOOL CBObjectLoadError(PVOID pData, PVOID pClass, PVOID pCustData);
 
