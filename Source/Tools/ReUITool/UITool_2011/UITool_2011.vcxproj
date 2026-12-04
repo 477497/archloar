@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{45732548-6162-4459-ADDA-1A736CF92591}</ProjectGuid>
+    <RootNamespace>UITool_2011</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <ProjectName>UITool_2011</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include=".\AddStringDlg.cpp" />
+    <ClCompile Include=".\BufferDC.cpp" />
+    <ClCompile Include=".\ColorStatic.cpp" />
+    <ClCompile Include=".\ControlMenuDlg.cpp" />
+    <ClCompile Include=".\ControlMenuView.cpp" />
+    <ClCompile Include=".\DerivedPropertyGridFontProperty.cpp" />
+    <ClCompile Include=".\FileSearch.cpp" />
+    <ClCompile Include=".\FileView.cpp" />
+    <ClCompile Include=".\MainFrm.cpp" />
+    <ClCompile Include=".\MessageEditDlg.cpp" />
+    <ClCompile Include=".\MFCButtonProperty.cpp" />
+    <ClCompile Include=".\MFCComboBoxProperty.cpp" />
+    <ClCompile Include=".\MyButton.cpp" />
+    <ClCompile Include=".\MyComboBox.cpp" />
+    <ClCompile Include=".\MyEdit.cpp" />
+    <ClCompile Include=".\MyListBox.cpp" />
+    <ClCompile Include=".\MyStatic.cpp" />
+    <ClCompile Include=".\ObjectBorder.cpp" />
+    <ClCompile Include=".\PropertiesWnd.cpp" />
+    <ClCompile Include=".\StateEditDlg.cpp" />
+    <ClCompile Include=".\stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include=".\UITool_2011.cpp" />
+    <ClCompile Include=".\UITool_2011Doc.cpp" />
+    <ClCompile Include=".\UITool_2011View.cpp" />
+    <ClCompile Include=".\UIToolBaseObject.cpp" />
+    <ClCompile Include=".\UIToolButton.cpp" />
+    <ClCompile Include=".\UIToolComboBox.cpp" />
+    <ClCompile Include=".\UIToolEdit.cpp" />
+    <ClCompile Include=".\UIToolListBox.cpp" />
+    <ClCompile Include=".\UIToolStatic.cpp" />
+    <ClCompile Include=".\UIToolUI.cpp" />
+    <ClCompile Include=".\Utility.cpp" />
+    <ClCompile Include=".\ViewTree.cpp" />
+    <ClInclude Include=".\AddStringDlg.h" />
+    <ClInclude Include=".\BufferDC.h" />
+    <ClInclude Include=".\ColorStatic.h" />
+    <ClInclude Include=".\ControlMenuDlg.h" />
+    <ClInclude Include=".\ControlMenuView.h" />
+    <ClInclude Include=".\DerivedPropertyGridFontProperty.h" />
+    <ClInclude Include=".\FileSearch.h" />
+    <ClInclude Include=".\FileView.h" />
+    <ClInclude Include=".\MainFrm.h" />
+    <ClInclude Include=".\MessageEditDlg.h" />
+    <ClInclude Include=".\MFCButtonProperty.h" />
+    <ClInclude Include=".\MFCComboBoxProperty.h" />
+    <ClInclude Include=".\MyButton.h" />
+    <ClInclude Include=".\MyComboBox.h" />
+    <ClInclude Include=".\MyEdit.h" />
+    <ClInclude Include=".\MyListBox.h" />
+    <ClInclude Include=".\MyStatic.h" />
+    <ClInclude Include=".\ObjectBorder.h" />
+    <ClInclude Include=".\PropertiesWnd.h" />
+    <ClInclude Include=".\Resource.h" />
+    <None Include=".\resource.hm" />
+    <ClInclude Include=".\StateEditDlg.h" />
+    <ClInclude Include=".\stdafx.h" />
+    <ClInclude Include=".\targetver.h" />
+    <ClInclude Include=".\UITool_2011.h" />
+    <ClInclude Include=".\UITool_2011Doc.h" />
+    <ClInclude Include=".\UITool_2011View.h" />
+    <ClInclude Include=".\UIToolBaseObject.h" />
+    <ClInclude Include=".\UIToolButton.h" />
+    <ClInclude Include=".\UIToolComboBox.h" />
+    <ClInclude Include=".\UIToolEdit.h" />
+    <ClInclude Include=".\UIToolListBox.h" />
+    <ClInclude Include=".\UIToolStatic.h" />
+    <ClInclude Include=".\UIToolUI.h" />
+    <ClInclude Include=".\Utility.h" />
+    <ClInclude Include=".\ViewTree.h" />
+    <None Include=".\res\bmp00001.bmp" />
+    <None Include=".\res\class_view.ico" />
+    <None Include=".\res\class_view_hc.ico" />
+    <None Include=".\res\classview.bmp" />
+    <None Include=".\res\classview_hc.bmp" />
+    <None Include=".\res\explorer.bmp" />
+    <None Include=".\res\explorer_hc.bmp" />
+    <None Include=".\res\file_view.ico" />
+    <None Include=".\res\file_view_hc.ico" />
+    <None Include=".\res\fileview.bmp" />
+    <None Include=".\res\fileview_hc.bmp" />
+    <None Include=".\res\menuimages.bmp" />
+    <None Include=".\res\menuimages_hc.bmp" />
+    <None Include=".\res\properties.bmp" />
+    <None Include=".\res\properties_hc.bmp" />
+    <None Include=".\res\properties_wnd.ico" />
+    <None Include=".\res\properties_wnd_hc.ico" />
+    <None Include=".\res\sort.bmp" />
+    <None Include=".\res\sort_hc.bmp" />
+    <None Include=".\res\Toolbar.bmp" />
+    <None Include=".\res\Toolbar256.bmp" />
+    <None Include=".\res\UITool_2011.ico" />
+    <ResourceCompile Include=".\UITool_2011.rc" />
+    <None Include=".\res\UITool_2011.rc2" />
+    <None Include=".\res\UITool_2011Doc.ico" />
+    <None Include=".\UserImages.bmp" />
+    <None Include=".\ReadMe.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

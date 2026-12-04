@@ -1,0 +1,1849 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AgpmAI2">
+      <UniqueIdentifier>{27EF0DBE-2C8A-59E0-88A4-83F5576A40B4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAI2\소스 파일">
+      <UniqueIdentifier>{BC468332-2702-5E9E-9EAD-F7F81E3A182F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAI2\헤더 파일">
+      <UniqueIdentifier>{88CC8FF3-AFC6-5299-88F5-A78198380BD6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAdmin">
+      <UniqueIdentifier>{CEC98D38-97F4-580D-A431-FF01C0F03FCF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAdmin\소스 파일">
+      <UniqueIdentifier>{977A9FF9-42E7-5978-85BC-F9AB50BC19DE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAdmin\헤더 파일">
+      <UniqueIdentifier>{444E40F0-D532-5A21-BABB-3A9181268253}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmArchlord">
+      <UniqueIdentifier>{627F32C8-F73B-5AC6-A03F-0C0B5B00D32A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmArchlord\소스 파일">
+      <UniqueIdentifier>{E56D6209-3F1A-5C37-B680-EC48E2EB704F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmArchlord\헤더 파일">
+      <UniqueIdentifier>{3D4F03BB-4E09-5852-AE2E-8CC4D4F55B16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAreaChatting">
+      <UniqueIdentifier>{35AD7952-AE2C-519C-B7E8-3746CC8AAB46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAreaChatting\소스 파일">
+      <UniqueIdentifier>{1AE64BDC-25CC-5D9C-B556-8729D6372163}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAreaChatting\헤더 파일">
+      <UniqueIdentifier>{19E8D22D-4ABF-54DB-93C9-88A16BA17730}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAuction">
+      <UniqueIdentifier>{9DFFC23C-164B-5DC2-B089-B22FBD8E34FA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAuctionCategory">
+      <UniqueIdentifier>{0C2B778C-D237-506E-A8C1-91AB0DD93576}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAuctionCategory\소스 파일">
+      <UniqueIdentifier>{0DBB22E8-15BC-594D-9AA2-94CAE353E47B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAuctionCategory\헤더 파일">
+      <UniqueIdentifier>{D42BA9EF-B15B-5F54-9196-E3C88A28E528}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAuction\소스 파일">
+      <UniqueIdentifier>{F0AAD1E9-C209-5E17-8C14-6671D2DDF841}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmAuction\헤더 파일">
+      <UniqueIdentifier>{12AF7A49-8B4B-546A-BF73-AFCFE3A0547A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmBattleGround">
+      <UniqueIdentifier>{D153BB7F-B6B6-5021-9C06-7F352F7CD9B8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmBillInfo">
+      <UniqueIdentifier>{D77E4B40-E600-5352-AF03-96B912168096}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmBillInfo\소스 파일">
+      <UniqueIdentifier>{74BDCAD6-03CA-5548-A159-8FDE1997C32E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmBillInfo\헤더 파일">
+      <UniqueIdentifier>{87159195-3DEC-5C07-939D-9963FE5DBD34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmBuddy">
+      <UniqueIdentifier>{3E0DA533-5AC5-58CD-A7A2-23F9034EAAE1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmBuddy\소스 파일">
+      <UniqueIdentifier>{C367DE78-F980-5EC8-9E23-8B8A39ADEC26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmBuddy\헤더 파일">
+      <UniqueIdentifier>{995D734A-097E-5578-8D8A-3165E7A2611E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCashMall">
+      <UniqueIdentifier>{2D47C852-F83C-5863-A6E2-B21767AA782B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCashMall\소스 파일">
+      <UniqueIdentifier>{FA6E9597-C5F2-57A3-86BA-4327D0EFB068}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCashMall\헤더 파일">
+      <UniqueIdentifier>{EE7C030A-59DE-5AAD-B679-837E6FE6C140}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCasper">
+      <UniqueIdentifier>{973606C0-6C32-5A29-944D-5EB495E17727}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCasper\소스 파일">
+      <UniqueIdentifier>{B1457593-8844-572A-B1B8-507CD06A72E6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCasper\헤더 파일">
+      <UniqueIdentifier>{8DBB56B0-0D16-5B51-84B1-03DFF944746A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCastle">
+      <UniqueIdentifier>{BD220278-F07C-5EEC-A0C8-51CCFD5DC25A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCastle\소스 파일">
+      <UniqueIdentifier>{31ACA11C-06EF-5916-B217-C31BB475D5C2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCastle\헤더 파일">
+      <UniqueIdentifier>{B764FAA9-7ACF-59C2-94C7-988167CE5761}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmChannel">
+      <UniqueIdentifier>{2B718C3D-66B4-5556-92C2-20428ED536C4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmChannel\소스 파일">
+      <UniqueIdentifier>{AF02A61B-FD15-53A3-A709-BB4B2C25DF76}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmChannel\헤더 파일">
+      <UniqueIdentifier>{03EA556A-FBA8-5A2D-AC65-CCDA890AD737}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCharacter">
+      <UniqueIdentifier>{CC38D18D-C8B7-5F63-A62F-43F56390F78A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCharacter\소스 파일">
+      <UniqueIdentifier>{28B1B925-EABB-574A-BF73-B12B08D1D665}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCharacter\헤더 파일">
+      <UniqueIdentifier>{A36B7A52-88F5-5A69-8B0C-36B580E9A79B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmChatting">
+      <UniqueIdentifier>{4D934CBC-39FF-5E0E-9D5D-1A9F7D4A780E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmChatting\소스 파일">
+      <UniqueIdentifier>{C929015D-7519-58E1-B42B-95D8C411CD0F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmChatting\헤더 파일">
+      <UniqueIdentifier>{AB280503-3B94-524C-AEAC-6A4ACD4D18A9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCombat">
+      <UniqueIdentifier>{4107E9F7-5895-5007-8774-9D46FC24593C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCombat\소스 파일">
+      <UniqueIdentifier>{B5246B35-93FC-5208-8E13-DE25BC709B16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmCombat\헤더 파일">
+      <UniqueIdentifier>{8E6ADFD5-C7D7-597E-A37C-E37CA3D6C336}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmConfig">
+      <UniqueIdentifier>{01CA5111-740A-519A-935A-C2B8B142B521}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmConfig\소스 파일">
+      <UniqueIdentifier>{DF50A821-C6B4-50EA-8E43-E0D5B4851BD6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmConfig\헤더 파일">
+      <UniqueIdentifier>{FF8B86D3-1CA4-57BE-BA61-5A26804EED32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmDropItem">
+      <UniqueIdentifier>{7DDE34D0-CC7D-5A3A-8BB1-2CB3745DE581}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmDropItem2">
+      <UniqueIdentifier>{968F306A-7882-5F33-A504-916893F4A2F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmDropItem2\소스 파일">
+      <UniqueIdentifier>{D422A165-51D3-5043-B189-14322162837D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmDropItem2\헤더 파일">
+      <UniqueIdentifier>{D49525BB-42DC-5620-9769-62671F748787}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmDropItem\소스 파일">
+      <UniqueIdentifier>{5955F99C-BDBE-52DB-B650-DD9A1B8A68EC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmDropItem\헤더 파일">
+      <UniqueIdentifier>{3CFDA5F3-9B37-52BC-8CBB-81368024E6FE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEpicZone">
+      <UniqueIdentifier>{46AD1B5F-65F1-55E3-81DD-515DBB5860F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEpicZone\소스 파일">
+      <UniqueIdentifier>{85DA6A68-8CA2-5E12-94C9-1F837A3263BD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEpicZone\헤더 파일">
+      <UniqueIdentifier>{9F884E0A-257A-5E14-BDD2-5D6736706544}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventBank">
+      <UniqueIdentifier>{A9099F8F-A239-50F8-BDAF-2B5216DA6DD7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventBank\소스 파일">
+      <UniqueIdentifier>{8511547F-F29B-5C50-AE8A-6277725CE4D1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventBank\헤더 파일">
+      <UniqueIdentifier>{F9ED052E-9279-5536-A3D8-E55BD397D73B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventBinding">
+      <UniqueIdentifier>{EC6121A2-AD5E-5FDF-A29D-3BC8C658C0A6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventBinding\소스 파일">
+      <UniqueIdentifier>{7E22C552-F72A-5CA1-970F-7164CCE9FD22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventBinding\헤더 파일">
+      <UniqueIdentifier>{B17F7989-238B-59B8-8B68-FC495D571257}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventCharCustomize">
+      <UniqueIdentifier>{756DD289-3838-5E6E-9A97-F856A31D5EFD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventCharCustomize\소스 파일">
+      <UniqueIdentifier>{BA8E6BBD-49CF-5DFF-A4AB-C7FAC8087F95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventCharCustomize\헤더 파일">
+      <UniqueIdentifier>{C4EC20AF-33CE-5E41-9D74-BA3A2C59C966}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventFactors">
+      <UniqueIdentifier>{ABA1F6D6-01BF-51E8-AA3C-0047E1680426}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventFactors\소스 파일">
+      <UniqueIdentifier>{FBF7A2CA-604B-524A-A7C8-9B3741EDA402}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventFactors\헤더 파일">
+      <UniqueIdentifier>{3FF3C17F-E16E-5BF6-99BC-502FC739F1C6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventGacha">
+      <UniqueIdentifier>{3B96EDAF-FC8D-5B4E-9220-6C0694713D48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventGuide">
+      <UniqueIdentifier>{13EDB7BB-65DF-5AC1-9C76-7D4369057893}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventGuild">
+      <UniqueIdentifier>{5A2EE2BB-05F4-5BC9-A495-0BE84961CD9B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventGuild\소스 파일">
+      <UniqueIdentifier>{29769A61-42B6-5488-8D3A-02FF2740F9BB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventGuild\헤더 파일">
+      <UniqueIdentifier>{465C09D5-BE6D-5E79-A55E-D39EA3C97574}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventItemConvert">
+      <UniqueIdentifier>{BE6B9AD0-2D69-5139-A421-00725DE45BB0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventItemConvert\소스 파일">
+      <UniqueIdentifier>{6B2A96F2-A6E8-5726-9CCF-1A7C352738CD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventItemConvert\헤더 파일">
+      <UniqueIdentifier>{34469834-AED7-598D-93D6-73EAD56E19E8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventItemRepair">
+      <UniqueIdentifier>{31CBDE48-06C0-56F4-A763-7FA485846FC7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventItemRepair\소스 파일">
+      <UniqueIdentifier>{5931F8D5-755B-5502-A7DE-2837D5FE2062}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventItemRepair\헤더 파일">
+      <UniqueIdentifier>{4337624C-00BA-5B83-B9D1-138053FB4B4C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventNPCDialog">
+      <UniqueIdentifier>{8A68B71C-73D3-5A40-A347-263BA547ED3F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventNPCDialog\소스 파일">
+      <UniqueIdentifier>{FD0A7DAA-0F64-5351-8B51-84515B789608}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventNPCDialog\헤더 파일">
+      <UniqueIdentifier>{D33F265D-402C-5039-A2DB-7A9108725971}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventNPCTrade">
+      <UniqueIdentifier>{9DDFDDA1-5DB1-54D0-B840-430DE09A6A29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventNPCTrade\소스 파일">
+      <UniqueIdentifier>{F9E9EE10-E65D-509F-B71E-99AE7C56B8FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventNPCTrade\헤더 파일">
+      <UniqueIdentifier>{96E8418D-19EE-5522-86DA-2C99653EEB50}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventNature">
+      <UniqueIdentifier>{F42B802A-CA14-58AF-9221-F38CCBCC3D15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventNature\소스 파일">
+      <UniqueIdentifier>{2195D889-936A-52BF-9F8B-198B80ED3A3F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventNature\헤더 파일">
+      <UniqueIdentifier>{8F55B751-4874-53D6-8DF6-1CB3E772DB6E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventPointLight">
+      <UniqueIdentifier>{FE367EA4-FDAC-5CE8-9322-933BF59541FA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventProduct">
+      <UniqueIdentifier>{65F40D75-0E48-554F-8AF0-A8AEED001AEF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventProduct\소스 파일">
+      <UniqueIdentifier>{9111E71A-A249-5D47-A6A5-0A9DAE4678CE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventProduct\헤더 파일">
+      <UniqueIdentifier>{064E8A3A-7A96-5A33-AA8A-A9E6186246AF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventQuest">
+      <UniqueIdentifier>{28ABB390-F43D-5B20-85C4-7EDB9B7FEB62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventQuest\소스 파일">
+      <UniqueIdentifier>{BE5EE048-81F4-56C4-B444-68288953CC4D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventQuest\헤더 파일">
+      <UniqueIdentifier>{FFF0BFAC-E74B-5C15-AA95-9B7329B4E834}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventRefinery">
+      <UniqueIdentifier>{CE7C092D-187A-554C-B431-D79E8B1D18DF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventRefinery\소스 파일">
+      <UniqueIdentifier>{43C0B015-E285-5147-933F-243333EA40C1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventRefinery\헤더 파일">
+      <UniqueIdentifier>{B4567F69-31EC-5CBB-B20F-857BADBBD09A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventSiegeWarNPC">
+      <UniqueIdentifier>{800061B7-2621-50D5-BA02-8BDB29CEC81E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventSiegeWarNPC\소스 파일">
+      <UniqueIdentifier>{FA7A2108-314D-52F0-9D51-AA292A3FF717}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventSiegeWarNPC\헤더 파일">
+      <UniqueIdentifier>{DBAE5D58-C632-5091-BFFD-EB9612A9959B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventSkillMaster">
+      <UniqueIdentifier>{48CE1660-5844-597A-8E62-A06DF46E2640}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventSkillMaster\소스 파일">
+      <UniqueIdentifier>{909D9A70-8A01-5DF3-9C4E-D498F2B82826}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventSkillMaster\헤더 파일">
+      <UniqueIdentifier>{56E16966-53B1-558E-ABE5-D90C212105F2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventSpawn">
+      <UniqueIdentifier>{ECECC1D0-7FA6-57FB-A41B-0F23E3B4BD86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventSpawn\소스 파일">
+      <UniqueIdentifier>{4A203D4E-B4B2-5572-BF65-562A408AF19D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventSpawn\헤더 파일">
+      <UniqueIdentifier>{05F985F6-CD92-5642-86A9-931C825DA8AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventTeleport">
+      <UniqueIdentifier>{6203989C-9D79-5A61-8BA1-7383D7E09F2E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventTeleport\소스 파일">
+      <UniqueIdentifier>{80E302E2-ADFB-5F86-ADFE-FA168DA1D678}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmEventTeleport\헤더 파일">
+      <UniqueIdentifier>{6F0E2B58-751F-5C26-A4C0-B1DE5A03BF95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmFactors">
+      <UniqueIdentifier>{FD51B0FF-513D-566D-8B18-80C8A437EE8F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmFactors\소스 파일">
+      <UniqueIdentifier>{1FE26E52-9F6D-55A8-BFB7-023DAA4B1493}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmFactors\헤더 파일">
+      <UniqueIdentifier>{019C7E90-9764-5B4E-BAD2-2688DE71DD9C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGamble">
+      <UniqueIdentifier>{756CBA23-B70E-5915-81D5-CDA6B9031704}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGamble\소스 파일">
+      <UniqueIdentifier>{4E08F328-CF1F-5009-A4CB-B99F9EF901FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGamble\헤더 파일">
+      <UniqueIdentifier>{E70F23D8-AD7C-5699-9AA4-103CE6C2B3AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGrid">
+      <UniqueIdentifier>{4747FD25-6064-565D-A7FE-FA1E6F84DC81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGrid\소스 파일">
+      <UniqueIdentifier>{D5429B1F-4A5B-5FDE-806F-609BD6EAD33D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGrid\헤더 파일">
+      <UniqueIdentifier>{513F89D8-2C0F-5D06-9098-7A8558860936}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGuild">
+      <UniqueIdentifier>{352399DA-A070-5E73-930F-3FC64CC3C4B2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGuildWarehouse">
+      <UniqueIdentifier>{1F0652EB-1C57-56E4-9DE8-6DFC99D54C8C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGuildWarehouse\소스 파일">
+      <UniqueIdentifier>{CFACBBFA-8CCA-53EB-8C20-D4FEFCB30517}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGuildWarehouse\헤더 파일">
+      <UniqueIdentifier>{D1E807A7-3BB7-5383-A330-2F0E474126C0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGuild\소스 파일">
+      <UniqueIdentifier>{88F454A8-A2A3-579A-8C32-41935E8EB352}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmGuild\헤더 파일">
+      <UniqueIdentifier>{36316BF2-6316-529C-B6E6-89DFCF964DBE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmItem">
+      <UniqueIdentifier>{13670D30-D31A-5357-A607-2A19EAD27DD6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmItemConvert">
+      <UniqueIdentifier>{927AC088-2C5B-559B-BD1C-99B9C4560DEA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmItemConvert\소스 파일">
+      <UniqueIdentifier>{14925350-4C08-58A8-9DA2-6E7E94CCFAD2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmItemConvert\헤더 파일">
+      <UniqueIdentifier>{D5475CB4-6DBC-5804-97A1-DDDC68017711}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmItem\소스 파일">
+      <UniqueIdentifier>{F052734C-4770-5777-8C03-B9F5FE5DEC13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmItem\헤더 파일">
+      <UniqueIdentifier>{F049B96A-063F-5873-A9F4-8DE7292AEF8C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmLog">
+      <UniqueIdentifier>{0858C27C-7340-520E-876B-ECA14AE0557F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmLog\소스 파일">
+      <UniqueIdentifier>{F381DE24-03EA-500F-BF52-E80979BFCF17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmLog\헤더 파일">
+      <UniqueIdentifier>{0377AAFF-9A76-5283-B6C2-9837613B0CEC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmLogin">
+      <UniqueIdentifier>{3BABB138-8DEE-5DCD-A478-9D41B0893426}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmLogin\소스 파일">
+      <UniqueIdentifier>{D6A2D80A-BE5A-5780-97E4-2A12A40FFA0D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmLogin\헤더 파일">
+      <UniqueIdentifier>{DBE5E596-1291-5052-87AF-FE965FF27755}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmMailBox">
+      <UniqueIdentifier>{9CA91861-0AAD-5C20-9E61-B1D3FE06FEF1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmMailBox\소스 파일">
+      <UniqueIdentifier>{E51D6D6F-7130-552C-AFCE-2F74CA6E6A18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmMailBox\헤더 파일">
+      <UniqueIdentifier>{CF212BED-4600-5567-BCC6-DCEB5A5703A0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmMonsterPath">
+      <UniqueIdentifier>{5DD3B58E-5852-5ED1-A3D8-6294B90B96A7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmMonsterPath\소스 파일">
+      <UniqueIdentifier>{ABBC7052-4C31-516D-869E-080028CFC6DB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmMonsterPath\헤더 파일">
+      <UniqueIdentifier>{9316C235-4F1A-54EE-A8B1-D0B7F468D2C2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmNatureEffect">
+      <UniqueIdentifier>{B171768D-187F-5F37-8F99-174140C3A3B6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmOptimizedPacket2">
+      <UniqueIdentifier>{C36D01C5-FCEB-550E-BA3A-E1E281B41D0E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmOptimizedPacket2\소스 파일">
+      <UniqueIdentifier>{AA7C030C-39E6-545B-A909-80F819690184}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmOptimizedPacket2\헤더 파일">
+      <UniqueIdentifier>{575DA0BA-4A46-5A32-8FC9-2D85552E7DC7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmParty">
+      <UniqueIdentifier>{41AFF8AF-F8EB-5BCF-914C-DC8FE3FAEE8F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmParty\소스 파일">
+      <UniqueIdentifier>{1E52ADEB-1AE5-5C15-9779-49C8E2C305C0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmParty\헤더 파일">
+      <UniqueIdentifier>{3BD618C0-FA09-59C4-8A75-E29E4B9CDCEA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmPathFind">
+      <UniqueIdentifier>{2CD07F90-AB65-5922-8E96-F921C07187D2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmPathFind\소스 파일">
+      <UniqueIdentifier>{9CC15264-5701-5ECC-A96F-F5B30F581A18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmPathFind\헤더 파일">
+      <UniqueIdentifier>{05763398-FD52-5E96-9417-3D275D61DD04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmPathManager">
+      <UniqueIdentifier>{A74E9FF4-5CE2-589C-907D-2D92B472960C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmProduct">
+      <UniqueIdentifier>{D3226DA4-68E3-535A-A172-D4EBB76CD9C1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmProduct\소스 파일">
+      <UniqueIdentifier>{F5595831-4EA5-584D-97FD-AAB124145D62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmProduct\헤더 파일">
+      <UniqueIdentifier>{374995D8-1FB2-5C45-A8DD-7FD365139878}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmPvP">
+      <UniqueIdentifier>{DCE9E57F-A6FD-5E7A-847D-16D524B83DF7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmPvP\소스 파일">
+      <UniqueIdentifier>{3904FBFC-7814-547B-BC37-A5E65B9ECD16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmPvP\헤더 파일">
+      <UniqueIdentifier>{646C40FC-211D-53CB-8A64-234E84E682F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmQuest">
+      <UniqueIdentifier>{8D8070C5-C408-5D29-9E44-8D2F6054BB0F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmQuest\소스 파일">
+      <UniqueIdentifier>{E1F96DF3-FA5A-5DAC-A1B1-0F2FC1DF7D6D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmQuest\헤더 파일">
+      <UniqueIdentifier>{53D6702C-C32B-5B9C-A3E3-A884E85D76AC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRecruit">
+      <UniqueIdentifier>{3DA0A06F-6220-5DAD-80DF-858073C4A01E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRecruit\소스 파일">
+      <UniqueIdentifier>{8584628E-69C6-57B7-AA2C-03FBA730B09E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRecruit\헤더 파일">
+      <UniqueIdentifier>{0BFB90D0-3C01-5342-A32E-9258E93EEAE2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRefinery">
+      <UniqueIdentifier>{B6F13C4A-7ABA-51ED-9CD7-0A39708C47F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRefinery\소스 파일">
+      <UniqueIdentifier>{F2A90A5F-AAD6-5D32-9FAB-6AD590E69E8B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRefinery\헤더 파일">
+      <UniqueIdentifier>{A3CCB4B2-DCAF-5E3F-BD7E-721B02A870AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRemission">
+      <UniqueIdentifier>{4A563B80-2DEA-5248-B003-C22E508415D0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRemission\소스 파일">
+      <UniqueIdentifier>{373042B3-3714-55CA-A288-14B48E1B86D1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRemission\헤더 파일">
+      <UniqueIdentifier>{64400C80-1E30-51A6-B03F-8C4A2969209C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmResourceInfo">
+      <UniqueIdentifier>{8F85F503-B9DE-58D8-B6CC-46E2A533C259}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmResourceInfo\소스 파일">
+      <UniqueIdentifier>{6E2BBDA8-75D4-539B-A20D-2534D0209533}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmResourceInfo\헤더 파일">
+      <UniqueIdentifier>{0372B3D6-D575-53D3-B78D-C1D273BBCC4E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmReturnToLogin">
+      <UniqueIdentifier>{2A5432FF-B4F6-5255-A13C-7741D2145870}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmReturnToLogin\소스 파일">
+      <UniqueIdentifier>{E02D3FFD-35A7-5939-9692-DAC2F18C9487}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmReturnToLogin\헤더 파일">
+      <UniqueIdentifier>{AED68C0F-3DD4-5B6B-B250-269192BEF90F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRide">
+      <UniqueIdentifier>{94301731-3544-5C7C-BC68-7DFC07DE0773}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRide\소스 파일">
+      <UniqueIdentifier>{FFB9AE46-4A60-5EF4-878C-51223AAC8EB5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmRide\헤더 파일">
+      <UniqueIdentifier>{8F3A527B-DEFD-59D7-8175-AC58CA3F1DA3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmScript">
+      <UniqueIdentifier>{5B699468-0605-54D9-B6AA-9995D028CC57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmScript\소스 파일">
+      <UniqueIdentifier>{84B1C1A3-BD7F-5017-B663-551076A3F569}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmScript\헤더 파일">
+      <UniqueIdentifier>{8950B0C1-9B6A-573B-BBD2-9772ED5E4E82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSearch">
+      <UniqueIdentifier>{E13DB0D0-D57A-5B28-A54F-A03BE8C59A01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSearch\소스 파일">
+      <UniqueIdentifier>{03C1C7FB-336C-5DDE-8FB8-3D77A18D7995}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSearch\헤더 파일">
+      <UniqueIdentifier>{8A100B03-FB1A-53C8-B768-545FBD78B0F9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmShrine">
+      <UniqueIdentifier>{3E1772A8-1C14-5D61-A58E-797346DFF809}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmShrineBattle">
+      <UniqueIdentifier>{1FD17998-39C1-5EF7-A8E1-EF5FB363FD12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmShrine\소스 파일">
+      <UniqueIdentifier>{55F2CF56-8537-52E3-87A3-57E02A31F494}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmShrine\헤더 파일">
+      <UniqueIdentifier>{B40526C0-38DC-5DF3-A32E-A56D49F5A9B3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSiegeWar">
+      <UniqueIdentifier>{778FEC78-DB0F-5176-923E-5EB5AB507193}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSiegeWar\소스 파일">
+      <UniqueIdentifier>{E94C86FE-6CDA-58F8-AD11-BDB58BB299C8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSiegeWar\헤더 파일">
+      <UniqueIdentifier>{CD54EF57-FA67-58A3-A558-61AD756CAEB0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSkill">
+      <UniqueIdentifier>{FCE55CF7-7EDB-5083-BFBA-ADE936AA735C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSkill\소스 파일">
+      <UniqueIdentifier>{3DCFC26C-D324-5393-9D13-1206B448ECAC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSkill\헤더 파일">
+      <UniqueIdentifier>{B95A5356-086F-5BCF-A19D-1596F59540C0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmStartupEncryption">
+      <UniqueIdentifier>{66FAB672-ECCF-5796-8D40-061B4B168808}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmStartupEncryption\소스 파일">
+      <UniqueIdentifier>{E608AC72-7380-51ED-8EE4-2FDEF0F10346}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmStartupEncryption\헤더 파일">
+      <UniqueIdentifier>{CA575998-1EBA-54AB-8655-17D53C67E557}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSummons">
+      <UniqueIdentifier>{B25D39B2-0E39-5C1F-8A61-DCA56C4FBAB2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSummons\소스 파일">
+      <UniqueIdentifier>{4EFF6229-EB18-5C52-8888-45EE992F94E3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSummons\헤더 파일">
+      <UniqueIdentifier>{69934B25-E413-5456-9727-48FD3E876358}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSystemMessage">
+      <UniqueIdentifier>{81BC21E0-2321-5459-B1D7-836C7B6642A6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSystemMessage\소스 파일">
+      <UniqueIdentifier>{597A1D0E-679B-522F-A926-393442DBCE23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmSystemMessage\헤더 파일">
+      <UniqueIdentifier>{D228CCF6-8E84-5C90-9939-9759D1F5948E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmTax">
+      <UniqueIdentifier>{3B508699-1332-5C6E-9B5E-DEA14C1A5923}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmTax\소스 파일">
+      <UniqueIdentifier>{C00045E8-523C-5ED6-B0F5-57DAAE6CB1D4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmTax\헤더 파일">
+      <UniqueIdentifier>{C02636D3-FC6C-5158-8135-A4A70C71F019}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmTimer">
+      <UniqueIdentifier>{AFD05D1B-4BC5-5CEA-B8AE-1E54CBDB61EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmTimer\소스 파일">
+      <UniqueIdentifier>{519CAC00-35B4-5479-81E6-1FC7170E1930}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmTimer\헤더 파일">
+      <UniqueIdentifier>{F023D39C-6183-516C-87ED-D6034086A849}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmTransform">
+      <UniqueIdentifier>{73225487-A1AE-5A1B-A06C-9F785484B6CB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmUIStatus">
+      <UniqueIdentifier>{6D6721A7-4341-592E-9B4B-A4D32FED8F96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmUIStatus\소스 파일">
+      <UniqueIdentifier>{8C43FF6D-1E54-5E44-8C10-FD5B1FA37AE7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmUIStatus\헤더 파일">
+      <UniqueIdentifier>{B91B825E-3DBB-5310-BD68-D07E56861DC8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmUnion">
+      <UniqueIdentifier>{AC280039-8C86-57D8-9A2E-6606165AA65F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmUnion\소스 파일">
+      <UniqueIdentifier>{105022E7-2728-51E7-BDF8-6C79013AF53D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmUnion\헤더 파일">
+      <UniqueIdentifier>{19E59FF3-B5F5-5269-9327-08D3BB6257CB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmWantedCriminal">
+      <UniqueIdentifier>{B3267AF8-B11D-54CD-8819-786524264C4D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmWantedCriminal\소스 파일">
+      <UniqueIdentifier>{E8799345-6121-5AAC-A6AF-1884BBBB0CFE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmWantedCriminal\헤더 파일">
+      <UniqueIdentifier>{DD6A86F7-9423-569F-A7D6-2DE39360A11D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmWarInfo">
+      <UniqueIdentifier>{9692507E-10B8-56FF-80D4-1029A42E6D70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmWorld">
+      <UniqueIdentifier>{9966FFF7-5360-58E1-8ECA-9E23B9239203}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmWorld\소스 파일">
+      <UniqueIdentifier>{D831251B-3229-52C1-A6E1-1611AD2FA0AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgpmWorld\헤더 파일">
+      <UniqueIdentifier>{FB2AEC6A-6EAD-59A6-BD63-C8EEF885CDC8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmEventManager">
+      <UniqueIdentifier>{DE8FF8CA-50C3-51AD-8C52-77B434573C7F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmEventManager\소스 파일">
+      <UniqueIdentifier>{0092A267-279E-5C99-905F-A2D393881D37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmEventManager\헤더 파일">
+      <UniqueIdentifier>{A9E64B9C-4509-5557-B247-2F20B9E721FD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmFactors">
+      <UniqueIdentifier>{D49973FB-B903-5D02-942E-BB422E52C9CE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmFactors\소스 파일">
+      <UniqueIdentifier>{70DC4D27-A092-5693-BCA8-EDF2DB216673}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmFactors\헤더 파일">
+      <UniqueIdentifier>{26F7BD0C-019E-52DC-88B4-82E9FDE8FF11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmMap">
+      <UniqueIdentifier>{EF8B3B49-F5CF-57DE-A858-0FF7DB8A304B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmMap\MagPack">
+      <UniqueIdentifier>{07A78E34-9101-588D-B328-95EF2B5674D1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmMap\OTree">
+      <UniqueIdentifier>{3382EF42-6779-5D81-9E43-D50F38D84918}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmMap\소스 파일">
+      <UniqueIdentifier>{28466E86-9BD1-5285-8BDD-7E2759084EE6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmMap\헤더 파일">
+      <UniqueIdentifier>{FF9388E2-6B4E-504C-874C-62A84234917F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmObject">
+      <UniqueIdentifier>{724571BF-6720-591F-BE4D-3EEC9E4A2BC8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmObject\소스 파일">
+      <UniqueIdentifier>{2B052DF1-0C30-544A-A985-F8FC54D2414F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmObject\헤더 파일">
+      <UniqueIdentifier>{F028AFE5-5727-5F8A-AFA1-D761981403FD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmOcTree">
+      <UniqueIdentifier>{98C8B139-3F98-52C8-BA7F-B92FB7DBF037}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmOcTree\소스 파일">
+      <UniqueIdentifier>{DE8DB459-C4FF-5DE1-9DB2-A1D11135D7E4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmOcTree\헤더 파일">
+      <UniqueIdentifier>{1D6FB772-3331-5546-B9AB-99D960FF1C16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="agpmTitle">
+      <UniqueIdentifier>{4098A842-695E-5164-9E94-F5C297C59773}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="agpmTitle\header">
+      <UniqueIdentifier>{4108226E-3EE1-5136-BD3F-7924A5CA6437}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="agpmTitle\source">
+      <UniqueIdentifier>{0DADA2D9-CE14-57B6-B209-A59A2D4FC28B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Modules\APublic\AgpmAI2\AgpaAI2.cpp">
+      <Filter>AgpmAI2\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmAI2\AgpmAI2.cpp">
+      <Filter>AgpmAI2\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAI2\AgpaAI2.h">
+      <Filter>AgpmAI2\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAI2\AgpdAI2.h">
+      <Filter>AgpmAI2\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAI2\AgpmAI2.h">
+      <Filter>AgpmAI2\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmAdmin\AgpmAdmin.cpp">
+      <Filter>AgpmAdmin\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAdmin\AgpdAdmin.h">
+      <Filter>AgpmAdmin\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAdmin\AgpmAdmin.h">
+      <Filter>AgpmAdmin\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAdmin\AgppAdmin.h">
+      <Filter>AgpmAdmin\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmAreaChatting\AgpmAreaChatting.cpp">
+      <Filter>AgpmAreaChatting\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAreaChatting\AgpmAreaChatting.h">
+      <Filter>AgpmAreaChatting\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmAuction\AgpaAuction.cpp">
+      <Filter>AgpmAuction\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmAuction\AgpmAuction.cpp">
+      <Filter>AgpmAuction\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAuction\AgpaAuction.h">
+      <Filter>AgpmAuction\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAuction\AgpdAuction.h">
+      <Filter>AgpmAuction\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAuction\AgpmAuction.h">
+      <Filter>AgpmAuction\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmAuctionCategory\AgpmAuctionCategory.cpp">
+      <Filter>AgpmAuctionCategory\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmAuctionCategory\AgpmAuctionCategory.h">
+      <Filter>AgpmAuctionCategory\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmBillInfo\AgpmBillInfo.cpp">
+      <Filter>AgpmBillInfo\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmBillInfo\AgpdBillInfo.h">
+      <Filter>AgpmBillInfo\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmBillInfo\AgpmBillInfo.h">
+      <Filter>AgpmBillInfo\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmBuddy\AgpmBuddy.cpp">
+      <Filter>AgpmBuddy\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmBuddy\AgpdBuddy.h">
+      <Filter>AgpmBuddy\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmBuddy\AgpmBuddy.h">
+      <Filter>AgpmBuddy\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCashMall\AgpmCashMall.cpp">
+      <Filter>AgpmCashMall\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCashMall\AgpmCashMallPacket.cpp">
+      <Filter>AgpmCashMall\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCashMall\AgpmCashMallStream.cpp">
+      <Filter>AgpmCashMall\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCashMall\AgpdCashMall.h">
+      <Filter>AgpmCashMall\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCashMall\AgpmCashMall.h">
+      <Filter>AgpmCashMall\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCasper\AgpmCasper.cpp">
+      <Filter>AgpmCasper\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCasper\AgpmCasper.h">
+      <Filter>AgpmCasper\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCastle\AgpmCastle.cpp">
+      <Filter>AgpmCastle\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCastle\AgpmCastle.h">
+      <Filter>AgpmCastle\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmChannel\AgpaChannel.cpp">
+      <Filter>AgpmChannel\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmChannel\AgpmChannel.cpp">
+      <Filter>AgpmChannel\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmChannel\AgpaChannel.h">
+      <Filter>AgpmChannel\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmChannel\AgpdChannel.h">
+      <Filter>AgpmChannel\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmChannel\AgpmChannel.h">
+      <Filter>AgpmChannel\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpaCharacter.cpp">
+      <Filter>AgpmCharacter\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpaCharacterTemplate.cpp">
+      <Filter>AgpmCharacter\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacter.cpp">
+      <Filter>AgpmCharacter\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacterAction.cpp">
+      <Filter>AgpmCharacter\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacterMoney.cpp">
+      <Filter>AgpmCharacter\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacterStream.cpp">
+      <Filter>AgpmCharacter\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacterUpdate.cpp">
+      <Filter>AgpmCharacter\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpaCharacter.h">
+      <Filter>AgpmCharacter\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpaCharacterTemplate.h">
+      <Filter>AgpmCharacter\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpdCharacter.h">
+      <Filter>AgpmCharacter\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpdCharacterImportData.h">
+      <Filter>AgpmCharacter\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacter.h">
+      <Filter>AgpmCharacter\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgppCharacter.h">
+      <Filter>AgpmCharacter\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\ApAutoLockCharacter.h">
+      <Filter>AgpmCharacter\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmChatting\AgpmChatting.cpp">
+      <Filter>AgpmChatting\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmChatting\AgpdChatting.h">
+      <Filter>AgpmChatting\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmChatting\AgpmChatting.h">
+      <Filter>AgpmChatting\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmCombat\AgpmCombat.cpp">
+      <Filter>AgpmCombat\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmCombat\AgpmCombat.h">
+      <Filter>AgpmCombat\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmConfig\AgpmConfig.cpp">
+      <Filter>AgpmConfig\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmConfig\AgpmConfig.h">
+      <Filter>AgpmConfig\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmDropItem\AgpaDropItem.cpp">
+      <Filter>AgpmDropItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmDropItem\AgpmDropItem.cpp">
+      <Filter>AgpmDropItem\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem\AgpaDropItem.h">
+      <Filter>AgpmDropItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem\AgpdDropItem.h">
+      <Filter>AgpmDropItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem\AgpmDropItem.h">
+      <Filter>AgpmDropItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmDropItem2\AgpmDropItem2.cpp">
+      <Filter>AgpmDropItem2\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem2\AgpdDropItem2.h">
+      <Filter>AgpmDropItem2\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem2\AgpmDropItem2.h">
+      <Filter>AgpmDropItem2\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventBank\AgpmEventBank.cpp">
+      <Filter>AgpmEventBank\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventBank\AgpmEventBank.h">
+      <Filter>AgpmEventBank\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventBinding\AgpaEventBinding.cpp">
+      <Filter>AgpmEventBinding\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventBinding\AgpmEventBinding.cpp">
+      <Filter>AgpmEventBinding\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventBinding\AgpmEventBindingStream.cpp">
+      <Filter>AgpmEventBinding\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventBinding\AgpaEventBinding.h">
+      <Filter>AgpmEventBinding\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventBinding\AgpdEventBinding.h">
+      <Filter>AgpmEventBinding\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventBinding\AgpmEventBinding.h">
+      <Filter>AgpmEventBinding\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventCharCustomize\AgpmEventCharCustomize.cpp">
+      <Filter>AgpmEventCharCustomize\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventCharCustomize\AgpmEventCharCustomize.h">
+      <Filter>AgpmEventCharCustomize\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventFactors\AgpmEventFactors.cpp">
+      <Filter>AgpmEventFactors\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventFactors\AgpmEventFactors.h">
+      <Filter>AgpmEventFactors\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventGuild\AgpmEventGuild.cpp">
+      <Filter>AgpmEventGuild\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventGuild\AgpmEventGuild.h">
+      <Filter>AgpmEventGuild\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventItemConvert\AgpmEventItemConvert.cpp">
+      <Filter>AgpmEventItemConvert\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventItemConvert\AgpmEventItemConvert.h">
+      <Filter>AgpmEventItemConvert\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventItemRepair\AgpmEventItemRepair.cpp">
+      <Filter>AgpmEventItemRepair\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventItemRepair\AgpmEventItemRepair.h">
+      <Filter>AgpmEventItemRepair\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgpaEventNPCDialog.cpp">
+      <Filter>AgpmEventNPCDialog\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgpmEventNPCDialog.cpp">
+      <Filter>AgpmEventNPCDialog\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgpdEventNPCDialog.h">
+      <Filter>AgpmEventNPCDialog\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgpmEventNPCDialog.h">
+      <Filter>AgpmEventNPCDialog\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgppEventNPCDialog.h">
+      <Filter>AgpmEventNPCDialog\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNPCTrade\AgpaEventNPCTrade.cpp">
+      <Filter>AgpmEventNPCTrade\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNPCTrade\AgpmEventNPCTrade.cpp">
+      <Filter>AgpmEventNPCTrade\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCTrade\AgpdEventNPCTrade.h">
+      <Filter>AgpmEventNPCTrade\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCTrade\AgpmEventNPCTrade.h">
+      <Filter>AgpmEventNPCTrade\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNature\AgpmEventNature.cpp">
+      <Filter>AgpmEventNature\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNature\AgpdEventNature.h">
+      <Filter>AgpmEventNature\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNature\AgpmEventNature.h">
+      <Filter>AgpmEventNature\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventPointLight\AgpmEventPointLight.cpp">
+      <Filter>AgpmEventPointLight</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventPointLight\AgpmEventPointLight.h">
+      <Filter>AgpmEventPointLight</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventProduct\AgpmEventProduct.cpp">
+      <Filter>AgpmEventProduct\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventProduct\AgpmEventProduct.h">
+      <Filter>AgpmEventProduct\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventQuest\AgpmEventQuest.cpp">
+      <Filter>AgpmEventQuest\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventQuest\AgpmEventQuest.h">
+      <Filter>AgpmEventQuest\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventRefinery\AgpmEventRefinery.cpp">
+      <Filter>AgpmEventRefinery\헤더 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventRefinery\AgpmEventRefinery.h">
+      <Filter>AgpmEventRefinery\소스 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpmEventSkillMaster.cpp">
+      <Filter>AgpmEventSkillMaster\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpmEventSkillMasterStream.cpp">
+      <Filter>AgpmEventSkillMaster\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpdEventSkillMaster.h">
+      <Filter>AgpmEventSkillMaster\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpmEventSkillMaster.h">
+      <Filter>AgpmEventSkillMaster\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpmEventSkillMasterEvolution.h">
+      <Filter>AgpmEventSkillMaster\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSpawn\AgpaSpawnGroup.cpp">
+      <Filter>AgpmEventSpawn\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSpawn\AgpmEventSpawn.cpp">
+      <Filter>AgpmEventSpawn\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSpawn\AgpaSpawnGroup.h">
+      <Filter>AgpmEventSpawn\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSpawn\AgpdEventSpawn.h">
+      <Filter>AgpmEventSpawn\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSpawn\AgpmEventSpawn.h">
+      <Filter>AgpmEventSpawn\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventTeleport\AgpmEventTeleport.cpp">
+      <Filter>AgpmEventTeleport\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventTeleport\AgpmEventTeleportStream.cpp">
+      <Filter>AgpmEventTeleport\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventTeleport\AgpdEventTeleport.h">
+      <Filter>AgpmEventTeleport\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventTeleport\AgpmEventTeleport.h">
+      <Filter>AgpmEventTeleport\헤더 파일</Filter>
+    </ClInclude>
+    <None Include="..\..\Modules\APublic\AgpmFactors\AgpmFactors.ini">
+      <Filter>AgpmFactors</Filter>
+    </None>
+    <ClCompile Include="..\..\Modules\APublic\AgpmFactors\AgpmFactors.cpp">
+      <Filter>AgpmFactors\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmFactors\AgpdFactors.h">
+      <Filter>AgpmFactors\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmFactors\AgpmFactors.h">
+      <Filter>AgpmFactors\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmGrid\AgpmGrid.cpp">
+      <Filter>AgpmGrid\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGrid\AgpdGrid.h">
+      <Filter>AgpmGrid\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGrid\AgpmGrid.h">
+      <Filter>AgpmGrid\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmGuild\AgpaGuild.cpp">
+      <Filter>AgpmGuild\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmGuild\AgpdGuild.cpp">
+      <Filter>AgpmGuild\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmGuild\AgpmGuild.cpp">
+      <Filter>AgpmGuild\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuild\AgpaGuild.h">
+      <Filter>AgpmGuild\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuild\AgpdGuild.h">
+      <Filter>AgpmGuild\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuild\AgpmGuild.h">
+      <Filter>AgpmGuild\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuild\AgppGuild.h">
+      <Filter>AgpmGuild\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpaItem.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItem.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemBank.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemCashInventory.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemChargingInventory.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemClientGrid.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemEquip.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemField.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemGrid.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemInventory.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemQuest.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemSalesBox.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemStream.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemSubInventory.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemTradeGrid.cpp">
+      <Filter>AgpmItem\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpaItem.h">
+      <Filter>AgpmItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpdItem.h">
+      <Filter>AgpmItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpdItemImportData.h">
+      <Filter>AgpmItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpdItemOptionTemplate.h">
+      <Filter>AgpmItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpdItemTemplate.h">
+      <Filter>AgpmItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpmItem.h">
+      <Filter>AgpmItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgppItem.h">
+      <Filter>AgpmItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\ApdItem.h">
+      <Filter>AgpmItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\ApdItemTemplate.h">
+      <Filter>AgpmItem\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvert.cpp">
+      <Filter>AgpmItemConvert\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertPacket.cpp">
+      <Filter>AgpmItemConvert\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertPhysicalAttr.cpp">
+      <Filter>AgpmItemConvert\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertRune.cpp">
+      <Filter>AgpmItemConvert\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertSocket.cpp">
+      <Filter>AgpmItemConvert\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertSpiritStone.cpp">
+      <Filter>AgpmItemConvert\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertStream.cpp">
+      <Filter>AgpmItemConvert\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemEgo.cpp">
+      <Filter>AgpmItemConvert\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItemConvert\AgpdItemConvert.h">
+      <Filter>AgpmItemConvert\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvert.h">
+      <Filter>AgpmItemConvert\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertStream.h">
+      <Filter>AgpmItemConvert\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmLog\AgpmLog.cpp">
+      <Filter>AgpmLog\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmLog\AgpdLog.h">
+      <Filter>AgpmLog\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmLog\AgpmLog.h">
+      <Filter>AgpmLog\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmLogin\AgpmLogin.cpp">
+      <Filter>AgpmLogin\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmLogin\AgpmLogin.h">
+      <Filter>AgpmLogin\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmMailBox\AgpaMailBox.cpp">
+      <Filter>AgpmMailBox\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmMailBox\AgpmMailBox.cpp">
+      <Filter>AgpmMailBox\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmMailBox\AgpaMailBox.h">
+      <Filter>AgpmMailBox\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmMailBox\AgpdMailBox.h">
+      <Filter>AgpmMailBox\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmMailBox\AgpmMailBox.h">
+      <Filter>AgpmMailBox\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmOptimizedPacket2\AgpmOptimizedPacket2.cpp">
+      <Filter>AgpmOptimizedPacket2\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmOptimizedPacket2\AgpmOptimizedPacket2.h">
+      <Filter>AgpmOptimizedPacket2\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmParty\AgpaParty.cpp">
+      <Filter>AgpmParty\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmParty\AgpmParty.cpp">
+      <Filter>AgpmParty\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmParty\AgpaParty.h">
+      <Filter>AgpmParty\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmParty\AgpdParty.h">
+      <Filter>AgpmParty\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmParty\AgpmParty.h">
+      <Filter>AgpmParty\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmPathFind\AgpmPathFind.cpp">
+      <Filter>AgpmPathFind\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathFind\AgpdPathFind.h">
+      <Filter>AgpmPathFind\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathFind\AgpmPathFind.h">
+      <Filter>AgpmPathFind\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathFind\SpecializeListPathFind.h">
+      <Filter>AgpmPathFind\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmProduct\AgpaProduct.cpp">
+      <Filter>AgpmProduct\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmProduct\AgpmProduct.cpp">
+      <Filter>AgpmProduct\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmProduct\AgpmProductStream.cpp">
+      <Filter>AgpmProduct\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmProduct\AgpaProduct.h">
+      <Filter>AgpmProduct\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmProduct\AgpdProduct.h">
+      <Filter>AgpmProduct\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmProduct\AgpmProduct.h">
+      <Filter>AgpmProduct\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmPvP\AgpmPvP.cpp">
+      <Filter>AgpmPvP\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmPvP\AgpmPvPPacket.cpp">
+      <Filter>AgpmPvP\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmPvP\AgpmPvPStream.cpp">
+      <Filter>AgpmPvP\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPvP\AgpdPvP.h">
+      <Filter>AgpmPvP\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPvP\AgpmPvP.h">
+      <Filter>AgpmPvP\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpaQuestGroup.cpp">
+      <Filter>AgpmQuest\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpaQuestTemplate.cpp">
+      <Filter>AgpmQuest\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpdQuest.cpp">
+      <Filter>AgpmQuest\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpdQuestFlag.cpp">
+      <Filter>AgpmQuest\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpmQuest.cpp">
+      <Filter>AgpmQuest\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpmQuestPacket.cpp">
+      <Filter>AgpmQuest\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpmQuestStream.cpp">
+      <Filter>AgpmQuest\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpaQuestGroup.h">
+      <Filter>AgpmQuest\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpaQuestTemplate.h">
+      <Filter>AgpmQuest\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpdQuest.h">
+      <Filter>AgpmQuest\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpdQuestFlag.h">
+      <Filter>AgpmQuest\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpdQuestTemplate.h">
+      <Filter>AgpmQuest\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpmQuest.h">
+      <Filter>AgpmQuest\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpmQuestStringTable.h">
+      <Filter>AgpmQuest\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmRecruit\AgpmRecruit.cpp">
+      <Filter>AgpmRecruit\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmRecruit\AgpmRecruit.h">
+      <Filter>AgpmRecruit\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmRefinery\AgpaRefinery.h">
+      <Filter>AgpmRefinery\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmRefinery\AgpdRefinery.h">
+      <Filter>AgpmRefinery\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmRefinery\AgpmRefinery.h">
+      <Filter>AgpmRefinery\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmRefinery\AgpaRefinery.cpp">
+      <Filter>AgpmRefinery\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmRefinery\AgpmRefinery.cpp">
+      <Filter>AgpmRefinery\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmRemission\AgpmRemission.cpp">
+      <Filter>AgpmRemission\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmRemission\AgpmRemission.h">
+      <Filter>AgpmRemission\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmResourceInfo\AgpmResourceInfo.cpp">
+      <Filter>AgpmResourceInfo\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmResourceInfo\AgpmResourceInfo.h">
+      <Filter>AgpmResourceInfo\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmRide\AgpmRide.cpp">
+      <Filter>AgpmRide\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmRide\AgpmRide.h">
+      <Filter>AgpmRide\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmScript\AgpmScript.cpp">
+      <Filter>AgpmScript\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmScript\AgpmScript.h">
+      <Filter>AgpmScript\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrine\AgpaShrine.cpp">
+      <Filter>AgpmShrine\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrine\AgpaShrineTemplate.cpp">
+      <Filter>AgpmShrine\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrine\AgpmShrine.cpp">
+      <Filter>AgpmShrine\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrine\AgpaShrine.h">
+      <Filter>AgpmShrine\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrine\AgpaShrineTemplate.h">
+      <Filter>AgpmShrine\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrine\AgpdShrine.h">
+      <Filter>AgpmShrine\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrine\AgpmShrine.h">
+      <Filter>AgpmShrine\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSiegeWar\AgpmSiegeWar.cpp">
+      <Filter>AgpmSiegeWar\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSiegeWar\AgpmSiegeWarApplication.cpp">
+      <Filter>AgpmSiegeWar\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSiegeWar\AgpdSiegeWar.h">
+      <Filter>AgpmSiegeWar\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSiegeWar\AgpmSiegeWar.h">
+      <Filter>AgpmSiegeWar\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkill.cpp">
+      <Filter>AgpmSkill\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillProductTemplate.cpp">
+      <Filter>AgpmSkill\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillSpecializeTemplate.cpp">
+      <Filter>AgpmSkill\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillTemplate.cpp">
+      <Filter>AgpmSkill\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillTooltipTemplate.cpp">
+      <Filter>AgpmSkill\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpmSkill.cpp">
+      <Filter>AgpmSkill\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpmSkillMakePacket.cpp">
+      <Filter>AgpmSkill\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpmSkillMastery.cpp">
+      <Filter>AgpmSkill\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpmSkillStream.cpp">
+      <Filter>AgpmSkill\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkill.h">
+      <Filter>AgpmSkill\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillProductTemplate.h">
+      <Filter>AgpmSkill\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillSpecializeTemplate.h">
+      <Filter>AgpmSkill\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillTemplate.h">
+      <Filter>AgpmSkill\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillTooltipTemplate.h">
+      <Filter>AgpmSkill\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpdSkill.h">
+      <Filter>AgpmSkill\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpdSkillImportData.h">
+      <Filter>AgpmSkill\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpdSkillProduct.h">
+      <Filter>AgpmSkill\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpmSkill.h">
+      <Filter>AgpmSkill\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSummons\AgpmSummons.cpp">
+      <Filter>AgpmSummons\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSummons\AgpdSummons.h">
+      <Filter>AgpmSummons\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSummons\AgpmSummons.h">
+      <Filter>AgpmSummons\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSystemMessage\AgpmSystemMessage.cpp">
+      <Filter>AgpmSystemMessage\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSystemMessage\AgpdSystemMessage.h">
+      <Filter>AgpmSystemMessage\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSystemMessage\AgpmSystemMessage.h">
+      <Filter>AgpmSystemMessage\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmTimer\AgpmTimer.cpp">
+      <Filter>AgpmTimer\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTimer\AgpdTimer.h">
+      <Filter>AgpmTimer\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTimer\AgpmTimer.h">
+      <Filter>AgpmTimer\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmUIStatus\AgpmUIStatus.cpp">
+      <Filter>AgpmUIStatus\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmUIStatus\AgpdUIStatus.h">
+      <Filter>AgpmUIStatus\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmUIStatus\AgpmUIStatus.h">
+      <Filter>AgpmUIStatus\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmUnion\AgpmUnion.cpp">
+      <Filter>AgpmUnion\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmUnion\AgpmUnion.h">
+      <Filter>AgpmUnion\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmWorld\AgpmWorld.cpp">
+      <Filter>AgpmWorld\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmWorld\AgpmWorld.h">
+      <Filter>AgpmWorld\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApmFactors\ApmFactors.cpp">
+      <Filter>ApmFactors\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApmFactors\ApmFactors.h">
+      <Filter>ApmFactors\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\ApMapBlocking.cpp">
+      <Filter>ApmMap\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\ApmMap.cpp">
+      <Filter>ApmMap\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\ApWorldSector.cpp">
+      <Filter>ApmMap\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\ApMapBlocking.h">
+      <Filter>ApmMap\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\ApmMap.h">
+      <Filter>ApmMap\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\ApWorldSector.h">
+      <Filter>ApmMap\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\AuOTree.cpp">
+      <Filter>ApmMap\OTree</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\AuOTree.h">
+      <Filter>ApmMap\OTree</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\MagPackManager.cpp">
+      <Filter>ApmMap\MagPack</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\MagPackManager.h">
+      <Filter>ApmMap\MagPack</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\MagUnpackManager.cpp">
+      <Filter>ApmMap\MagPack</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\MagUnpackManager.h">
+      <Filter>ApmMap\MagPack</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApmObject\ApdObject.cpp">
+      <Filter>ApmObject\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApmObject\ApmObject.cpp">
+      <Filter>ApmObject\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApmObject\ApdObject.h">
+      <Filter>ApmObject\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApmObject\ApmObject.h">
+      <Filter>ApmObject\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApmOcTree\ApmOcTree.cpp">
+      <Filter>ApmOcTree\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApmOcTree\ApmOcTree.h">
+      <Filter>ApmOcTree\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmReturnToLogin\AgpmReturnToLogin.cpp">
+      <Filter>AgpmReturnToLogin\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmReturnToLogin\AgpmReturnToLogin.h">
+      <Filter>AgpmReturnToLogin\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmWantedCriminal\AgpmWantedCriminal.cpp">
+      <Filter>AgpmWantedCriminal\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmWantedCriminal\AgpdWantedCriminal.h">
+      <Filter>AgpmWantedCriminal\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmWantedCriminal\AgpmWantedCriminal.h">
+      <Filter>AgpmWantedCriminal\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmNatureEffect\AgpmNatureEffect.cpp">
+      <Filter>AgpmNatureEffect</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmNatureEffect\AgpmNatureEffect.h">
+      <Filter>AgpmNatureEffect</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmStartupEncryption\AgpmStartupEncryption.cpp">
+      <Filter>AgpmStartupEncryption\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmStartupEncryption\AgpmStartupEncryption.h">
+      <Filter>AgpmStartupEncryption\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSiegeWarNPC\AgpmEventSiegeWarNPC.cpp">
+      <Filter>AgpmEventSiegeWarNPC\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSiegeWarNPC\AgpmEventSiegeWarNPC.h">
+      <Filter>AgpmEventSiegeWarNPC\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSearch\AgpdSearch.h">
+      <Filter>AgpmSearch\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmSearch\AgpmSearch.h">
+      <Filter>AgpmSearch\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmSearch\AgpmSearch.cpp">
+      <Filter>AgpmSearch\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTax\AgpdTax.h">
+      <Filter>AgpmTax\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTax\AgpmTax.h">
+      <Filter>AgpmTax\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmTax\AgpmTax.cpp">
+      <Filter>AgpmTax\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuildWarehouse\AgpdGuildWarehouse.h">
+      <Filter>AgpmGuildWarehouse\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuildWarehouse\AgpmGuildWarehouse.h">
+      <Filter>AgpmGuildWarehouse\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmGuildWarehouse\AgpmGuildWarehouse.cpp">
+      <Filter>AgpmGuildWarehouse\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmArchlord\AgpmArchlord.h">
+      <Filter>AgpmArchlord\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmArchlord\AgpmArchlord.cpp">
+      <Filter>AgpmArchlord\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmGamble\AgpmGamble.cpp">
+      <Filter>AgpmGamble\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGamble\AgpdGamble.h">
+      <Filter>AgpmGamble\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmGamble\AgpmGamble.h">
+      <Filter>AgpmGamble\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventGacha\AgpdEventGacha.h">
+      <Filter>AgpmEventGacha</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventGacha\AgpmEventGacha.cpp">
+      <Filter>AgpmEventGacha</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventGacha\AgpmEventGacha.h">
+      <Filter>AgpmEventGacha</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmBattleGround\AgpmBattleGround.cpp">
+      <Filter>AgpmBattleGround</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmBattleGround\AgpmBattleGround.h">
+      <Filter>AgpmBattleGround</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmBattleGround\AgppBattleGround.h">
+      <Filter>AgpmBattleGround</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApmEventManager\ApaEvent.cpp">
+      <Filter>ApmEventManager\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApmEventManager\ApmEventCondition.cpp">
+      <Filter>ApmEventManager\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApmEventManager\ApmEventManager.cpp">
+      <Filter>ApmEventManager\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApmEventManager\ApaEvent.h">
+      <Filter>ApmEventManager\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApmEventManager\ApdEvent.h">
+      <Filter>ApmEventManager\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApmEventManager\ApmEventManager.h">
+      <Filter>ApmEventManager\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmTransform\AgpmTransform.cpp">
+      <Filter>AgpmTransform</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTransform\AgpmTransform.h">
+      <Filter>AgpmTransform</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEpicZone\AgpmEpicZone.cpp">
+      <Filter>AgpmEpicZone\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEpicZone\AgpmEpicZone.h">
+      <Filter>AgpmEpicZone\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmMonsterPath\AgpdMonsterPath.h">
+      <Filter>AgpmMonsterPath\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmMonsterPath\AgpmMonsterPath.h">
+      <Filter>AgpmMonsterPath\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmMonsterPath\AgpmMonsterPath.cpp">
+      <Filter>AgpmMonsterPath\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpaTitle.cpp">
+      <Filter>agpmTitle\source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpdTitle.cpp">
+      <Filter>agpmTitle\source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpdTitleQuest.cpp">
+      <Filter>agpmTitle\source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpmTitle.cpp">
+      <Filter>agpmTitle\source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpmTItleStream.cpp">
+      <Filter>agpmTitle\source</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpaTitle.h">
+      <Filter>agpmTitle\header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpdTitle.h">
+      <Filter>agpmTitle\header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpdTitleQuest.h">
+      <Filter>agpmTitle\header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpdTitleTemplate.h">
+      <Filter>agpmTitle\header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpmTitle.h">
+      <Filter>agpmTitle\header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\agppTitle.h">
+      <Filter>agpmTitle\header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\AgpdPathPoint.h">
+      <Filter>AgpmPathManager</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmPathManager\AgpmPath.cpp">
+      <Filter>AgpmPathManager</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\AgpmPath.h">
+      <Filter>AgpmPathManager</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmPathManager\AgpmPathManager.cpp">
+      <Filter>AgpmPathManager</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\AgpmPathManager.h">
+      <Filter>AgpmPathManager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\astar.h">
+      <Filter>AgpmPathManager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\astar.hpp">
+      <Filter>AgpmPathManager</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmWarInfo\AgpmWarInfo.cpp">
+      <Filter>AgpmWarInfo</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmWarInfo\AgpmWarInfo.h">
+      <Filter>AgpmWarInfo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmWarInfo\AgppWarInfo.h">
+      <Filter>AgpmWarInfo</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventGuide\AgpmEventGuide.cpp">
+      <Filter>AgpmEventGuide</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventGuide\AgpmEventGuide.h">
+      <Filter>AgpmEventGuide</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrineBattle\AgpdShrineBattle.cpp">
+      <Filter>AgpmShrineBattle</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrineBattle\AgpdShrineBattle.h">
+      <Filter>AgpmShrineBattle</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrineBattle\AgpmShrineBattle.cpp">
+      <Filter>AgpmShrineBattle</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrineBattle\AgpmShrineBattle.h">
+      <Filter>AgpmShrineBattle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrineBattle\AgppShrineBattle.h">
+      <Filter>AgpmShrineBattle</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

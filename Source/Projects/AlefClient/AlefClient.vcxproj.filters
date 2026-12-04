@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="BugSlayer">
+      <UniqueIdentifier>{538BB3B8-DFED-53E4-8736-5EF21B1EB8C9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{9B4AAFCF-A4A1-5207-948B-4533B5490738}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{8243FB5C-568A-50C3-B97F-9F51B2561E06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{B316FEE9-E57D-5889-8E08-0BC03BC769E0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\Client\AlefClient\libHGPSHELP.hpp">
+      <Filter>소스 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Client\AlefClient\LuaFunc.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Client\AlefClient\MainWindow.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Client\AlefClient\MyEngine.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Client\AlefClient\MyException.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Client\AlefClient\LuaFunc.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Client\AlefClient\MainWindow.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Client\AlefClient\MyEngine.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Client\AlefClient\MyException.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <None Include="..\..\Client\AlefClient\1-Normal-16.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\1-Normal.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\2-Pickup-16.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\2-Pickup.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\3-Attack-16.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\3-Attack.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\4-Event-16.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\4-Event.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\5-SkillMove-16.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\5-SkillMove.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\6-Block-16.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\6-Block.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\7-Repair-16.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="..\..\Client\AlefClient\7-Repair.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ResourceCompile Include="..\..\Client\AlefClient\AlefClient.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <None Include="..\..\Client\AlefClient\Archrlod.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ClInclude Include="..\..\Client\AlefClient\resource.h">
+      <Filter>리소스 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Client\AlefClient\BugSlay\BSUFunctions.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Client\AlefClient\BugSlay\BugslayerUtil.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Client\AlefClient\BugSlay\CrashHandler.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Client\AlefClient\BugSlay\CrashHandler.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Client\AlefClient\BugSlay\GetLoadedModules.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Client\AlefClient\BugSlay\Internal.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Client\AlefClient\BugSlay\IsNT.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Client\AlefClient\BugSlay\NT4ProcessInfo.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Client\AlefClient\BugSlay\PCH.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Client\AlefClient\BugSlay\PCH.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Client\AlefClient\BugSlay\SymbolEngine.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Client\AlefClient\BugSlay\TLHELPProcessInfo.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Client\AlefClient\BugSlay\WarningsOff.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Client\AlefClient\BugSlay\WarningsOn.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

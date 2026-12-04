@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{CE4B4344-B41F-5B8D-8F64-3E8F7B8DE497}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{6932902E-20E5-5E2B-8BB3-57CDDE570004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Interface">
+      <UniqueIdentifier>{43CB1166-8547-5573-BBE0-80285BB7C6B2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{221CECAF-8E7A-59CA-8E1C-ECAA57C25797}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\Interface">
+      <UniqueIdentifier>{AC186696-2369-5537-804E-F398F216808B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\BillingClient.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\BillingClientDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\LibClientSession.cpp">
+      <Filter>소스 파일\Interface</Filter>
+    </ClCompile>
+    <ClInclude Include=".\BillingClient.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\BillingClientDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\LibClientSession.h">
+      <Filter>헤더 파일\Interface</Filter>
+    </ClInclude>
+    <None Include=".\res\BillingClient.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ResourceCompile Include=".\BillingClient.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <None Include=".\res\BillingClient.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AtlasCreation">
+      <UniqueIdentifier>{AEC4D32C-1892-5894-B8DC-BBF4778A1A8A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DXUTgui">
+      <UniqueIdentifier>{B7BF0ADD-4589-5222-A57D-48C2323166E2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MemoryManager">
+      <UniqueIdentifier>{79352D6A-A521-52CF-A98D-90813B1E81F2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XCrashReport">
+      <UniqueIdentifier>{E96C88FC-2383-5636-A9E6-E8100D93EBEA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="skel">
+      <UniqueIdentifier>{BF822E54-A073-51D1-9C69-1C75D9AF4852}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{5F771570-2910-5CBB-9EB2-7F46B08A7F84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{F2D81A7C-5F33-5430-ADAC-4B29074D56DE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{E188B1E0-293B-54BA-B2BD-FE6E85D60F12}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\Control.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\FXUI.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\MatD3DFxTool.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\Scene.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\Control.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\FXUI.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\Scene.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <None Include="..\..\Tools\MatD3DFxTool\skel\main.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ResourceCompile Include="..\..\Tools\MatD3DFxTool\skel\win.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\skel\camera.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\skel\camera.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\skel\menu.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\skel\menu.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\skel\mouse.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\skel\mouse.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\skel\mousedat.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\skel\platform.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\skel\ptrdata.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\skel\resource.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\skel\skeleton.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\skel\skeleton.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\skel\win.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\skel\win.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\DXUTgui\DXUTgui.cpp">
+      <Filter>DXUTgui</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\DXUTgui\DXUTgui.h">
+      <Filter>DXUTgui</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\DXUTgui\DXUTmisc.cpp">
+      <Filter>DXUTgui</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\DXUTgui\DXUTmisc.h">
+      <Filter>DXUTgui</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\MemoryManager\mmgr.cpp">
+      <Filter>MemoryManager</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\MemoryManager\mmgr.h">
+      <Filter>MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\MemoryManager\nommgr.h">
+      <Filter>MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\XCrashReport\CrashFileNames.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\XCrashReport\dbghelp.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\XCrashReport\ExceptionHandler.cpp">
+      <Filter>XCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\XCrashReport\ExceptionHandler.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\XCrashReport\GetWinVer.cpp">
+      <Filter>XCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\XCrashReport\GetWinVer.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\XCrashReport\MiniVersion.cpp">
+      <Filter>XCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\XCrashReport\MiniVersion.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\AtlasCreation\AtlasContainer.cpp">
+      <Filter>AtlasCreation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\AtlasCreation\AtlasContainer.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\AtlasCreation\CmdLineOptions.cpp">
+      <Filter>AtlasCreation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\AtlasCreation\CmdLineOptions.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\AtlasCreation\Packer.cpp">
+      <Filter>AtlasCreation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\AtlasCreation\Packer.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\AtlasCreation\TATypes.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Tools\MatD3DFxTool\AtlasCreation\TextureObject.cpp">
+      <Filter>AtlasCreation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Tools\MatD3DFxTool\AtlasCreation\TextureObject.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

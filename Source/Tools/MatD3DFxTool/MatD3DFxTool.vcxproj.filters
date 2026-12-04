@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AtlasCreation">
+      <UniqueIdentifier>{AEC4D32C-1892-5894-B8DC-BBF4778A1A8A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DXUTgui">
+      <UniqueIdentifier>{B7BF0ADD-4589-5222-A57D-48C2323166E2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{D93E4AA8-2619-50FF-8568-467B7AF46D25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MemoryManager">
+      <UniqueIdentifier>{79352D6A-A521-52CF-A98D-90813B1E81F2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{05E25392-654A-58B1-81A3-28E951D4DDEF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{66AF75AD-7A40-508C-88C4-6F4A683B9ED3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XCrashReport">
+      <UniqueIdentifier>{E96C88FC-2383-5636-A9E6-E8100D93EBEA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="skel">
+      <UniqueIdentifier>{BF822E54-A073-51D1-9C69-1C75D9AF4852}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Control.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FXUI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MatD3DFxTool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include="Control.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FXUI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <None Include="skel\main.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ResourceCompile Include="skel\win.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+    <ClCompile Include="skel\camera.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="skel\camera.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="skel\menu.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="skel\menu.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="skel\mouse.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="skel\mouse.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClInclude Include="skel\mousedat.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClInclude Include="skel\platform.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClInclude Include="skel\ptrdata.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClInclude Include="skel\resource.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="skel\skeleton.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="skel\skeleton.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="skel\win.c">
+      <Filter>skel</Filter>
+    </ClCompile>
+    <ClInclude Include="skel\win.h">
+      <Filter>skel</Filter>
+    </ClInclude>
+    <ClCompile Include="DXUTgui\DXUTgui.cpp">
+      <Filter>DXUTgui</Filter>
+    </ClCompile>
+    <ClInclude Include="DXUTgui\DXUTgui.h">
+      <Filter>DXUTgui</Filter>
+    </ClInclude>
+    <ClCompile Include="DXUTgui\DXUTmisc.cpp">
+      <Filter>DXUTgui</Filter>
+    </ClCompile>
+    <ClInclude Include="DXUTgui\DXUTmisc.h">
+      <Filter>DXUTgui</Filter>
+    </ClInclude>
+    <ClCompile Include="MemoryManager\mmgr.cpp">
+      <Filter>MemoryManager</Filter>
+    </ClCompile>
+    <ClInclude Include="MemoryManager\mmgr.h">
+      <Filter>MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryManager\nommgr.h">
+      <Filter>MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="XCrashReport\CrashFileNames.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClInclude Include="XCrashReport\dbghelp.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="XCrashReport\ExceptionHandler.cpp">
+      <Filter>XCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="XCrashReport\ExceptionHandler.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="XCrashReport\GetWinVer.cpp">
+      <Filter>XCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="XCrashReport\GetWinVer.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="XCrashReport\MiniVersion.cpp">
+      <Filter>XCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="XCrashReport\MiniVersion.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AtlasCreation\AtlasContainer.cpp">
+      <Filter>AtlasCreation</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AtlasCreation\AtlasContainer.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AtlasCreation\CmdLineOptions.cpp">
+      <Filter>AtlasCreation</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AtlasCreation\CmdLineOptions.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AtlasCreation\Packer.cpp">
+      <Filter>AtlasCreation</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AtlasCreation\Packer.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AtlasCreation\TATypes.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AtlasCreation\TextureObject.cpp">
+      <Filter>AtlasCreation</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AtlasCreation\TextureObject.h">
+      <Filter>AtlasCreation</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

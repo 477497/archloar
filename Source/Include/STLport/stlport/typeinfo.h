@@ -27,6 +27,8 @@
 # undef _STLP_OLDSTD_typeinfo
 #  include <typeinfo>
 # define _STLP_OLDSTD_typeinfo
+#elif defined (_MSC_VER) && (_MSC_VER >= 1900)
+#  include <vcruntime_typeinfo.h>
 #else
 #  include _STLP_NATIVE_CPP_RUNTIME_HEADER(typeinfo.h)
 #endif

@@ -26,7 +26,7 @@ struct _exception;
 
 #if !defined (setjmp)
 #  define _STLP_NATIVE_SETJMP_H_INCLUDED
-#  include _STLP_NATIVE_C_HEADER(setjmp.h)
+#  include _STLP_NATIVE_CPP_RUNTIME_HEADER(setjmp.h)
 #endif
 
 #if !defined (_STLP_NATIVE_SETJMP_H_INCLUDED)

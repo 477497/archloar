@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AuDynCodeClient">
+      <UniqueIdentifier>{8D027BFA-2CA2-5067-A26A-27319AAC4F9B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\AuDynCode.h">
+      <Filter>AuDynCodeClient</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\AuDynCodeClient.cpp">
+      <Filter>AuDynCodeClient</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

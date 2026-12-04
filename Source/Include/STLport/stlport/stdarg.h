@@ -30,7 +30,7 @@
 struct _exception;
 #  endif
 
-#  include _STLP_NATIVE_C_HEADER(stdarg.h)
+#  include _STLP_NATIVE_CPP_RUNTIME_HEADER(stdarg.h)
 
 #  if (_STLP_OUTERMOST_HEADER_ID == 0x261)
 #    if !defined (_STLP_DONT_POP_HEADER_ID)

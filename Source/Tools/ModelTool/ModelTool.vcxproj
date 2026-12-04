@@ -1,0 +1,447 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug(Profile)|Win32">
+      <Configuration>Debug(Profile)</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Export|Win32">
+      <Configuration>Debug Export</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release(Profile)|Win32">
+      <Configuration>Release(Profile)</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ReleaseMFC_EffTool|Win32">
+      <Configuration>ReleaseMFC_EffTool</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{E9F5A78E-D99C-4006-8FD9-ED28F7F98E32}</ProjectGuid>
+    <RootNamespace>ModelTool</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <ProjectName>ModelTool</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Export|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Export|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug/ModelTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;RWDEBUG;_AFXDLL;USE_MFC;XLISTCTRLLIB_STATIC;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW/Include;$(ProjectDir)XListCtrl/XListCtrl;$(SolutionDir)Include/STLPort/stlport;$(SolutionDir)Include/DX;$(SolutionDir)\UiLibrary\Include;$(SolutionDir)SoundLibrary\Include;$(SolutionDir)SoundLibrary\FMOD\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4652;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>-Zm116 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>AuDynCodeClientD.lib;mpr.lib;mss32.lib;rtfsyst.lib;rtray.lib;rplodatm.lib;rtanim.lib;rpspline.lib;rtquat.lib;rpskinmatfx.lib;rttiff.lib;rtras.lib;rphanim.lib;rpusrdat.lib;rtgcond.lib;rtwing.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rpworld.lib;rwcore.lib;rpmatfx.lib;rtpitexd.lib;rpmorph.lib;winmm.lib;randomam.lib;libfreetype.lib;rprandom.lib;rppvs.lib;rtbary.lib;rptoon.lib;rpskinmatfxtoon.lib;rttoon.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)rw/lib/debug;$(SolutionDir)lib/debug;$(ProjectDir)XListCtrl/bin;$(SolutionDir)lib/debug/STLPort_32Bit;$(SolutionDir)lib/DXLib;$(SolutionDir)SoundLibrary\FMOD\LIB;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>LIBC;LIBCD;LIBCP;LIBCPD;LIBCMT;LIBCMTD;nafxcwd;d3dx9;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>..\..\BIN\ModelTool.exe</OutputFile>
+      <ProgramDatabaseFile>..\..\BIN\ModelTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/ModelTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;USE_MFC;XLISTCTRLLIB_STATIC;__D_UI_MODULE__;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW/Include;$(ProjectDir)XListCtrl/XListCtrl;$(SolutionDir)Include/STLPort/stlport;$(SolutionDir)Include\DX;$(SolutionDir)\UiLibrary\Include;$(SolutionDir)SoundLibrary\Include;$(SolutionDir)SoundLibrary\FMOD\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>-Zm512 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>rtfsyst.lib;RtRay.lib;RtRAS.lib;RpSpline.lib;RpMorph.lib;RtWing.lib;RtGCond.lib;RpLODAtm.lib;RtPITexD.lib;RtQuat.lib;RpSkin.lib;RtAnim.lib;RpHAnim.lib;rpusrdat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rpworld.lib;rwcore.lib;rplogo.lib;winmm.lib;rtdict.lib;rpuvanim.lib;rprandom.lib;rppvs.lib;rtbary.lib;libfreetype.lib;PatchZipLib.lib;Imagehlp.lib;angelscript.lib;rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;Dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)rw/lib/Release;$(SolutionDir)lib/Release;$(ProjectDir)XListCtrl/bin;$(SolutionDir)lib/Release/STLPort_32Bit;$(SolutionDir)lib/DXLib;$(SolutionDir)SoundLibrary\FMOD\LIB;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcp;ApBaseD;AuIniManagerD;ApMemoryD;AuProfileManagerD;ApModuleD;AuPacketD;ApAdminD;ApmMapD;AgpmFactorsD;AuExcelTxtLibD;AgpmCharacterD;ApmOcTreeD;ApmObjectD;AgpmGridD;AuRandomNumberGeneratorD;AgpmItemD;AgpmUnionD;AgpmPartyD;AuGenerateIDD;ApmEventManagerD;AgpmEventProductD;AcClientSocketD;AgcModuleD;AgcmConnectManagerD;AcuObjectD;AgcmResourceLoaderD;AcuFrameMemoryD;AcuIMDrawD;AgcmOcTreeD;AgcmRenderD;AgcmMapD;AgcmAnimationD;AgcmShadowD;AgcmShadow2D;AgcmLODManagerD;AgcmFontD;AgcmSoundD;AuTickCounterD;AcuTextureD;AgcmUIControlD;AgcmObjectD;AgcmCharacterD;AgcmEventManagerD;AgcmEventProductD;AgpmItemConvertD;AgpmDropItemD;AgcmItemD;AgpmTimerD;AgpmEventNatureD;AgcmEffectD;AgcmEventNatureD;AgpmEventSpawnD;AgpmEventTeleportD;AgpmEventNPCDialogD;AgpmEventNPCTradeD;AgcmEventNPCTradeD;ApmEventManagerDlgD;AgcmEventNPCDialogDlgD;AgcmEventNPCTradeDlgD;AgcmFactorsDlgD;AgpmSkillD;AgcmSkillD;AgpmPathFindD;AgpmAI2D;AgcmAI2DlgD;AgcmEventSpawnDlgD;AgcmEventTeleportDlgD;AgpmAID;AgcmCameraD;AgcmWaterD;AgcaEffectDataD;AgcmEventEffectD;AgpmShrineD;AgcmShrineDlgD;AgcmEventNatureDlgD;AgcmBlockingDlgD;AgcmPreLODManagerD;AgcmLODDlgD;AgcmEffectDlgD;agcmAnimationDlgD;AgcmSkillDlgD;AgcmFileListDlgD;AgcmWaterDlgD;AgcmLensFlareD;AgcmTextBoardD;AgcmTunerD;AgcmObjectTypeDlgD;AgpmEventMasterySpecializeD;AgcmGrassD;AgcmDynamicLightmapD;AgpmEventBankD;AgcmEventBankD;AgpmEventItemConvertD;AgcmEventItemConvertD;AgpmEventGuildD;AgcmEventGuildD;AcuRpMTextureD;AcuRpUVAnimDataD;d3dx9.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <EnableCOMDATFolding>false</EnableCOMDATFolding>
+      <OptimizeReferences>false</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../Bin/Release/ModelTool.exe</OutputFile>
+      <ProgramDatabaseFile>../../Bin/Release/ModelTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug/ModelTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;RWDEBUG;_AFXDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>mpr.lib;mss32.lib;AgcSkeleton_MFC_D.lib;AuResourceKeeper.lib;rtfsyst.lib;rtray.lib;rplodatm.lib;rtanim.lib;rpspline.lib;rtquat.lib;rpskinmatfx.lib;rttiff.lib;rtras.lib;rphanim.lib;rpusrdat.lib;rtgcond.lib;rtwing.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rpworld.lib;rwcore.lib;rpmatfx.lib;rtpitexd.lib;rpmorph.lib;winmm.lib;randomam.lib;libfreetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <IgnoreSpecificDefaultLibraries>LIBC;LIBCD;LIBCP;LIBCPD;LIBCMT;LIBCMTD;nafxcwd;d3dx9;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>..\..\BIN\ModelTool.exe</OutputFile>
+      <ProgramDatabaseFile>.\Debug/ModelTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Export|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug_Export/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug_Export/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug_Export/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug_Export/ModelTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;RWDEBUG;_AFXDLL;__D_MODELTOOL__;_EXPORT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>mpr.lib;mss32.lib;AgcModulesD_MFC.lib;rtfsyst.lib;rtray.lib;rplodatm.lib;rtanim.lib;rpspline.lib;rtquat.lib;rpskinmatfx.lib;rttiff.lib;rtras.lib;rphanim.lib;rpusrdat.lib;rtgcond.lib;rtwing.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rpworld.lib;rwcore.lib;rpmatfx.lib;rtpitexd.lib;rpmorph.lib;winmm.lib;randomam.lib;libfreetype.lib;PatchZipLibD.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <IgnoreSpecificDefaultLibraries>LIBC;LIBCD;LIBCP;LIBCPD;LIBCMT;LIBCMTD;nafxcwd;d3dx9;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>..\..\BIN\ModelTool_Export.exe</OutputFile>
+      <ProgramDatabaseFile>.\Debug_Export/ModelTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/ModelTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>libfreetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../Bin/ModelTool.exe</OutputFile>
+      <ProgramDatabaseFile>.\Release/ModelTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/ModelTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>libfreetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../Bin/ModelTool.exe</OutputFile>
+      <ProgramDatabaseFile>.\Release/ModelTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AgcEngineChild.cpp" />
+    <ClCompile Include="ModelTool.cpp" />
+    <ClCompile Include="ModelToolDlg.cpp" />
+    <ClCompile Include="AMT_AddObject.cpp" />
+    <ClCompile Include="AMT_Animation.cpp" />
+    <ClCompile Include="AMT_Blocking.cpp" />
+    <ClCompile Include="AMT_Camera.cpp" />
+    <ClCompile Include="AMT_EditEquipments.cpp" />
+    <ClCompile Include="AMT_Initialize.cpp" />
+    <ClCompile Include="AMT_LOD.CPP" />
+    <ClCompile Include="AMT_OpenDetailInfo.cpp" />
+    <ClCompile Include="AMT_PropertyFunction.cpp" />
+    <ClCompile Include="AMT_Release.cpp" />
+    <ClCompile Include="AMT_Render.cpp" />
+    <ClCompile Include="AMT_Save.cpp" />
+    <ClCompile Include="AMT_SetObject.cpp" />
+    <ClCompile Include="AMT_ToolFunction.cpp" />
+    <ClCompile Include="AMT_Update.cpp" />
+    <ClInclude Include="AgcEngineChild.h" />
+    <ClInclude Include="ModelTool.h" />
+    <ClInclude Include="ModelToolDlg.h" />
+    <ClInclude Include="ToolDefine.h" />
+    <None Include="arrowcop.cur" />
+    <None Include="res\cursor1.cur" />
+    <None Include="res\icon1.ico" />
+    <None Include="res\MenuToolbar.bmp" />
+    <None Include="res\MenuToolBar2.bmp" />
+    <None Include="res\ModelTool.ico" />
+    <None Include="nodrop.cur" />
+    <None Include="res\ResourceToolbar.bmp" />
+    <None Include=".\res\trunk_only.bmp" />
+    <ResourceCompile Include="ModelTool.rc" />
+    <None Include="res\ModelTool.rc2" />
+    <ClInclude Include="Resource.h" />
+    <ClCompile Include="EventButton.cpp" />
+    <ClInclude Include="EventButton.h" />
+    <ClCompile Include="MenuForm.cpp" />
+    <ClInclude Include="MenuForm.h" />
+    <ClCompile Include="PropertyForm.cpp" />
+    <ClInclude Include="PropertyForm.h" />
+    <ClCompile Include="PropertyTree.cpp" />
+    <ClInclude Include="PropertyTree.h" />
+    <ClCompile Include="RenderForm.cpp" />
+    <ClInclude Include="RenderForm.h" />
+    <ClCompile Include="RenderView.cpp" />
+    <ClInclude Include="RenderView.h" />
+    <ClCompile Include="ResourceForm.cpp" />
+    <ClInclude Include="ResourceForm.h" />
+    <ClCompile Include="ResourceTree.cpp" />
+    <ClInclude Include="ResourceTree.h" />
+    <ClCompile Include="TitleForm.cpp" />
+    <ClInclude Include="TitleForm.h" />
+    <ClCompile Include="ToolForm.cpp" />
+    <ClInclude Include="ToolForm.h" />
+    <ClCompile Include=".\TreeCtrlEx.cpp" />
+    <ClInclude Include=".\TreeCtrlEx.h" />
+    <ClCompile Include=".\KeyboardMng.cpp" />
+    <ClInclude Include=".\KeyboardMng.h" />
+    <ClCompile Include="RenderWare.cpp" />
+    <ClInclude Include="RenderWare.h" />
+    <ClCompile Include=".\ResourceSaver.cpp" />
+    <ClInclude Include=".\ResourceSaver.h" />
+    <ClCompile Include=".\RWUtil.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClInclude Include=".\RWUtil.h" />
+    <ClInclude Include=".\Singleton.hpp" />
+    <ClCompile Include=".\Util.cpp" />
+    <ClInclude Include=".\Util.h" />
+    <ClCompile Include="AnimationDlg.cpp" />
+    <ClCompile Include=".\AttachFaceDlg.cpp" />
+    <ClCompile Include=".\AttachHairDlg.cpp" />
+    <ClCompile Include=".\CharRideDlg.cpp" />
+    <ClCompile Include="CreateObjectDlg.cpp" />
+    <ClCompile Include=".\CustomizePreviewDlg.cpp" />
+    <ClCompile Include="DefaultEquipmentsDlg.cpp" />
+    <ClCompile Include=".\DefaultHeadRenderTypeDlg.cpp" />
+    <ClCompile Include="DetailInfoDlg.cpp" />
+    <ClCompile Include="EditDlg.cpp" />
+    <ClCompile Include="EditEquipmentsDlg.cpp" />
+    <ClCompile Include=".\EditFaceDlg.cpp" />
+    <ClCompile Include=".\EditHairDlg.cpp" />
+    <ClCompile Include="ItemTemplateListDlg.cpp" />
+    <ClCompile Include=".\LightOptionDlg.cpp" />
+    <ClCompile Include=".\MaterialEditDlg.cpp" />
+    <ClCompile Include="OffsetDlg.cpp" />
+    <ClCompile Include=".\OpenFilesDlg.cpp" />
+    <ClCompile Include=".\RenderOptionDlg.cpp" />
+    <ClCompile Include="SaveDlg.cpp" />
+    <ClCompile Include="StringDlg.cpp" />
+    <ClCompile Include=".\TargetDlg.cpp" />
+    <ClCompile Include="TreeDlg.cpp" />
+    <ClInclude Include="AnimationDlg.h" />
+    <ClInclude Include=".\AttachFaceDlg.h" />
+    <ClInclude Include=".\AttachHairDlg.h" />
+    <ClInclude Include=".\CharRideDlg.h" />
+    <ClInclude Include="CreateObjectDlg.h" />
+    <ClInclude Include=".\CustomizePreviewDlg.h" />
+    <ClInclude Include="DefaultEquipmentsDlg.h" />
+    <ClInclude Include=".\DefaultHeadRenderTypeDlg.h" />
+    <ClInclude Include="DetailInfoDlg.h" />
+    <ClInclude Include="EditDlg.h" />
+    <ClInclude Include="EditEquipmentsDlg.h" />
+    <ClInclude Include=".\EditFaceDlg.h" />
+    <ClInclude Include=".\EditHairDlg.h" />
+    <ClInclude Include="ItemTemplateListDlg.h" />
+    <ClInclude Include=".\LightOptionDlg.h" />
+    <ClInclude Include=".\MaterialEditDlg.h" />
+    <ClInclude Include="OffsetDlg.h" />
+    <ClInclude Include=".\OpenFilesDlg.h" />
+    <ClInclude Include=".\RenderOptionDlg.h" />
+    <ClInclude Include="SaveDlg.h" />
+    <ClInclude Include="StringDlg.h" />
+    <ClInclude Include=".\TargetDlg.h" />
+    <ClInclude Include="TreeDlg.h" />
+    <None Include="ReadMe.txt" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug Export|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClInclude Include="StdAfx.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

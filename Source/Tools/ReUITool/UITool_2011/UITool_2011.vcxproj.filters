@@ -1,0 +1,302 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{2E10EB95-5271-523E-904B-9E723436B5B0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{EF676D5B-B13A-5C0E-BF83-D3C01FBA49EC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{51A747B2-370D-530C-BB04-2DA3F69762BE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\AddStringDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\BufferDC.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ColorStatic.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ControlMenuDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ControlMenuView.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\DerivedPropertyGridFontProperty.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\FileSearch.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\FileView.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MainFrm.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MessageEditDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MFCButtonProperty.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MFCComboBoxProperty.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MyButton.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MyComboBox.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MyEdit.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MyListBox.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MyStatic.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ObjectBorder.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PropertiesWnd.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\StateEditDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UITool_2011.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UITool_2011Doc.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UITool_2011View.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UIToolBaseObject.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UIToolButton.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UIToolComboBox.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UIToolEdit.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UIToolListBox.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UIToolStatic.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\UIToolUI.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\Utility.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ViewTree.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AddStringDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\BufferDC.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ColorStatic.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ControlMenuDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ControlMenuView.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\DerivedPropertyGridFontProperty.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\FileSearch.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\FileView.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MainFrm.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MessageEditDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MFCButtonProperty.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MFCComboBoxProperty.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MyButton.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MyComboBox.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MyEdit.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MyListBox.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MyStatic.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ObjectBorder.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\PropertiesWnd.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <None Include=".\resource.hm">
+      <Filter>헤더 파일</Filter>
+    </None>
+    <ClInclude Include=".\StateEditDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\targetver.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UITool_2011.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UITool_2011Doc.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UITool_2011View.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UIToolBaseObject.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UIToolButton.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UIToolComboBox.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UIToolEdit.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UIToolListBox.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UIToolStatic.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\UIToolUI.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Utility.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ViewTree.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <None Include=".\res\bmp00001.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\class_view.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\class_view_hc.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\classview.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\classview_hc.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\explorer.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\explorer_hc.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\file_view.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\file_view_hc.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\fileview.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\fileview_hc.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\menuimages.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\menuimages_hc.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\properties.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\properties_hc.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\properties_wnd.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\properties_wnd_hc.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\sort.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\sort_hc.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\Toolbar.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\Toolbar256.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\UITool_2011.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ResourceCompile Include=".\UITool_2011.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <None Include=".\res\UITool_2011.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\UITool_2011Doc.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\UserImages.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\ReadMe.txt" />
+  </ItemGroup>
+</Project>

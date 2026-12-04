@@ -23,8 +23,8 @@
  * We define the OS version to be MS Windows 98, NT4 or greater so the mouse
  * wheel is supported... 
  */
-#define _WIN32_WINDOWS 0x0410
-#define WINVER 0x0400
+//#define _WIN32_WINDOWS 0x0410
+//#define WINVER 0x0400
 
 //@{ Jaewon 20051027
 //#define VLD_AGGREGATE_DUPLICATES

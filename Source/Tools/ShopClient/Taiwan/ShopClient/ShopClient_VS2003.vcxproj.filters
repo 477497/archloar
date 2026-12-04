@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{9651E40C-A4E9-5D26-B0B8-15259949FB87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{35F1E1B5-D4A0-514A-B257-06DC07B1A48C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\interface">
+      <UniqueIdentifier>{E9BC15BF-37EA-5E3C-A25C-18D6B90E6F89}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{324E3A50-872A-5389-A47C-ABD6EA2F1F64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\interface">
+      <UniqueIdentifier>{71FA9508-F005-5116-B16E-DE3CAC60808E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\ShopClient.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ShopClientDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ShopEH_AR.cpp">
+      <Filter>소스 파일\interface</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ShopClient.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ShopClientDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ShopEH_AR.h">
+      <Filter>헤더 파일\interface</Filter>
+    </ClInclude>
+    <None Include=".\res\ShopClient.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ResourceCompile Include=".\ShopClient.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <None Include=".\res\ShopClient.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\ReadMe.txt" />
+  </ItemGroup>
+</Project>

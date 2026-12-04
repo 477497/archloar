@@ -41,7 +41,7 @@ Last Update: 2002. 08. 23
 
 #include "AgsmAccountManager.h"
 #ifdef _AREA_KOREA_
-//#include "AuHanIPCheckForServer.h"
+#include "AuHanIPCheckForServer.h"
 #endif
 
 #if _MSC_VER < 1300

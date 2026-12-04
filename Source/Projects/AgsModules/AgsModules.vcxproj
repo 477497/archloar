@@ -1,0 +1,1441 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Japanese|Win32">
+      <Configuration>Release Japanese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Japanese|x64">
+      <Configuration>Release Japanese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Japanese|Win32">
+      <Configuration>Debug Japanese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Japanese|x64">
+      <Configuration>Debug Japanese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Chinese|Win32">
+      <Configuration>Debug Chinese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Chinese|x64">
+      <Configuration>Debug Chinese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Chinese|Win32">
+      <Configuration>Release Chinese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Chinese|x64">
+      <Configuration>Release Chinese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Global|Win32">
+      <Configuration>Release Global</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Global|x64">
+      <Configuration>Release Global</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Global|Win32">
+      <Configuration>Debug Global</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Global|x64">
+      <Configuration>Debug Global</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Taiwan|Win32">
+      <Configuration>Debug Taiwan</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Taiwan|x64">
+      <Configuration>Debug Taiwan</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{AEA137C2-3EAB-40C8-80B9-78FE659027B2}</ProjectGuid>
+    <RootNamespace>AgsModules</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>AgsModules</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_WIN64;_DEBUG;_CONSOLE;_AREA_KOREA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_WIN64;_DEBUG;_CONSOLE;_AREA_KOREA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;_WIN64;NDEBUG;_CONSOLE;_AREA_KOREA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)include;$(SolutionDir)include\oci;$(SolutionDir)include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuStrTable\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;NDEBUG;_CONSOLE;_AREA_JAPAN_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuStrTable\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_DEBUG;_CONSOLE;_AREA_JAPAN_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_WIN64;_DEBUG;_CONSOLE;_AREA_CHINA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;_WIN64;NDEBUG;_CONSOLE;_AREA_CHINA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)include;..\..\include\oci;..\..\include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuStrTable\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;_WIN64;NDEBUG;_CONSOLE;_AREA_GLOBAL_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)include;$(SolutionDir)include\oci;$(SolutionDir)include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuStrTable\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_WIN64;_DEBUG;_CONSOLE;_AREA_GLOBAL_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_WIN64;_DEBUG;_CONSOLE;APMEMORY_CHECKER;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+      <AdditionalOptions>/Gh /GH %(AdditionalOptions)</AdditionalOptions>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Server\AgsEngine\*.h" "..\..\include"
+copy "..\..\Server\AgsmPrivateTrade\*.h" "..\..\include"
+copy "..\..\Server\AsEchoServer\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuOLEDB\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuODBC\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuRegistry\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuDatabase2\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AServer" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AServer\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Server\AgsEngine\AgsEngine.cpp" />
+    <ClCompile Include="..\..\Server\AgsEngine\AgsGameProcess.cpp" />
+    <ClCompile Include="..\..\Server\AgsEngine\AgsModuleDBStream.cpp" />
+    <ClInclude Include="..\..\Server\AgsEngine\AgsEngine.h" />
+    <ClInclude Include="..\..\Server\AgsEngine\AgsGameProcess.h" />
+    <ClInclude Include="..\..\Server\AgsEngine\AgsModuleDBStream.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAI2\AgsmAI2.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAI2\AgsmNPCAI2.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAI2\AgsmAI2.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAOIFilter\AgsmAOICell.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAOIFilter\AgsmAOIFilter.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAOIFilter\AgsmAOIMap.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAOIFilter\AgsmAOICell.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAOIFilter\AgsmAOIFilter.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAOIFilter\AgsmAOIMap.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAccountManager\AgsaAccountManager.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAccountManager\AgsmAccountManager.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAccountManager\AgsaAccountManager.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAccountManager\AgsdAccount.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAccountManager\AgsmAccountManager.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAdmin\AgsmAdmin.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAdmin\AgsmAdminCharacter.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAdmin\AgsmAdminCommand.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAdmin\AgsmAdminGuild.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAdmin\AgsmAdminItem.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAdmin\AgsmAdminSkill.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAdmin\AgsmAdminStatistic.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAdmin\AgsmAdminTitle.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAdmin\AgsmAdmin.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAreaChatting\AgsmAreaChatting.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAreaChatting\AgsmAreaChatting.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAuction\AgsmAuction.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAuction\AgsmAuction.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAuctionRelay\AgsaAuctionRelay.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAuctionRelay\AgsdAuctionRelay.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmAuctionRelay\AgsmAuctionRelay.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAuctionRelay\AgsaAuctionRelay.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAuctionRelay\AgsdAuctionRelay.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmAuctionRelay\AgsmAuctionRelay.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBillInfo\AgsmBillInfo.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillInfo\AgsmBillInfo.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBilling\AgsaBilling.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBilling\AgsmBilling.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBilling\AgsaBilling.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBilling\AgsdBilling.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBilling\AgsmBilling.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBuddy\AgsmBuddy.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBuddy\AgsdBuddy.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBuddy\AgsmBuddy.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCashMall\AgsmCashMall.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmCashMall\AgsmCashMall.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCasper\AgsmCasper.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmCasper\AgsmCasper.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCastle\AgsmCastle.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmCastle\AgsmCastle.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmChannel\AgsmChannel.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmChannel\AgsmChannel.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCharManager\AgsmCharManager.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmCharManager\AgsmCharManager.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCharacter\AgsmCharacter.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCharacter\AgsmCharacterCB.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCharacter\AgsmCharacterCheckRecvChar.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCharacter\AgsmCharacterPacket.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCharacter\AgsmCharacterWaitOperation.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmCharacter\AgsdCharacter.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmCharacter\AgsmCharacter.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmChatting\AgsmChatting.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmChatting\AgsmChatting.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmCombat\AgsmCombat.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmCombat\AgsmCombat.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmConfig\AgsmConfig.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmConfig\AgsmConfig.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmDatabaseConfig\AgsmDatabaseConfig.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmDatabaseConfig\AgsmDatabaseConfig.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmDatabasePool\AgsdDatabase.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmDatabasePool\AgsmDatabasePool.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmDatabasePool\IOCPDatabase.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmDatabasePool\zzThread.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmDatabasePool\AgsdDatabase.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmDatabasePool\AgsmDatabasePool.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmDatabasePool\IOCPDatabase.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmDatabasePool\zzThread.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmDeath\AgsmDeath.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmDeath\AgsdDeath.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmDeath\AgsmDeath.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmDropItem\AgsmDropItem.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmDropItem\AgsmDropItem.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmDropItem2\AgsmDropItem2.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmDropItem2\AgsmDropItem2.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventBank\AgsmEventBank.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventBank\AgsmEventBank.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventCharCustomize\AgsmEventCharCustomize.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventCharCustomize\AgsmEventCharCustomize.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventGuild\AgsmEventGuild.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventGuild\AgsmEventGuild.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventItemConvert\AgsmEventItemConvert.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventItemConvert\AgsmEventItemConvert.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventItemRepair\AgsmEventItemRepair.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventItemRepair\AgsmEventItemRepair.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventManager\AgsmEventManager.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventManager\AgsmEventManager.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventNPCDialog\AgsmEventNPCDialog.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventNPCDialog\AgsmEventNPCDialog.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventNPCTrade\AgsmEventNPCTrade.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventNPCTrade\AgsdEventNPCTrade.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventNPCTrade\AgsmEventNPCTrade.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventNature\AgsmEventNature.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventNature\AgsmEventNature.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventProduct\AgsmEventProduct.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventProduct\AgsmEventProduct.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventQuest\AgsmEventQuest.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventQuest\AgsmEventQuest.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventRefinery\AgsmEventRefinery.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventRefinery\AgsmEventRefinery.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventSkillMaster\AgsmEventSkillMaster.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventSkillMaster\AgsmEventSkillMaster.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventSpawn\AgsmEventSpawn.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventSpawn\AgsmEventSpawn.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventTeleport\AgsmEventTeleport.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventTeleport\AgsmEventTeleport.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventUvUReward\AgsmEventUvUReward.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventUvUReward\AgsmEventUvUReward.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmFactors\AgsmFactors.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmFactors\AgsdFactors.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmFactors\AgsmFactors.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmGKforPCRoom\AgsmGKforPCRoom.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGKforPCRoom\AgsmGKforPCRoom.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGKforPCRoom\AgsmGKPacket.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmGuild\AgsmGuild.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGuild\AgsdGuild.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGuild\AgsmGuild.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGuild\AgspGuild.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmInterServerLink\AgsmInterServerLink.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmInterServerLink\AgsmInterServerLink.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmItem\AgsmItem.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmItem\AgsmItemCB.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmItem\AgsmItemPacket.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmItem\AgsdItem.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmItem\AgsmItem.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmItemConvert\AgsmItemConvert.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmItemConvert\AgsmItemConvert.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmItemManager\AgsmItemManager.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmItemManager\AgsmItemManager.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmLog\AgsmLog.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmLog\AgsmLog.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmLogin\AgsmLogin.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmLogin\AgsmLogin.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmLoginClient\AgsmLoginClient.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmLoginClient\AgsmLoginClient.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmLoginServer\AgsmLoginServer.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmLoginServer\AgsmLoginServer.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmMailBox\AgsmMailBox.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmMailBox\AgsmMailBox.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmMap\AgsmMap.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmMap\AgsmMap.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmObject\AgsmObject.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmObject\AgsdObject.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmObject\AgsmObject.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmParty\AgsmParty.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmParty\AgsdParty.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmParty\AgsmParty.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmPrivateTrade\AgsmPrivateTrade.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmPrivateTrade\AgsmPrivateTrade.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmProduct\AgsaProduct.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmProduct\AgsmProduct.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmProduct\AgsaProduct.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmProduct\AgsdProduct.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmProduct\AgsmProduct.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmPvP\AgsmPvP.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmPvP\AgsmPvP.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmPvP\AgspPvP.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmQuest\AgsdQuest.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmQuest\AgsmQuest.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmQuest\AgsdQuest.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmQuest\AgsmQuest.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRefinery\AgsmRefinery.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmRefinery\AgsdRefinery.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmRefinery\AgsmRefinery.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2AccountWorld.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Admin.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Archlord.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2BankMoneyEdit.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Buddy.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2CashItemBuyList.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2CashItemTimeExtend.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Character.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2CharismaPointEdit.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2ConcurrentUser.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Custom.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2EventSystem.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Guild.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Item.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2ItemConvert.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Log.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2MailBox.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2PvP.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Quest.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2SiegeWar.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Skill.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2Test.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmTitle\AgsmRelay2Title.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2UIStatus.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2WantedCriminal.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmRelay2\AgsdRelay2.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmRelay2\AgsmRelay2.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmRelay2\AgspBankMoneyEdit.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmRelay2\AgspCashItemTimeExtend.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmRelay2\AgspCharismaPointEdit.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRemission\AgsmRemission.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmRemission\AgsmRemission.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmRide\AgsmRide.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmRide\AgsmRide.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmServerManager2\AgsaServer2.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmServerManager2\AgsmServerManager2.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmServerManager2\AgsaServer2.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmServerManager2\AgsdServer2.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmServerManager2\AgsmServerManager2.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmServerStatus\AgsmServerStatus.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmServerStatus\AgsmServerStatus_IOCPServer.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmServerStatus\AgsmServerStatus.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmServerStatus\AgsmServerStatus_IOCPServer.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmShrine\AgsmShrine.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmShrine\AgsdShrine.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmShrine\AgsmShrine.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmSiegeWar\AgsmSiegeWar.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSiegeWar\AgsmSiegeWar.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmSkill\AgsmSkill.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmSkill\AgsmSkillEffect.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmSkill\AgsmSkillMastery.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSkill\AgsdSkill.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSkill\AgsmSkill.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSkill\AgsmSkillEffect.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSkill\AgspSkill.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmSkillManager\AgsmSkillManager.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSkillManager\AgsmSkillManager.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmSummons\AgsmSummons.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSummons\AgsmSummons.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmSystemInfo\AgsmSystemInfo.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSystemInfo\AgsmSystemInfo.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmSystemMessage\AgsmSystemMessage.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSystemMessage\AgsmSystemMessage.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmTimer\AgsmTimer.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmTimer\AgsmTimer.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmUIStatus\AgsmUIStatus.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmUIStatus\AgsmUIStatus.h" />
+    <ClCompile Include="..\..\Modules\AServer\agsmworld\AgsmWorld.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\agsmworld\AgsmWorld.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmZoning\AgsmZoning.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmZoning\AgsdZoning.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmZoning\AgsmZoning.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuDatabase\auDatabase.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuDatabase\AuDatabaseOCI.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuDatabase\auDatabaseODBC.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuDatabase\auDatabaseOLEDB.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuDatabase\auDatabase.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuDatabase\AuDatabaseOCI.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuDatabase\auDatabaseODBC.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuDatabase\auDatabaseOLEDB.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuDatabase2\AuDatabase2.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuDatabase2\AuDatabase2.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuRegistry\AuRegistry.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuRegistry\AuRegistry.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmUsedCharDataPool\AgsmUsedCharDataPool.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmUsedCharDataPool\AgsdUsedPoolList.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmUsedCharDataPool\AgsmUsedCharDataPool.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmReturnToLogin\AgsdAuthKey.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmReturnToLogin\AgsmReturnToLogin.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmReturnToLogin\AgsdAuthKey.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmReturnToLogin\AgsmReturnToLogin.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmWantedCriminal\AgsmWantedCriminal.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmWantedCriminal\AgsmWantedCriminal.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmStartupEncryption\AgsmStartupEncryption.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmStartupEncryption\AgsmStartupEncryption.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventSiegeWarNPC\AgsmEventSiegeWarNPC.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventSiegeWarNPC\AgsmEventSiegeWarNPC.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGlobalChatting\AgsmGlobalChatting.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmGlobalChatting\AgsmGlobalChatting.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmSearch\AgsmSearch.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmSearch\AgsmSearch.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBillingChina\AgsmBillingChina.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBillingChina\BillAPI.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBillingChina\CallbackFunc.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingChina\AgsmBillingChina.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingChina\APIFunc.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingChina\BillAPI.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingChina\bsiperrcode.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingChina\bsipfun.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingChina\bsipmacro.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingChina\bsipmsg.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingChina\CallbackFunc.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingChina\errcode.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmTax\AgsmTax.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmTax\AgsmTax.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGuildWarehouse\AgsmGuildWarehouse.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmGuildWarehouse\AgsmGuildWarehouse.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmArchlord\AgsmArchlord.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmArchlord\AgsmArchlord.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmLoginDB\AgsmCogpas.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmLoginDB\AgsmCogpas.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGamble\AgsmGamble.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmGamble\AgsmGamble.cpp" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBillingJapan\AgsmBillingJapan.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingJapan\AgsmBillingJapan.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventGacha\AgsmEventGacha.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventGacha\AgsmEventGacha.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBattleGround\AgsmBattleGround.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBattleGround\AgsmBattleGround.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmNpcManager\AgsdNpcManager.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmNpcManager\AgsmNpcManager.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmNpcManager\AgsmNpcManager.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEventSystem\AgsmEventSystem.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventSystem\AgsmEventSystem.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEventSystem\AgspEventSystem.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmEpicZone\AgsmEpicZone.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmEpicZone\AgsmEpicZone.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmTitle\AgsmTitle.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmTitle\AgsmTitle.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmTitle\AgspTitleRelayPacket.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmGameholic\AgsmGameholic.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGameholic\AgsmGameholic.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmGameholic\FCMsdkBase.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmBillingGlobal\AgsmBillingGlobal.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingGlobal\AgsmBillingGlobal.h" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmBillingGlobal\WebzenBilling.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmWarInfo\AgsmWarInfo.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmWarInfo\AgsmWarInfo.h" />
+    <ClCompile Include="..\..\Modules\AServer\AgsmShrineBattle\AgsmShrineBattle.cpp" />
+    <ClInclude Include="..\..\Modules\AServer\AgsmShrineBattle\AgsmShrineBattle.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

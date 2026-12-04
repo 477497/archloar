@@ -1,0 +1,484 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug MFC|Win32">
+      <Configuration>Debug MFC</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug(Profile)|Win32">
+      <Configuration>Debug(Profile)</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release(Profile)|Win32">
+      <Configuration>Release(Profile)</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{0ADD9728-7700-417A-AA04-8F2F8DBDC0D4}</ProjectGuid>
+    <RootNamespace>MapTool</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <ProjectName>MapTool</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug MFC|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug MFC|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/MapTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_MAPTOOL_BUILD_ONLY_;USE_MFC;__D_MODELTOOL__;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)SoundLibrary\FMOD\Include;$(SolutionDir)SoundLibrary\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>rtfsyst.lib;RtRay.lib;RtRAS.lib;RpSpline.lib;RpMorph.lib;RtWing.lib;RtGCond.lib;RpLODAtm.lib;RtPITexD.lib;RtQuat.lib;RpSkin.lib;RtAnim.lib;RpHAnim.lib;rpusrdat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rpworld.lib;rwcore.lib;rplogo.lib;winmm.lib;rtdict.lib;rpuvanim.lib;rprandom.lib;rppvs.lib;rtbary.lib;libfreetype.lib;PatchZipLib.lib;Imagehlp.lib;angelscript.lib;rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;fmodex_vc.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib/release;$(SolutionDir)rw/lib/release;$(SolutionDir)lib/release/STLPort_32bit;$(SolutionDir)SoundLibrary\FMOD\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcp;ApBaseD;AuIniManagerD;ApMemoryD;AuProfileManagerD;ApModuleD;AuPacketD;ApAdminD;ApmMapD;AgpmFactorsD;AuExcelTxtLibD;AgpmCharacterD;ApmOcTreeD;ApmObjectD;AgpmGridD;AuRandomNumberGeneratorD;AgpmItemD;AgpmUnionD;AgpmPartyD;AuGenerateIDD;ApmEventManagerD;AgpmEventProductD;AcClientSocketD;AgcModuleD;AgcmConnectManagerD;AcuObjectD;AgcmResourceLoaderD;AcuFrameMemoryD;AcuIMDrawD;AgcmOcTreeD;AgcmRenderD;AgcmMapD;AgcmAnimationD;AgcmShadowD;AgcmShadow2D;AgcmLODManagerD;AgcmFontD;AgcmSoundD;AuTickCounterD;AcuTextureD;AgcmUIControlD;AgcmObjectD;AgcmCharacterD;AgcmEventManagerD;AgcmEventProductD;AgpmItemConvertD;AgpmDropItemD;AgcmItemD;AgpmTimerD;AgpmEventNatureD;AgcmEffectD;AgcmEventNatureD;AgpmEventSpawnD;AgpmEventTeleportD;AgpmEventNPCDialogD;AgpmEventNPCTradeD;AgcmEventNPCTradeD;ApmEventManagerDlgD;AgcmEventNPCDialogDlgD;AgcmEventNPCTradeDlgD;AgcmFactorsDlgD;AgpmSkillD;AgcmSkillD;AgpmPathFindD;AgpmAI2D;AgcmAI2DlgD;AgcmEventSpawnDlgD;AgcmEventTeleportDlgD;AgpmAID;AgcmCameraD;AgcmWaterD;AgcaEffectDataD;AgcmEventEffectD;AgpmShrineD;AgcmShrineDlgD;AgcmEventNatureDlgD;AgcmBlockingDlgD;AgcmPreLODManagerD;AgcmLODDlgD;AgcmEffectDlgD;agcmAnimationDlgD;AgcmSkillDlgD;AgcmFileListDlgD;AgcmWaterDlgD;AgcmLensFlareD;AgcmTextBoardD;AgcmTunerD;AgcmObjectTypeDlgD;AgpmEventMasterySpecializeD;AgcmGrassD;AgcmDynamicLightmapD;AgpmEventBankD;AgcmEventBankD;AgpmEventItemConvertD;AgcmEventItemConvertD;AgpmEventGuildD;AgcmEventGuildD;AcuRpMTextureD;AcuRpUVAnimDataD;d3dx9.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <GenerateMapFile>true</GenerateMapFile>
+      <IgnoreAllDefaultLibraries>false</IgnoreAllDefaultLibraries>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../Bin/Release/MapTool.exe</OutputFile>
+      <ProgramDatabaseFile>../../Bin/Release/MapTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug MFC|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug/MapTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;RWDEBUG;_MAPTOOL_BUILD_ONLY_;USE_MFC;__D_MODELTOOL__;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)SoundLibrary\FMOD\Include;$(SolutionDir)SoundLibrary\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>AgcmDialogsD.lib;ApmDialogsD.lib;AgcModulesD_MFC.lib;rtfsyst.lib;RtRay.lib;RtRAS.lib;RpSpline.lib;RpMorph.lib;RtWing.lib;RtGCond.lib;RpLODAtm.lib;RtPITexD.lib;RtQuat.lib;RpSkin.lib;RtAnim.lib;RpHAnim.lib;rpusrdat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rpworld.lib;rwcore.lib;rplogo.lib;winmm.lib;rtdict.lib;rpuvanim.lib;rprandom.lib;rppvs.lib;rtbary.lib;libfreetype.lib;PatchZipLibD.lib;Imagehlp.lib;angelscriptd.lib;rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;fmodex_vc.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)rw/lib/debug;$(SolutionDir)lib/debug;$(SolutionDir)lib/debug/STLPort_32bit;$(SolutionDir)SoundLibrary\FMOD\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcd;libcp;libcpd;libcmt;libcmtd;nafxcwd;d3dx9.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <GenerateMapFile>true</GenerateMapFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../bin/MapTool_Debug.exe</OutputFile>
+      <ProgramDatabaseFile>../../bin/MapTool_Debug.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <PostBuildEvent>
+      <Command>echo Map 파일 카피
+copy debug\MapTool_debug.map ..\..\bin\MapTool_Debug.map
+</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug/MapTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;RWDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\ALEF\RW\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>AgcmDialogsD.lib;ApmDialogsD.lib;AgcModulesD_MFC.lib;rtfsyst.lib;RtRay.lib;RtRAS.lib;RpSpline.lib;RpMorph.lib;RtWing.lib;RtGCond.lib;RpLODAtm.lib;RtPITexD.lib;RtQuat.lib;RpSkin.lib;RtAnim.lib;RpHAnim.lib;rpusrdat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rpworld.lib;rwcore.lib;rplogo.lib;winmm.lib;rtdict.lib;rpuvanim.lib;rprandom.lib;rppvs.lib;rtbary.lib;libfreetype.lib;PatchZipLibD.lib;Imagehlp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\ALEF\RW\LIB\DEBUG;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcd;libcp;libcpd;libcmt;libcmtd;nafxcwd;d3dx9.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <GenerateMapFile>true</GenerateMapFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../bin/MapTool_Debug.exe</OutputFile>
+      <ProgramDatabaseFile>C:\ALEF\bin\MapTool_Debug.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <PostBuildEvent>
+      <Command>echo Map 파일 카피
+copy debug\MapTool_debug.map ..\..\bin\MapTool_Debug.map
+</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/MapTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_MAPTOOL_BUILD_ONLY_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\ALEF\RW\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>AgcmDialogs.lib;ApmDialogs.lib;AgcModules_MFC.lib;rtfsyst.lib;RtRay.lib;RtRAS.lib;RpSpline.lib;RpMorph.lib;RtWing.lib;RtGCond.lib;RpLODAtm.lib;RtPITexD.lib;RtQuat.lib;RpSkin.lib;RtAnim.lib;RpHAnim.lib;rpusrdat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rpworld.lib;rwcore.lib;rplogo.lib;winmm.lib;rtdict.lib;rpuvanim.lib;rprandom.lib;rppvs.lib;rtbary.lib;libfreetype.lib;PatchZipLib.lib;Imagehlp.lib;angelscript.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\ALEF\RW\LIB\RELEASE;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcp;ApBaseD;AuIniManagerD;ApMemoryD;AuProfileManagerD;ApModuleD;AuPacketD;ApAdminD;ApmMapD;AgpmFactorsD;AuExcelTxtLibD;AgpmCharacterD;ApmOcTreeD;ApmObjectD;AgpmGridD;AuRandomNumberGeneratorD;AgpmItemD;AgpmUnionD;AgpmPartyD;AuGenerateIDD;ApmEventManagerD;AgpmEventProductD;AcClientSocketD;AgcModuleD;AgcmConnectManagerD;AcuObjectD;AgcmResourceLoaderD;AcuFrameMemoryD;AcuIMDrawD;AgcmOcTreeD;AgcmRenderD;AgcmMapD;AgcmAnimationD;AgcmShadowD;AgcmShadow2D;AgcmLODManagerD;AgcmFontD;AgcmSoundD;AuTickCounterD;AcuTextureD;AgcmUIControlD;AgcmObjectD;AgcmCharacterD;AgcmEventManagerD;AgcmEventProductD;AgpmItemConvertD;AgpmDropItemD;AgcmItemD;AgpmTimerD;AgpmEventNatureD;AgcmEffectD;AgcmEventNatureD;AgpmEventSpawnD;AgpmEventTeleportD;AgpmEventNPCDialogD;AgpmEventNPCTradeD;AgcmEventNPCTradeD;ApmEventManagerDlgD;AgcmEventNPCDialogDlgD;AgcmEventNPCTradeDlgD;AgcmFactorsDlgD;AgpmSkillD;AgcmSkillD;AgpmPathFindD;AgpmAI2D;AgcmAI2DlgD;AgcmEventSpawnDlgD;AgcmEventTeleportDlgD;AgpmAID;AgcmCameraD;AgcmWaterD;AgcaEffectDataD;AgcmEventEffectD;AgpmShrineD;AgcmShrineDlgD;AgcmEventNatureDlgD;AgcmBlockingDlgD;AgcmPreLODManagerD;AgcmLODDlgD;AgcmEffectDlgD;agcmAnimationDlgD;AgcmSkillDlgD;AgcmFileListDlgD;AgcmWaterDlgD;AgcmLensFlareD;AgcmTextBoardD;AgcmTunerD;AgcmObjectTypeDlgD;AgpmEventMasterySpecializeD;AgcmGrassD;AgcmDynamicLightmapD;AgpmEventBankD;AgcmEventBankD;AgpmEventItemConvertD;AgcmEventItemConvertD;AgpmEventGuildD;AgcmEventGuildD;AcuRpMTextureD;AcuRpUVAnimDataD;d3dx9.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <GenerateMapFile>true</GenerateMapFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../Bin/Release/MapTool.exe</OutputFile>
+      <ProgramDatabaseFile>../../Bin/Release/MapTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AdjustHeightDlg.cpp" />
+    <ClCompile Include="AlefMapDocument.cpp" />
+    <ClCompile Include="AlefToolBar.cpp" />
+    <ClCompile Include="BobbyUtil.cpp" />
+    <ClCompile Include="ChildView.cpp" />
+    <ClCompile Include="ClipPlaneSetDlg.cpp" />
+    <ClCompile Include="ConstManager.cpp" />
+    <ClCompile Include="ConvertTextureDlg.cpp" />
+    <ClCompile Include="DDSConvertDlg.cpp" />
+    <ClCompile Include="EventNatureChangeFilterDlg.cpp" />
+    <ClCompile Include=".\FindObjectSettingDlg.cpp" />
+    <ClCompile Include="GrassSetDlg.cpp" />
+    <ClCompile Include="HtmlWnd.cpp" />
+    <ClCompile Include="KeyReferenceDlg.cpp" />
+    <ClCompile Include="LoginDlg.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="MapSelectStatic.cpp" />
+    <ClCompile Include="MapTool.cpp" />
+    <ClCompile Include=".\NatureEffectDlg.cpp" />
+    <ClCompile Include="NPCNameDlg.cpp" />
+    <ClCompile Include="ObjectBrushSettingDlg.cpp" />
+    <ClCompile Include=".\PositionDlg.cpp" />
+    <ClCompile Include="RenderWare.cpp" />
+    <ClCompile Include="RgbSelectStatic.cpp" />
+    <ClCompile Include=".\SpawnDataLoad.cpp" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug MFC|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="UIMiniMapWnd.cpp" />
+    <ClCompile Include="UIOutputWnd.cpp" />
+    <ClCompile Include="UITileList_MapTabWnd.cpp" />
+    <ClCompile Include="UITileList_ObjectTabWnd.cpp" />
+    <ClCompile Include="UITileList_TileTabWnd.cpp" />
+    <ClCompile Include="UITileListWnd.cpp" />
+    <ClCompile Include="WaterHeightDlg.cpp" />
+    <None Include="res\alpha.bmp" />
+    <None Include="res\ambient.ico" />
+    <None Include="res\anim.ico" />
+    <None Include="res\background.bmp" />
+    <None Include="res\backgroundforEvent.bmp" />
+    <None Include="res\Blocking_Plugin.bmp" />
+    <None Include="res\camera.ico" />
+    <None Include="res\clump.ico" />
+    <None Include="res\color.bmp" />
+    <None Include="res\colortable.bmp" />
+    <None Include="res\cursor1.cur" />
+    <None Include="res\directional.ico" />
+    <None Include="res\hsv_tabl.bmp" />
+    <None Include="res\HSV_Table.bmp" />
+    <None Include="res\MapTool.ico" />
+    <None Include="res\MapTool.rc2" />
+    <None Include="res\snapto.ico" />
+    <None Include="res\softspot.ico" />
+    <None Include="res\Splash.bmp" />
+    <None Include="res\spotlight.ico" />
+    <None Include="res\Toolbar.bmp" />
+    <None Include="res\toolbar1.bmp" />
+    <None Include="res\TOOLBAT_ICON_DOWN.bmp" />
+    <None Include="res\TOOLBAT_ICON_UP.bmp" />
+    <None Include="res\trash.ico" />
+    <None Include="res\world.ico" />
+    <None Include="res\zdolly.bmp" />
+    <None Include="res\노멀셀렉트.bmp" />
+    <None Include="res\섭디비전셀렉트.bmp" />
+    <None Include="res\섭디비전언셀렉트.bmp" />
+    <None Include="res\알파셀렉트.bmp" />
+    <None Include="res\오브젝트셀렉트.bmp" />
+    <None Include="res\오브젝트언셀렉트.bmp" />
+    <None Include="res\지오메트리셀렉트.bmp" />
+    <None Include="res\지오메트리언셀렉트.bmp" />
+    <None Include="res\타일선택이미지.bmp" />
+    <None Include="res\타일선택이미지2.bmp" />
+    <None Include="res\타일셀렉트.bmp" />
+    <None Include="res\타일언셀렉트.bmp" />
+    <None Include="res\타일창타일.bmp" />
+    <None Include="res\타일카테고리셀렉트.bmp" />
+    <None Include="res\타일카테고리언셀렉트.bmp" />
+    <None Include="res\통짜셀렉트.bmp" />
+    <None Include="res\플로트셀렉트.bmp" />
+    <ClCompile Include="MyEngine.cpp" />
+    <ClInclude Include="MyEngine.h" />
+    <ClCompile Include="MainWindow.cpp" />
+    <ClInclude Include="MainWindow.h" />
+    <ClInclude Include="MapToolConst.h" />
+    <ClCompile Include="HeightMap.cpp" />
+    <ClInclude Include="HeightMap.h" />
+    <ResourceCompile Include="MapTool.rc" />
+    <ClInclude Include="resource.h" />
+    <ClCompile Include="AtomicFilterDlg.cpp" />
+    <ClInclude Include="AtomicFilterDlg.h" />
+    <ClCompile Include="ConstDlg.cpp" />
+    <ClInclude Include="ConstDlg.h" />
+    <ClCompile Include="EditConsoleDlg.cpp" />
+    <ClInclude Include="EditConsoleDlg.h" />
+    <ClCompile Include="ExportDlg.cpp" />
+    <ClInclude Include="ExportDlg.h" />
+    <ClCompile Include="HSVControlStatic.cpp" />
+    <ClInclude Include="HSVControlStatic.h" />
+    <ClCompile Include="MapSelectDlg.cpp" />
+    <ClInclude Include="MapSelectDlg.h" />
+    <ClCompile Include="ObjectDialog.cpp" />
+    <ClInclude Include="ObjectDialog.h" />
+    <ClCompile Include="ObjectPropertiesDlg.cpp" />
+    <ClInclude Include="ObjectPropertiesDlg.h" />
+    <ClCompile Include="OptionDialog.cpp" />
+    <ClInclude Include="OptionDialog.h" />
+    <ClCompile Include="PortionStatic.cpp" />
+    <ClInclude Include="PortionStatic.h" />
+    <ClCompile Include="PrelightAdjustDlg.cpp" />
+    <ClInclude Include="PrelightAdjustDlg.h" />
+    <ClCompile Include="ProgressDlg.cpp" />
+    <ClInclude Include="ProgressDlg.h" />
+    <ClCompile Include="RgbSelectDlg.cpp" />
+    <ClInclude Include="RgbSelectDlg.h" />
+    <ClCompile Include=".\RoughDisplayDlg.cpp" />
+    <ClInclude Include=".\RoughDisplayDlg.h" />
+    <ClCompile Include="RoughMapGenerateDlg.cpp" />
+    <ClInclude Include="RoughMapGenerateDlg.h" />
+    <ClCompile Include="SaveDlg.cpp" />
+    <ClInclude Include="SaveDlg.h" />
+    <ClCompile Include="SectorCreateDlg.cpp" />
+    <ClInclude Include="SectorCreateDlg.h" />
+    <ClCompile Include="SkyTemplatePreviewDlg.cpp" />
+    <ClInclude Include="SkyTemplatePreviewDlg.h" />
+    <ClCompile Include="SkyValueChangeDlg.cpp" />
+    <ClInclude Include="SkyValueChangeDlg.h" />
+    <ClCompile Include="SplashDlg.cpp" />
+    <ClInclude Include="SplashDlg.h" />
+    <ClCompile Include="SubDivisionDlg.cpp" />
+    <ClInclude Include="SubDivisionDlg.h" />
+    <ClCompile Include="TileEditCategoryDlg.cpp" />
+    <ClInclude Include="TileEditCategoryDlg.h" />
+    <ClCompile Include="TileNameEditDlg.cpp" />
+    <ClInclude Include="TileNameEditDlg.h" />
+    <ClCompile Include="UITileList_EditTileDlg.cpp" />
+    <ClInclude Include="UITileList_EditTileDlg.h" />
+    <ClCompile Include="UndoManager.cpp" />
+    <ClInclude Include="UndoManager.h" />
+    <ClCompile Include=".\BossSpawnDlg.cpp" />
+    <ClInclude Include=".\BossSpawnDlg.h" />
+    <ClCompile Include=".\Plugin_AmbOcclMap.cpp" />
+    <ClInclude Include=".\Plugin_AmbOcclMap.h" />
+    <ClCompile Include="Plugin_BitmapExport.cpp" />
+    <ClInclude Include="Plugin_BitmapExport.h" />
+    <ClCompile Include="Plugin_Blocking.cpp" />
+    <ClInclude Include="Plugin_Blocking.h" />
+    <ClCompile Include=".\Plugin_BossSpawn.cpp" />
+    <ClInclude Include=".\Plugin_BossSpawn.h" />
+    <ClCompile Include="Plugin_CameraWalk.cpp" />
+    <ClInclude Include="Plugin_CameraWalk.h" />
+    <ClCompile Include=".\Plugin_GeometryEffect.cpp" />
+    <ClInclude Include=".\Plugin_GeometryEffect.h" />
+    <ClCompile Include="Plugin_Grass.cpp" />
+    <ClInclude Include="Plugin_Grass.h" />
+    <ClCompile Include=".\Plugin_LineBlock.cpp" />
+    <ClInclude Include=".\Plugin_LineBlock.h" />
+    <ClCompile Include=".\Plugin_LoadBlock.cpp" />
+    <ClInclude Include=".\Plugin_LoadBlock.h" />
+    <ClCompile Include=".\Plugin_MonsterPath.cpp" />
+    <ClInclude Include=".\Plugin_MonsterPath.h" />
+    <ClCompile Include=".\Plugin_NatureEffect.cpp" />
+    <ClInclude Include=".\Plugin_NatureEffect.h" />
+    <ClCompile Include=".\Plugin_NoLayer.cpp" />
+    <ClInclude Include=".\Plugin_NoLayer.h" />
+    <ClCompile Include="Plugin_NPC.cpp" />
+    <ClInclude Include="Plugin_NPC.h" />
+    <ClCompile Include=".\Plugin_PathEditor.cpp" />
+    <ClInclude Include=".\Plugin_PathEditor.h" />
+    <ClCompile Include=".\Plugin_PointLight.cpp" />
+    <ClInclude Include=".\Plugin_PointLight.h" />
+    <ClCompile Include="Plugin_TextureInfo.cpp" />
+    <ClInclude Include="Plugin_TextureInfo.h" />
+    <ClCompile Include="Plugin_Water.cpp" />
+    <ClInclude Include="Plugin_Water.h" />
+    <ClCompile Include="UITileList_Others.cpp" />
+    <ClInclude Include="UITileList_Others.h" />
+    <ClCompile Include="UITileList_PluginBase.cpp" />
+    <ClInclude Include="UITileList_PluginBase.h" />
+    <ClCompile Include="BugSlay\BSUFunctions.cpp" />
+    <ClInclude Include="BugSlay\BugslayerUtil.h" />
+    <ClCompile Include="BugSlay\CrashHandler.cpp" />
+    <ClInclude Include="BugSlay\CrashHandler.h" />
+    <ClCompile Include="BugSlay\GetLoadedModules.cpp" />
+    <ClInclude Include="BugSlay\Internal.h" />
+    <ClCompile Include="BugSlay\IsNT.cpp" />
+    <ClCompile Include="BugSlay\NT4ProcessInfo.cpp" />
+    <ClCompile Include="BugSlay\PCH.cpp" />
+    <ClInclude Include="BugSlay\PCH.h" />
+    <ClInclude Include="BugSlay\SymbolEngine.h" />
+    <ClCompile Include="BugSlay\TLHELPProcessInfo.cpp" />
+    <ClInclude Include="BugSlay\WarningsOff.h" />
+    <ClInclude Include="BugSlay\WarningsOn.h" />
+    <ClInclude Include=".\DIBAPI.h" />
+    <ClCompile Include=".\DIBUTIL.cpp" />
+    <ClInclude Include=".\DIBUTIL.h" />
+    <ClCompile Include="DungeonTemplateEditDlg.cpp" />
+    <ClInclude Include="DungeonTemplateEditDlg.h" />
+    <ClCompile Include="DungeonToolBar.cpp" />
+    <ClInclude Include="DungeonToolBar.h" />
+    <ClCompile Include="DungeonWnd.cpp" />
+    <ClInclude Include="DungeonWnd.h" />
+    <ClCompile Include=".\AmbOcclMap\AmbOcclMap.cpp" />
+    <ClInclude Include=".\AmbOcclMap\AmbOcclMap.h" />
+    <ClCompile Include=".\AxisManager.cpp" />
+    <ClInclude Include=".\AxisManager.h" />
+    <ClInclude Include="AdjustHeightDlg.h" />
+    <ClInclude Include="AlefMapDocument.h" />
+    <ClInclude Include="AlefToolBar.h" />
+    <ClInclude Include="BobbyUtil.h" />
+    <ClInclude Include="ChildView.h" />
+    <ClInclude Include="ClipPlaneSetDlg.h" />
+    <ClInclude Include="ConstManager.h" />
+    <ClInclude Include="ConvertTextureDlg.h" />
+    <ClInclude Include="DDSConvertDlg.h" />
+    <ClInclude Include="EventNatureChangeFilterDlg.h" />
+    <ClInclude Include=".\FindObjectSettingDlg.h" />
+    <ClInclude Include="GrassSetDlg.h" />
+    <ClInclude Include="HtmlWnd.h" />
+    <ClInclude Include="KeyReferenceDlg.h" />
+    <ClInclude Include="LoginDlg.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="MapSelectStatic.h" />
+    <ClInclude Include="MapTool.h" />
+    <ClInclude Include=".\NatureEffectDlg.h" />
+    <ClInclude Include="NPCNameDlg.h" />
+    <ClInclude Include="ObjectBrushSettingDlg.h" />
+    <ClInclude Include=".\PositionDlg.h" />
+    <ClInclude Include="RenderWare.h" />
+    <ClInclude Include="RgbSelectStatic.h" />
+    <ClInclude Include=".\SpawnDataLoad.h" />
+    <ClInclude Include="StdAfx.h" />
+    <ClInclude Include="UIMiniMapWnd.h" />
+    <ClInclude Include="UIOutputWnd.h" />
+    <ClInclude Include="UITileList_MapTabWnd.h" />
+    <ClInclude Include="UITileList_ObjectTabWnd.h" />
+    <ClInclude Include="UITileList_TileTabWnd.h" />
+    <ClInclude Include="UITileListWnd.h" />
+    <ClInclude Include="WaterHeightDlg.h" />
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

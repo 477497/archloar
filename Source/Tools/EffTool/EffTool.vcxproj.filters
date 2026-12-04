@@ -1,0 +1,400 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Dialog">
+      <UniqueIdentifier>{3BF721E4-5376-528D-B864-7772553A5EA2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dialog\Base">
+      <UniqueIdentifier>{660F927F-7A18-5B07-94C9-B09951DA9CFC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dialog\UseDialog">
+      <UniqueIdentifier>{AF624E55-4087-5D52-B76A-B988B161B067}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{850B8AAD-1B84-5F28-BD88-04114C4066E5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{B1CB31B6-CC2F-5FE1-84B5-83733A093E10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0F7C3EF2-A953-5789-B757-19BF4110D5F4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Util">
+      <UniqueIdentifier>{51F4BEC1-F763-505F-ABCF-4B181BD7FAB3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XTPPropertyGridItemCustum">
+      <UniqueIdentifier>{571568EF-EBA6-5139-874F-5B9B58AE565E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XTPPropertyGridItemCustum\EffAnim">
+      <UniqueIdentifier>{55E4F0BA-4E8F-58D5-8AE5-5ABF51DE1B03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XTPPropertyGridItemCustum\EffBase">
+      <UniqueIdentifier>{E705EB5B-A5C2-50F1-865C-6141427A8966}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XTPPropertyGridItemCustum\EffETC">
+      <UniqueIdentifier>{6C587FF4-DA91-5397-80D4-8E66E34B402F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BrowserView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ChildFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\Dlg_PostFX.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EdtView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EffTool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EffToolDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EffToolView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ToolOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\XTPPropertyGridItemCustum\XTPGI_Camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\XTPPropertyGridItemCustum\XTPGI_PostFX.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include="BrowserView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChildFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Dlg_PostFX.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EdtView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EffTool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EffToolDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EffToolView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolOption.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\XTPPropertyGridItemCustum\XTPGI_Camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\XTPPropertyGridItemCustum\XTPGI_PostFX.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <None Include="res\bitmap1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\bmp00001.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\EffTool.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ResourceCompile Include="EffTool.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+    <None Include="res\EffTool.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\EffToolDoc.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ClInclude Include="Resource.h">
+      <Filter>Resource Files</Filter>
+    </ClInclude>
+    <None Include="res\Toolbar.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\toolbar1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ClCompile Include=".\Util\Arrow.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\Arrow.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\Axis.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\Axis.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\BitmapLoader.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\BitmapLoader.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\Camera.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\Camera.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Util\d3dutil.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Util\dxutil.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Util\EffUt_Geo.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\EffUt_HFMap.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\EffUt_HFMap.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\EffUt_Vtx.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\EffUt_Vtx.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\Grid.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\Grid.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\MainWindow.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\MainWindow.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\MyEngine.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\MyEngine.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\PickUser.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\PickUser.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\RenderWare.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\RenderWare.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\ShowFrm.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\ShowFrm.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Util\Singleton.hpp">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_EffSet.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffETC</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_EffSet.h">
+      <Filter>XTPPropertyGridItemCustum\EffETC</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_UINT.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffETC</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_UINT.h">
+      <Filter>XTPPropertyGridItemCustum\EffETC</Filter>
+    </ClInclude>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPPropertyGridItemEnum.h">
+      <Filter>XTPPropertyGridItemCustum\EffETC</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Board.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Board.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_EffBase.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_EffBase.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Light.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Light.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_MFrm.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_MFrm.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Obj.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Obj.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_PSys.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_PSys.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_PSysSBH.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_PSysSBH.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Sound.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Sound.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Tail.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Tail.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClInclude Include=".\XTPPropertyGridItemCustum\XTPGI_TerrainBoard.h">
+      <Filter>XTPPropertyGridItemCustum\EffBase</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_AColr.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffAnim</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_AColr.h">
+      <Filter>XTPPropertyGridItemCustum\EffAnim</Filter>
+    </ClInclude>
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Anim.cpp">
+      <Filter>XTPPropertyGridItemCustum\EffAnim</Filter>
+    </ClCompile>
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Anim.h">
+      <Filter>XTPPropertyGridItemCustum\EffAnim</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Dlg\Dlg_Effbase.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\Dlg_Effbase.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\Dlg_EffRenderBase.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include="Dlg\Dlg_EffRenderBase.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Dlg\Dlg_Newanimitem.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\Dlg_Newanimitem.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Dlg\Dlg_Neweffanim.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\Dlg_Neweffanim.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Dlg\Dlg_Texuvselect.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\Dlg_Texuvselect.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\DlgEdit.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgEdit.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\DlgListEffSet.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgListEffSet.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Dlg\DlgNewDpnd.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\DlgNewDpnd.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\DlgNewEffBase.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\DlgNewEffBase.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\DlgNewEffSet.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgNewEffSet.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\DlgStaticPropGrid.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgStaticPropGrid.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\DlgTreeEffSet.cpp">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgTreeEffSet.h">
+      <Filter>Dialog\UseDialog</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\DlgList.cpp">
+      <Filter>Dialog\Base</Filter>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgList.h">
+      <Filter>Dialog\Base</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\DlgStatic.cpp">
+      <Filter>Dialog\Base</Filter>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgStatic.h">
+      <Filter>Dialog\Base</Filter>
+    </ClInclude>
+    <ClCompile Include="Dlg\DlgTree.cpp">
+      <Filter>Dialog\Base</Filter>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgTree.h">
+      <Filter>Dialog\Base</Filter>
+    </ClInclude>
+    <None Include="ReadMe.txt" />
+    <ClCompile Include="StdAfx.cpp" />
+    <ClInclude Include="StdAfx.h" />
+  </ItemGroup>
+</Project>

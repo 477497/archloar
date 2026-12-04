@@ -1,0 +1,25 @@
+# 构建产物
+Bin/
+Debug/
+Release/
+Obj/
+Debug MFC/
+Release MFC/
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.obj
+*.pch
+*.res
+*.tlog
+*.log
+
+# IDE 本地文件
+.vs/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.VC.db
+*.VC.opendb

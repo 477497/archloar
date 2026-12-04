@@ -81,6 +81,11 @@
 #undef _STLP_NATIVE_CPP_C_INCLUDE_PATH
 #define _STLP_NATIVE_CPP_C_INCLUDE_PATH _STLP_NATIVE_INCLUDE_PATH
 */
+/* VS2015+ (UCRT): C headers such as <string.h> are in Windows Kits\10\Include\<ver>\ucrt, not in the MSVC include dir */
+#if defined (_MSC_VER) && (_MSC_VER >= 1900)
+#  undef _STLP_NATIVE_C_INCLUDE_PATH
+#  define _STLP_NATIVE_C_INCLUDE_PATH ../ucrt
+#endif
 /* same for C headers like <string.h> */
 /*
 #undef _STLP_NATIVE_C_INCLUDE_PATH

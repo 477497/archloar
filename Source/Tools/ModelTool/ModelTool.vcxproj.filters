@@ -1,0 +1,388 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Dialog">
+      <UniqueIdentifier>{19739716-6B67-5585-AC82-280822AA0136}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dialog\Dialog_H">
+      <UniqueIdentifier>{BAEDF5E5-08E0-5132-9155-5B7A73FAFB47}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dialog\Dialog_S">
+      <UniqueIdentifier>{FF449695-8848-5DCF-AE59-66684EDFDE53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MFC class">
+      <UniqueIdentifier>{50BEF5CC-4C17-5C52-BB60-51649D1D4798}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MFC class\Attribute">
+      <UniqueIdentifier>{16DF9335-553E-5C5A-ADBA-F72B98CE9629}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MFC class\Custom">
+      <UniqueIdentifier>{368C9D02-8779-5BEF-A70C-59F498CB287B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main">
+      <UniqueIdentifier>{6CA5F4F0-511E-536A-B9E3-19D1BEDF4E88}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\Header Files">
+      <UniqueIdentifier>{7877E815-8E57-5A9C-8BEC-898D918D4505}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\Resource Files">
+      <UniqueIdentifier>{9EFC3731-3327-52D6-B4A7-3D4FD61CB1DF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\Resource Files\Rsc">
+      <UniqueIdentifier>{2274EFB8-5CE0-5A84-9230-83723644B0F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\Source Files">
+      <UniqueIdentifier>{7348C61D-7F35-5C9A-B980-1ABF35C8C340}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\Source Files\AMT">
+      <UniqueIdentifier>{4066BBD5-142E-506E-892F-90959B989C63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Util">
+      <UniqueIdentifier>{7BC6DA2C-1F17-5824-9A4B-93CB0D1E4258}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AgcEngineChild.cpp">
+      <Filter>Main\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelTool.cpp">
+      <Filter>Main\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelToolDlg.cpp">
+      <Filter>Main\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_AddObject.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_Animation.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_Blocking.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_Camera.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_EditEquipments.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_Initialize.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_LOD.CPP">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_OpenDetailInfo.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_PropertyFunction.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_Release.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_Render.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_Save.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_SetObject.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_ToolFunction.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClCompile Include="AMT_Update.cpp">
+      <Filter>Main\Source Files\AMT</Filter>
+    </ClCompile>
+    <ClInclude Include="AgcEngineChild.h">
+      <Filter>Main\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelTool.h">
+      <Filter>Main\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelToolDlg.h">
+      <Filter>Main\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolDefine.h">
+      <Filter>Main\Header Files</Filter>
+    </ClInclude>
+    <None Include="arrowcop.cur">
+      <Filter>Main\Resource Files</Filter>
+    </None>
+    <None Include="res\cursor1.cur">
+      <Filter>Main\Resource Files</Filter>
+    </None>
+    <None Include="res\icon1.ico">
+      <Filter>Main\Resource Files</Filter>
+    </None>
+    <None Include="res\MenuToolbar.bmp">
+      <Filter>Main\Resource Files</Filter>
+    </None>
+    <None Include="res\MenuToolBar2.bmp">
+      <Filter>Main\Resource Files</Filter>
+    </None>
+    <None Include="res\ModelTool.ico">
+      <Filter>Main\Resource Files</Filter>
+    </None>
+    <None Include="nodrop.cur">
+      <Filter>Main\Resource Files</Filter>
+    </None>
+    <None Include="res\ResourceToolbar.bmp">
+      <Filter>Main\Resource Files</Filter>
+    </None>
+    <None Include=".\res\trunk_only.bmp">
+      <Filter>Main\Resource Files</Filter>
+    </None>
+    <ResourceCompile Include="ModelTool.rc">
+      <Filter>Main\Resource Files\Rsc</Filter>
+    </ResourceCompile>
+    <None Include="res\ModelTool.rc2">
+      <Filter>Main\Resource Files\Rsc</Filter>
+    </None>
+    <ClInclude Include="Resource.h">
+      <Filter>Main\Resource Files\Rsc</Filter>
+    </ClInclude>
+    <ClCompile Include="EventButton.cpp">
+      <Filter>MFC class\Attribute</Filter>
+    </ClCompile>
+    <ClInclude Include="EventButton.h">
+      <Filter>MFC class\Attribute</Filter>
+    </ClInclude>
+    <ClCompile Include="MenuForm.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include="MenuForm.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include="PropertyForm.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include="PropertyForm.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include="PropertyTree.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include="PropertyTree.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include="RenderForm.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include="RenderForm.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include="RenderView.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include="RenderView.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include="ResourceForm.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include="ResourceForm.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include="ResourceTree.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include="ResourceTree.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include="TitleForm.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include="TitleForm.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include="ToolForm.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include="ToolForm.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include=".\TreeCtrlEx.cpp">
+      <Filter>MFC class\Custom</Filter>
+    </ClCompile>
+    <ClInclude Include=".\TreeCtrlEx.h">
+      <Filter>MFC class\Custom</Filter>
+    </ClInclude>
+    <ClCompile Include=".\KeyboardMng.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\KeyboardMng.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include="RenderWare.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include="RenderWare.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ResourceSaver.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\ResourceSaver.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\RWUtil.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\RWUtil.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Singleton.hpp">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include="AnimationDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AttachFaceDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AttachHairDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\CharRideDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="CreateObjectDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\CustomizePreviewDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="DefaultEquipmentsDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\DefaultHeadRenderTypeDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="DetailInfoDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="EditDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="EditEquipmentsDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\EditFaceDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\EditHairDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemTemplateListDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\LightOptionDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\MaterialEditDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="OffsetDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\OpenFilesDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\RenderOptionDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="StringDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include=".\TargetDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClCompile Include="TreeDlg.cpp">
+      <Filter>Dialog\Dialog_S</Filter>
+    </ClCompile>
+    <ClInclude Include="AnimationDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AttachFaceDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AttachHairDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\CharRideDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="CreateObjectDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\CustomizePreviewDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="DefaultEquipmentsDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\DefaultHeadRenderTypeDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="DetailInfoDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="EditDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="EditEquipmentsDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\EditFaceDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\EditHairDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemTemplateListDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\LightOptionDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\MaterialEditDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="OffsetDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\OpenFilesDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\RenderOptionDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="StringDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include=".\TargetDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <ClInclude Include="TreeDlg.h">
+      <Filter>Dialog\Dialog_H</Filter>
+    </ClInclude>
+    <None Include="ReadMe.txt" />
+    <ClCompile Include="StdAfx.cpp" />
+    <ClInclude Include="StdAfx.h" />
+  </ItemGroup>
+</Project>

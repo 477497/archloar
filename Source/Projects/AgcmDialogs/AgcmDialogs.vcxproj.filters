@@ -1,0 +1,907 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AgcmAI2Dlg">
+      <UniqueIdentifier>{7A6261A9-09C9-5E64-B531-36A9525B332B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmAnimationDlg">
+      <UniqueIdentifier>{3E660516-F3BB-57A0-91F8-663B8D3075AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmAnimationDlg\소스 파일">
+      <UniqueIdentifier>{919EA559-6C0F-5240-83EE-438500988AB2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmAnimationDlg\헤더 파일">
+      <UniqueIdentifier>{2FA6095A-E16D-53A1-8858-33D08E8A7B0C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmBlockingDlg">
+      <UniqueIdentifier>{CC0E75F4-3F78-5397-9D79-5F3225D37CF5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmBlockingDlg\소스 파일">
+      <UniqueIdentifier>{1A10EE2A-995D-5002-9128-CCD94DBECA89}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmBlockingDlg\헤더 파일">
+      <UniqueIdentifier>{80523361-B605-5C33-AF5F-E06E613B1B66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmCharacterDlg">
+      <UniqueIdentifier>{CC789E28-6FB1-5F30-83D7-77B2D94317C2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmCharacterDlg\소스 파일">
+      <UniqueIdentifier>{5CAE48C6-8D96-5DCF-87E8-A5ABAADCD390}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmCharacterDlg\헤더 파일">
+      <UniqueIdentifier>{AC2350A0-84DA-5176-BD45-C772FD94C9A4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEffectDlg">
+      <UniqueIdentifier>{C87B7EC9-965B-5E32-86DC-AF3FE93F1BE3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEffectDlg\소스 파일">
+      <UniqueIdentifier>{2CD51280-7C3A-56A4-8329-D0C58870ED1E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEffectDlg\헤더 파일">
+      <UniqueIdentifier>{DA7E9EFC-7A78-5A70-8924-19FAF520BC2A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventAutionDlg">
+      <UniqueIdentifier>{BFCAC989-D779-5B4E-85D6-669BF9FD8712}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventAutionDlg\소스 파일">
+      <UniqueIdentifier>{2F566EBA-79C5-54D4-97EF-AB909E21E4D2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventAutionDlg\헤더 파일">
+      <UniqueIdentifier>{E3699F67-A135-5FB0-9AE9-818DF7C5DD27}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventBindingDlg">
+      <UniqueIdentifier>{4D056C4A-D7E7-57C4-8716-5D164A8A0E0B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventBindingDlg\소스 파일">
+      <UniqueIdentifier>{12438976-7086-5B7B-8D7A-026764953642}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventBindingDlg\헤더 파일">
+      <UniqueIdentifier>{7FA31719-204F-5119-B5A4-FD5ECC8D5D4C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventGachaDlg">
+      <UniqueIdentifier>{A821CCE8-BDCB-559A-82BA-3263632EACFA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventNPCDialogDlg">
+      <UniqueIdentifier>{CE15BED3-24C4-55E7-A836-8B27115EA435}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventNPCDialogDlg\소스 파일">
+      <UniqueIdentifier>{821BB015-831B-5362-BDF9-7D5D1E2AF501}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventNPCDialogDlg\헤더 파일">
+      <UniqueIdentifier>{B0CA704C-BAF5-5521-A7BE-E82492B841AC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventNPCTradeDlg">
+      <UniqueIdentifier>{BE41C4B2-3C51-552D-BDE4-C1E771505672}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventNPCTradeDlg\소스 파일">
+      <UniqueIdentifier>{C80F4825-366E-5D71-80D0-5192B4567588}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventNPCTradeDlg\헤더 파일">
+      <UniqueIdentifier>{6DE13B55-097C-5F60-ADB3-629D8C8E1B07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventNatureDlg">
+      <UniqueIdentifier>{AA963A5A-5FC3-515C-A7DF-FF072C6D18AB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventNatureDlg\소스 파일">
+      <UniqueIdentifier>{D1E0D578-B5C5-589E-9283-24E5399BE4EB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventNatureDlg\헤더 파일">
+      <UniqueIdentifier>{F6028CD8-C161-5479-A4B4-70D0B16D5948}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventProductDlg">
+      <UniqueIdentifier>{E8CE92DF-1A4B-5EFB-83D4-85283B25B13C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventProductDlg\소스 파일">
+      <UniqueIdentifier>{FBA612B6-046F-5CA4-B65E-EE4EC95A6F28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventProductDlg\헤더 파일">
+      <UniqueIdentifier>{255F8D57-4F49-5EEE-A112-CD4099E18F36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventQuestDlg2">
+      <UniqueIdentifier>{0CC8BE6F-4F5B-5F5F-A950-1F8A684A0E2B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventQuestDlg2\소스 파일">
+      <UniqueIdentifier>{F29652B2-C7B1-52D7-B913-0680A4DCCE6A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventQuestDlg2\헤더 파일">
+      <UniqueIdentifier>{E6EE2B0D-B0D4-5A7D-A943-3F9E36D0DD31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventSkillMasterDlg">
+      <UniqueIdentifier>{6F45BB58-FC17-54FA-961B-AACC374116D4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventSkillMasterDlg\소스 파일">
+      <UniqueIdentifier>{A7B083EC-CB76-5EDF-9190-9D77342F6B85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventSkillMasterDlg\헤더 파일">
+      <UniqueIdentifier>{98D44BC8-222D-5DCC-A6E7-6CD6F7A12886}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventSpawnDlg">
+      <UniqueIdentifier>{E436EFC1-4490-577E-9054-7A10BCC656E9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventSpawnDlg\소스 파일">
+      <UniqueIdentifier>{CF6B3B17-8FA3-55BC-8C99-ABA1C07AA83B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventSpawnDlg\헤더 파일">
+      <UniqueIdentifier>{BA84CBEA-EA22-5660-BF92-B0C3823C85B1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventTeleportDlg">
+      <UniqueIdentifier>{095D44CC-3769-573B-9305-0D7408B0F59D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventTeleportDlg\소스 파일">
+      <UniqueIdentifier>{82788E41-FFDB-57C3-AEB0-4153323C42C6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmEventTeleportDlg\헤더 파일">
+      <UniqueIdentifier>{D341A81B-697B-5FBC-B5BB-246BB1B605BD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmFactorsDlg">
+      <UniqueIdentifier>{00A5B001-B150-5FC8-B994-CB8BED8B6B97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmFactorsDlg\소스 파일">
+      <UniqueIdentifier>{3BF0C9BB-0C1D-56EB-93E8-1762A779AA93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmFactorsDlg\헤더 파일">
+      <UniqueIdentifier>{0E6B5A45-1C31-5D57-8332-E3C6B2188504}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmItemDlg">
+      <UniqueIdentifier>{F832DFD8-C146-59F5-A4EA-AA9834F91374}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmItemDlg\소스 파일">
+      <UniqueIdentifier>{5CD370D3-A7D2-5CA7-9B8A-10B3787CDA87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmItemDlg\헤더 파일">
+      <UniqueIdentifier>{756AF1DD-2F50-5B1E-B761-164CDA6F84B8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmLODDlg">
+      <UniqueIdentifier>{B0B62181-C2CF-5C9A-9876-F667EBA3A444}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmLODDlg\소스 파일">
+      <UniqueIdentifier>{86E4D4EC-53E6-598D-B946-5DB614167587}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmLODDlg\헤더 파일">
+      <UniqueIdentifier>{037A431B-6630-5B6E-AE29-AFA8E91D59E3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmObjectDlg">
+      <UniqueIdentifier>{3D6A4884-1ECD-5A3E-9045-F87EB14463A3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmObjectDlg\소스 파일">
+      <UniqueIdentifier>{5BD46210-9F3E-511E-A545-3680965F9B03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmObjectDlg\헤더 파일">
+      <UniqueIdentifier>{B68B0281-8700-5E7E-95A7-649777F45BB6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmObjectTypeDlg">
+      <UniqueIdentifier>{AB202E82-77BE-56A3-8307-AF948BECBF48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmObjectTypeDlg\소스 파일">
+      <UniqueIdentifier>{0851CEED-85BD-54B6-934F-F6DD53BDD706}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmObjectTypeDlg\헤더 파일">
+      <UniqueIdentifier>{D31FDB58-62E2-5945-89AC-2EFEB6517E77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmSetFaceDlg">
+      <UniqueIdentifier>{51FABFF2-1C66-5678-9BB4-55EDA581633F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmSetFaceDlg\소스 파일">
+      <UniqueIdentifier>{5E12DC69-5CCE-596F-95D2-6A0A8A7F4184}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmSetFaceDlg\헤더 파일">
+      <UniqueIdentifier>{45BC0A5F-4731-5D4D-8A5D-6F53FC418BA0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmShrineDlg">
+      <UniqueIdentifier>{CB33A109-D4FC-5295-8337-4FB547C229F2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmShrineDlg\소스 파일">
+      <UniqueIdentifier>{FE496886-0262-5104-9372-27B7BED8A86A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmShrineDlg\헤더 파일">
+      <UniqueIdentifier>{9952BBA5-41B6-5C98-B8CD-837B639D49C8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmSkillDlg">
+      <UniqueIdentifier>{82437DCD-3B89-591A-807D-9C448179002D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmSkillDlg\소스 파일">
+      <UniqueIdentifier>{453ED843-DC91-56F9-B68D-9F081792F33F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmSkillDlg\헤더 파일">
+      <UniqueIdentifier>{4E46534B-FB74-593A-92EB-CFDE5E0D784E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmUDADlg">
+      <UniqueIdentifier>{32646CF5-2401-5204-BC9B-DD46B2B748EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmUDADlg\소스 파일">
+      <UniqueIdentifier>{2D46AB38-ACDF-54E4-9BAA-72F7318562EA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmUDADlg\헤더 파일">
+      <UniqueIdentifier>{2E3DF910-04F9-5F17-ACCE-6038A0A1864B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmWaterDlg">
+      <UniqueIdentifier>{90BBBCB8-266D-5406-9C62-CEEB1A58B56B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmWaterDlg2">
+      <UniqueIdentifier>{D44BE726-2536-51CC-AE78-FB1247873BE2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmWaterDlg2\소스 파일">
+      <UniqueIdentifier>{56E6A896-3C33-544E-8613-6A8D46321E9C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmWaterDlg2\헤더 파일">
+      <UniqueIdentifier>{4C23755E-5B66-5642-96AF-27A7D4935273}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmWaterDlg\소스 파일">
+      <UniqueIdentifier>{2EC95221-52CF-526C-AEE6-AE53A0AB5695}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgcmWaterDlg\헤더 파일">
+      <UniqueIdentifier>{55B91CF7-95D6-5DA5-931B-6C545F137F9B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common">
+      <UniqueIdentifier>{7C1F075D-79AA-5478-836B-674CC9825A30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\AgcmFileListDlg">
+      <UniqueIdentifier>{DEDA7D56-53ED-55B2-9665-ABF22C5EDB64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\AgcmFileListDlg\소스 파일">
+      <UniqueIdentifier>{4210B2EE-9ED9-5B8B-A3D8-4803E309C4F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\AgcmFileListDlg\헤더 파일">
+      <UniqueIdentifier>{FD7A8ED9-7A8A-546A-9C4E-A4C55360A682}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\소스 파일">
+      <UniqueIdentifier>{B5FED4D8-7D1B-5CFC-AF0B-882A657CA4BB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\헤더 파일">
+      <UniqueIdentifier>{92A44BC0-0038-505B-B0B8-3769A90BF356}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{D96801E8-A952-5D13-BD65-3F0AF11A27DD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{876CFE39-AB52-5BB6-B54F-72F032F93115}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{95E1B2CB-9B37-56FD-BE25-B5BA643423D3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\AgcmDialogs.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <None Include=".\AgcmDialogs.def">
+      <Filter>소스 파일</Filter>
+    </None>
+    <ClCompile Include=".\stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ResourceCompile Include=".\AgcmDialogs.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <None Include=".\res\AgcmDialogs.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\bmp233.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\sky_window.bmp">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include=".\res\spoid.cur">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ClInclude Include=".\AgcmBlockingDlg\AgcmBlockingDlg.h">
+      <Filter>AgcmBlockingDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmBlockingDlg\AgcmEditBlockingDlg.h">
+      <Filter>AgcmBlockingDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmBlockingDlg\AgcmInsertBlockingInfoDlg.h">
+      <Filter>AgcmBlockingDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmBlockingDlg\AgcmOpenEditBlockingDlg.h">
+      <Filter>AgcmBlockingDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmBlockingDlg\AgcmBlockingDlg.cpp">
+      <Filter>AgcmBlockingDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmBlockingDlg\AgcmEditBlockingDlg.cpp">
+      <Filter>AgcmBlockingDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmBlockingDlg\AgcmInsertBlockingInfoDlg.cpp">
+      <Filter>AgcmBlockingDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmBlockingDlg\AgcmOpenEditBlockingDlg.cpp">
+      <Filter>AgcmBlockingDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEffectDlg\AgcmEffectConditionDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\AgcmEffectDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\AgcmEffectList.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\AgcmEffectStatusDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\ConditionListDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\EffectDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\EffectHelpDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\EffectListModalDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\RotationDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\ScriptDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\SSConditionListDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEffectDlg\StatusListDlg.h">
+      <Filter>AgcmEffectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEffectDlg\AgcmEffectConditionDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\AgcmEffectDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\AgcmEffectList.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\AgcmEffectStatusDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\ConditionListDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\EffectDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\EffectHelpDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\EffectListModalDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\RotationDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\ScriptDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\SSConditionListDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEffectDlg\StatusListDlg.cpp">
+      <Filter>AgcmEffectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventAuctionDlg\AgcmEventAuctionDlg.h">
+      <Filter>AgcmEventAutionDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventAuctionDlg\AgcmEventAuctionDlgDialog.h">
+      <Filter>AgcmEventAutionDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventAuctionDlg\AgcmEventAuctionDlg.cpp">
+      <Filter>AgcmEventAutionDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventAuctionDlg\AgcmEventAuctionDlgDialog.cpp">
+      <Filter>AgcmEventAutionDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventBindingDlg\AgcmEventBindingDlg.h">
+      <Filter>AgcmEventBindingDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventBindingDlg\AgcmEventBindingPoint.h">
+      <Filter>AgcmEventBindingDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventBindingDlg\AgcmEventBindingDlg.cpp">
+      <Filter>AgcmEventBindingDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventBindingDlg\AgcmEventBindingPoint.cpp">
+      <Filter>AgcmEventBindingDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventNatureDlg\AgcmEventNatureDlg.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\ClipPlaneSetDlg.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\EffectEditDlg.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\EventNatureSettingDlg.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\HSVControlStatic.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\hsvinputdlg.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\ImagePreviewStatic.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\PortionStatic.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\skysettingdlg.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\TemplateNameEditDlg.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\TemplateSelectDlg.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\TextureListStatic.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNatureDlg\TimeSelectStatic.h">
+      <Filter>AgcmEventNatureDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventNatureDlg\AgcmEventNatureDlg.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\ClipPlaneSetDlg.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\EffectEditDlg.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\EventNatureSettingDlg.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\HSVControlStatic.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\hsvinputdlg.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\ImagePreviewStatic.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\PortionStatic.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\skysettingdlg.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\TemplateNameEditDlg.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\TemplateSelectDlg.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\TextureListStatic.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNatureDlg\TimeSelectStatic.cpp">
+      <Filter>AgcmEventNatureDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventNPCDialogDlg\AgcmEventNPCDialogDlg.h">
+      <Filter>AgcmEventNPCDialogDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNPCDialogDlg\AgcmEventNPCDialogSelectTemplateDlg.h">
+      <Filter>AgcmEventNPCDialogDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventNPCDialogDlg\AgcmEventNPCDialogDlg.cpp">
+      <Filter>AgcmEventNPCDialogDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNPCDialogDlg\AgcmEventNPCDialogSelectTemplateDlg.cpp">
+      <Filter>AgcmEventNPCDialogDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventNPCTradeDlg\AgcmEventNPCTradeDlg.h">
+      <Filter>AgcmEventNPCTradeDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventNPCTradeDlg\AgcmEventSelectNPCTradeTemplateDlg.h">
+      <Filter>AgcmEventNPCTradeDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventNPCTradeDlg\AgcmEventNPCTradeDlg.cpp">
+      <Filter>AgcmEventNPCTradeDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventNPCTradeDlg\AgcmEventSelectNPCTradeTemplateDlg.cpp">
+      <Filter>AgcmEventNPCTradeDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventSkillMasterDlg\AgcmEventSkillEventSettingDlg.h">
+      <Filter>AgcmEventSkillMasterDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventSkillMasterDlg\AgcmEventSkillMasterDlg.h">
+      <Filter>AgcmEventSkillMasterDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventSkillMasterDlg\AgcmEventSkillEventSettingDlg.cpp">
+      <Filter>AgcmEventSkillMasterDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventSkillMasterDlg\AgcmEventSkillMasterDlg.cpp">
+      <Filter>AgcmEventSkillMasterDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventSpawnDlg\AgcmDropItemDlg.h">
+      <Filter>AgcmEventSpawnDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventSpawnDlg\AgcmDropTemplateDlg.h">
+      <Filter>AgcmEventSpawnDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventSpawnDlg\AgcmEventSpawnDlg.h">
+      <Filter>AgcmEventSpawnDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventSpawnDlg\AgcmEventSpawnSpawnDlg.h">
+      <Filter>AgcmEventSpawnDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventSpawnDlg\AgcmDropItemDlg.cpp">
+      <Filter>AgcmEventSpawnDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventSpawnDlg\AgcmDropTemplateDlg.cpp">
+      <Filter>AgcmEventSpawnDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventSpawnDlg\AgcmEventSpawnDlg.cpp">
+      <Filter>AgcmEventSpawnDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventSpawnDlg\AgcmEventSpawnSpawnDlg.cpp">
+      <Filter>AgcmEventSpawnDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventTeleportDlg\AgcmEventTeleportDlg.h">
+      <Filter>AgcmEventTeleportDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventTeleportDlg\AgcmTeleportAddEvent.h">
+      <Filter>AgcmEventTeleportDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventTeleportDlg\AgcmTeleportGroup.h">
+      <Filter>AgcmEventTeleportDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventTeleportDlg\AgcmTeleportGroupList.h">
+      <Filter>AgcmEventTeleportDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventTeleportDlg\AgcmTeleportTarget.h">
+      <Filter>AgcmEventTeleportDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventTeleportDlg\AgcmEventTeleportDlg.cpp">
+      <Filter>AgcmEventTeleportDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventTeleportDlg\AgcmTeleportAddEvent.cpp">
+      <Filter>AgcmEventTeleportDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventTeleportDlg\AgcmTeleportGroup.cpp">
+      <Filter>AgcmEventTeleportDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventTeleportDlg\AgcmTeleportGroupList.cpp">
+      <Filter>AgcmEventTeleportDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventTeleportDlg\AgcmTeleportTarget.cpp">
+      <Filter>AgcmEventTeleportDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventProductDlg\AgcmEventProductDlg.h">
+      <Filter>AgcmEventProductDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventProductDlg\EventProduct.h">
+      <Filter>AgcmEventProductDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventProductDlg\AgcmEventProductDlg.cpp">
+      <Filter>AgcmEventProductDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventProductDlg\EventProduct.cpp">
+      <Filter>AgcmEventProductDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmAnimationDlg\AgcmAnimationDlg.cpp">
+      <Filter>AgcmAnimationDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmAnimationDlg\AnimFlagsDlg.cpp">
+      <Filter>AgcmAnimationDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmAnimationDlg\CharacterAnimationDlg.cpp">
+      <Filter>AgcmAnimationDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmAnimationDlg\CharAnimAttachedDataDlg.cpp">
+      <Filter>AgcmAnimationDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmAnimationDlg\CharAnimAttachedSoundDataDlg.cpp">
+      <Filter>AgcmAnimationDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmAnimationDlg\CharAnimCustFlagsDlg.cpp">
+      <Filter>AgcmAnimationDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmAnimationDlg\AgcmAnimationDlg.h">
+      <Filter>AgcmAnimationDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmAnimationDlg\AnimFlagsDlg.h">
+      <Filter>AgcmAnimationDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmAnimationDlg\CharacterAnimationDlg.h">
+      <Filter>AgcmAnimationDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmAnimationDlg\CharAnimAttachedDataDlg.h">
+      <Filter>AgcmAnimationDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmAnimationDlg\CharAnimAttachedSoundDataDlg.h">
+      <Filter>AgcmAnimationDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmAnimationDlg\CharAnimCustFlagsDlg.h">
+      <Filter>AgcmAnimationDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmLODDlg\AgcdLODDlg.h">
+      <Filter>AgcmLODDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmLODDlg\AgcmLODDistanceDlg.h">
+      <Filter>AgcmLODDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmLODDlg\AgcmLODDlg.h">
+      <Filter>AgcmLODDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmLODDlg\LODDlg.h">
+      <Filter>AgcmLODDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmLODDlg\AgcmLODDistanceDlg.cpp">
+      <Filter>AgcmLODDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmLODDlg\AgcmLODDlg.cpp">
+      <Filter>AgcmLODDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmLODDlg\LODDlg.cpp">
+      <Filter>AgcmLODDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmObjectDlg\AgcmObjectDlg.h">
+      <Filter>AgcmObjectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmObjectDlg\ObjectDlg.h">
+      <Filter>AgcmObjectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmObjectDlg\ObjectListDlg.h">
+      <Filter>AgcmObjectDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmObjectDlg\AgcmObjectDlg.cpp">
+      <Filter>AgcmObjectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmObjectDlg\ObjectDlg.cpp">
+      <Filter>AgcmObjectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmObjectDlg\ObjectListDlg.cpp">
+      <Filter>AgcmObjectDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmObjectTypeDlg\AgcmObjectTypeDlg.h">
+      <Filter>AgcmObjectTypeDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmObjectTypeDlg\ObjectTypeDlg.h">
+      <Filter>AgcmObjectTypeDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmObjectTypeDlg\AgcmObjectTypeDlg.cpp">
+      <Filter>AgcmObjectTypeDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmObjectTypeDlg\ObjectTypeDlg.cpp">
+      <Filter>AgcmObjectTypeDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmShrineDlg\AgcmShrineDlg.h">
+      <Filter>AgcmShrineDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmShrineDlg\AgcmShrineSettingDlg.h">
+      <Filter>AgcmShrineDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmShrineDlg\AgcmShrineDlg.cpp">
+      <Filter>AgcmShrineDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmShrineDlg\AgcmShrineSettingDlg.cpp">
+      <Filter>AgcmShrineDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmWaterDlg\AgcmWaterDlg.h">
+      <Filter>AgcmWaterDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmWaterDlg\WaterDlg.h">
+      <Filter>AgcmWaterDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmWaterDlg\AgcmWaterDlg.cpp">
+      <Filter>AgcmWaterDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmWaterDlg\WaterDlg.cpp">
+      <Filter>AgcmWaterDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmWaterDlg2\AgcmWaterDlg2.h">
+      <Filter>AgcmWaterDlg2\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmWaterDlg2\WaterDlg2.h">
+      <Filter>AgcmWaterDlg2\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmWaterDlg2\AgcmWaterDlg2.cpp">
+      <Filter>AgcmWaterDlg2\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmWaterDlg2\WaterDlg2.cpp">
+      <Filter>AgcmWaterDlg2\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventQuestDlg2\AgcmEventQuestDlg2.h">
+      <Filter>AgcmEventQuestDlg2\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmEventQuestDlg2\EventQuest.h">
+      <Filter>AgcmEventQuestDlg2\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventQuestDlg2\AgcmEventQuestDlg2.cpp">
+      <Filter>AgcmEventQuestDlg2\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmEventQuestDlg2\EventQuest.cpp">
+      <Filter>AgcmEventQuestDlg2\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmCharacterDlg\AgcmCharacterDlg.cpp">
+      <Filter>AgcmCharacterDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmCharacterDlg\CharacterDlg.cpp">
+      <Filter>AgcmCharacterDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmCharacterDlg\CharacterTemplateListDlg.cpp">
+      <Filter>AgcmCharacterDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmCharacterDlg\CharCustomFlagsDlg.cpp">
+      <Filter>AgcmCharacterDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmCharacterDlg\AgcmCharacterDlg.h">
+      <Filter>AgcmCharacterDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmCharacterDlg\CharacterDlg.h">
+      <Filter>AgcmCharacterDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmCharacterDlg\CharacterTemplateListDlg.h">
+      <Filter>AgcmCharacterDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmCharacterDlg\CharCustomFlagsDlg.h">
+      <Filter>AgcmCharacterDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmItemDlg\AgcmItemDlg.cpp">
+      <Filter>AgcmItemDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmItemDlg\ItemDlg.cpp">
+      <Filter>AgcmItemDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmItemDlg\ItemListDlg.cpp">
+      <Filter>AgcmItemDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmItemDlg\AgcmItemDlg.h">
+      <Filter>AgcmItemDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmItemDlg\ItemDlg.h">
+      <Filter>AgcmItemDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmItemDlg\ItemListDlg.h">
+      <Filter>AgcmItemDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmSkillDlg\AgcmCharSkillDlg.cpp">
+      <Filter>AgcmSkillDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmSkillDlg\AgcmSkillDlg.cpp">
+      <Filter>AgcmSkillDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmSkillDlg\AgcmSkillTemplateDlg.cpp">
+      <Filter>AgcmSkillDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmSkillDlg\AgcmSkillTemplateListDlg.cpp">
+      <Filter>AgcmSkillDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmSkillDlg\AgcmCharSkillDlg.h">
+      <Filter>AgcmSkillDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmSkillDlg\AgcmSkillDlg.h">
+      <Filter>AgcmSkillDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmSkillDlg\AgcmSkillTemplateDlg.h">
+      <Filter>AgcmSkillDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmSkillDlg\AgcmSkillTemplateListDlg.h">
+      <Filter>AgcmSkillDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\EditDlg.cpp">
+      <Filter>Common\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\EventButton.cpp">
+      <Filter>Common\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\EditDlg.h">
+      <Filter>Common\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\EventButton.h">
+      <Filter>Common\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmFileListDlg\AgcmFileListDlg.h">
+      <Filter>Common\AgcmFileListDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmFileListDlg\FileListDlg.h">
+      <Filter>Common\AgcmFileListDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmFileListDlg\FindFileDlg.h">
+      <Filter>Common\AgcmFileListDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmFileListDlg\AgcmFileListDlg.cpp">
+      <Filter>Common\AgcmFileListDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmFileListDlg\FileListDlg.cpp">
+      <Filter>Common\AgcmFileListDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmFileListDlg\FindFileDlg.cpp">
+      <Filter>Common\AgcmFileListDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmFactorsDlg\AgcmFactorsDlg.h">
+      <Filter>AgcmFactorsDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmFactorsDlg\FactorDlg.h">
+      <Filter>AgcmFactorsDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmFactorsDlg\InputDlg.h">
+      <Filter>AgcmFactorsDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmFactorsDlg\AgcmFactorsDlg.cpp">
+      <Filter>AgcmFactorsDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmFactorsDlg\FactorDlg.cpp">
+      <Filter>AgcmFactorsDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmFactorsDlg\InputDlg.cpp">
+      <Filter>AgcmFactorsDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmUDADlg\AgcmUDADlg.h">
+      <Filter>AgcmUDADlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AgcmUDADlg\MainUDAdlg.h">
+      <Filter>AgcmUDADlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmUDADlg\AgcmUDADlg.cpp">
+      <Filter>AgcmUDADlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AgcmUDADlg\MainUDADlg.cpp">
+      <Filter>AgcmUDADlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\agcmsetfacedlg\AgcmSetFaceDlg.cpp">
+      <Filter>AgcmSetFaceDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\agcmsetfacedlg\SetFace.cpp">
+      <Filter>AgcmSetFaceDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\agcmsetfacedlg\AgcmSetFaceDlg.h">
+      <Filter>AgcmSetFaceDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\agcmsetfacedlg\SetFace.h">
+      <Filter>AgcmSetFaceDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventGachaDlg\AgcmEventGachaDlg.cpp">
+      <Filter>AgcmEventGachaDlg</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventGachaDlg\AgcmEventGachaDlg.h">
+      <Filter>AgcmEventGachaDlg</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmEventGachaDlg\GachaSelectDlg.cpp">
+      <Filter>AgcmEventGachaDlg</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmEventGachaDlg\GachaSelectDlg.h">
+      <Filter>AgcmEventGachaDlg</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmAI2Dlg\AgcmAI2Dialog.cpp">
+      <Filter>AgcmAI2Dlg</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmAI2Dlg\AgcmAI2Dialog.h">
+      <Filter>AgcmAI2Dlg</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmAI2Dlg\AgcmAI2Dlg.cpp">
+      <Filter>AgcmAI2Dlg</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmAI2Dlg\AgcmAI2Dlg.h">
+      <Filter>AgcmAI2Dlg</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmAI2Dlg\AgcmAI2EditTableDlg.cpp">
+      <Filter>AgcmAI2Dlg</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmAI2Dlg\AgcmAI2EditTableDlg.h">
+      <Filter>AgcmAI2Dlg</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AgcmAI2Dlg\AgcmAI2TemplateDlg.cpp">
+      <Filter>AgcmAI2Dlg</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AgcmAI2Dlg\AgcmAI2TemplateDlg.h">
+      <Filter>AgcmAI2Dlg</Filter>
+    </ClInclude>
+    <None Include=".\CharAnimAttachedSoundDataDlg.htm" />
+    <None Include=".\ReadMe.txt" />
+    <None Include=".\SetFace.htm" />
+  </ItemGroup>
+</Project>

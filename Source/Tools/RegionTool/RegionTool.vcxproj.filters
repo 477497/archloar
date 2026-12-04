@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="BugSlay">
+      <UniqueIdentifier>{F4C8FDE7-9941-5A42-8664-C5ADBF3F32E3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{AA3D6612-D42E-5C10-B25C-09BFDBCFD617}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu">
+      <UniqueIdentifier>{5A2C7E0A-4337-5F04-9DAE-7F615FF54152}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Path Dialog">
+      <UniqueIdentifier>{23F96C54-51E1-54CF-AD12-6C1A08C640B3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{22398990-83FE-5FA2-AB32-C3E0878DF939}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E4EC8BBC-FC7C-5FD8-BAA0-804460D147E9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="WorldMap">
+      <UniqueIdentifier>{761C3059-4AC6-5D69-8B4E-9A92D74CB1E9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="EventNatureSettingDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GoToDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LoginDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\RegionSelectDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RegionTool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RegionToolDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RegionViewStatic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\TeleportDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TemplateEditDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\WorldPosExportDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include="EventNatureSettingDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GoToDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LoginDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\RegionSelectDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RegionTool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RegionToolDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RegionViewStatic.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\TeleportDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TemplateEditDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClCompile Include=".\UploadDataDlg.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClInclude Include=".\UploadDataDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\WorldPosExportDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <None Include="res\RegionTool.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ResourceCompile Include="RegionTool.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+    <None Include="res\RegionTool.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ClInclude Include="Resource.h">
+      <Filter>Resource Files</Filter>
+    </ClInclude>
+    <ClCompile Include="RegionMenuDlg.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClInclude Include="RegionMenuDlg.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClCompile Include=".\RTMenuBlock.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClInclude Include=".\RTMenuBlock.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClCompile Include=".\RTMenuDistance.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClInclude Include=".\RTMenuDistance.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClCompile Include="RTMenuRegion.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClInclude Include="RTMenuRegion.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClCompile Include="RTMenuSky.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClInclude Include="RTMenuSky.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClCompile Include="RTMenuSpawn.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClInclude Include="RTMenuSpawn.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\BSUFunctions.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\BugslayerUtil.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\CrashHandler.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\CrashHandler.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\GetLoadedModules.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\Internal.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\IsNT.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClCompile Include="BugSlay\NT4ProcessInfo.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClCompile Include="BugSlay\PCH.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\PCH.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClInclude Include="BugSlay\SymbolEngine.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\TLHELPProcessInfo.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\WarningsOff.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClInclude Include="BugSlay\WarningsOn.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClCompile Include="PathDialog.cpp">
+      <Filter>Path Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="PathDialog.h">
+      <Filter>Path Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ProgressDlg.cpp">
+      <Filter>Path Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include=".\ProgressDlg.h">
+      <Filter>Path Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ItemSelectDlg.cpp">
+      <Filter>WorldMap</Filter>
+    </ClCompile>
+    <ClInclude Include=".\ItemSelectDlg.h">
+      <Filter>WorldMap</Filter>
+    </ClInclude>
+    <ClCompile Include=".\SelectSkySetDlg.cpp">
+      <Filter>WorldMap</Filter>
+    </ClCompile>
+    <ClInclude Include=".\SelectSkySetDlg.h">
+      <Filter>WorldMap</Filter>
+    </ClInclude>
+    <ClCompile Include=".\WorldMapCalcDlg.cpp">
+      <Filter>WorldMap</Filter>
+    </ClCompile>
+    <ClInclude Include=".\WorldMapCalcDlg.h">
+      <Filter>WorldMap</Filter>
+    </ClInclude>
+    <ClCompile Include=".\WorldMapEditDlg.cpp">
+      <Filter>WorldMap</Filter>
+    </ClCompile>
+    <ClInclude Include=".\WorldMapEditDlg.h">
+      <Filter>WorldMap</Filter>
+    </ClInclude>
+    <ClCompile Include=".\WorldMapSelectDlg.cpp">
+      <Filter>WorldMap</Filter>
+    </ClCompile>
+    <ClInclude Include=".\WorldMapSelectDlg.h">
+      <Filter>WorldMap</Filter>
+    </ClInclude>
+    <None Include="ReadMe.txt" />
+    <None Include=".\SelectSkySetDlg.htm" />
+  </ItemGroup>
+</Project>

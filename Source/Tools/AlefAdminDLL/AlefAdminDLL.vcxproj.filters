@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AlefAdminAPI">
+      <UniqueIdentifier>{C26D1AE9-E50D-5AFB-9C2D-F4BBC8E4E1FD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CDataManager">
+      <UniqueIdentifier>{287BA342-0785-569B-BF9A-97064BDFB1DF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{C0C7A61E-4F70-5E03-8048-52BF5235B8F2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{292ABD25-CF36-58C3-B30F-10C23DBFC5C7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{BC3C13DC-EE6D-5EF2-B659-1EA4A90307BF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\AlefAdminAbout.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminCharacter.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminCharMacro.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminGuild.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminItem.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminMain.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminManager.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminNotice.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminOption.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminQuest.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminSkill.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminStringManager.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminTitle.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminUser.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminWC.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\AlefAdminXTExtension.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ConfigManager.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AlefAdminAbout.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminCharacter.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminCharMacro.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminGuild.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminItem.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminMain.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminManager.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminNotice.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminOption.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminQuest.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminSkill.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminStringManager.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminTitle.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminUser.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminWC.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminXTExtension.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ConfigManager.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ResourceCompile Include=".\AlefAdminDLL.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <None Include=".\res\AlefAdminDLL.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ResourceCompile Include=".\AlefAdminDLL_CHN.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include=".\AlefAdminDLL_ENG.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include=".\AlefAdminDLL_JPN.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <ClCompile Include=".\CDataManager.cpp">
+      <Filter>CDataManager</Filter>
+    </ClCompile>
+    <ClInclude Include=".\CDataManager.h">
+      <Filter>CDataManager</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AlefAdminAPI.h">
+      <Filter>AlefAdminAPI</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AlefAdminDLL.cpp">
+      <Filter>AlefAdminAPI</Filter>
+    </ClCompile>
+    <None Include=".\AlefAdminDLL.def">
+      <Filter>AlefAdminAPI</Filter>
+    </None>
+    <ClInclude Include=".\AlefAdminDLL.h">
+      <Filter>AlefAdminAPI</Filter>
+    </ClInclude>
+    <None Include=".\AlefAdminMacro.txt" />
+    <None Include=".\ReadMe.txt" />
+  </ItemGroup>
+</Project>

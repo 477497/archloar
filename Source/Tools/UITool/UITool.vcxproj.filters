@@ -1,0 +1,251 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Dialog">
+      <UniqueIdentifier>{0A73F86D-3CCC-54F3-8D8F-E4A9B128BE28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{DE5D044F-4584-543A-BF55-A2B4A102D479}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{30024F13-892A-50E6-B6AA-24A7ACCDFFA7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Renderware">
+      <UniqueIdentifier>{E2F2CF6D-315F-54E4-A76D-62E308ADC40C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{8E27CE41-2115-596E-B586-CEF29AF1AB4C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{B6DC0D50-9F25-54F8-B6DD-640F668F143C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Window">
+      <UniqueIdentifier>{D110CBB7-EA9D-5AF0-BD2E-88950ED44CF4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ChildView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UIListView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UITool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ResourceCompile Include="UITool.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ClInclude Include="ChildView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UIListView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UITool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <None Include="res\Toolbar.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\toolbar1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\UITool.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\UITool.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ClCompile Include="RenderWare.cpp">
+      <Filter>Renderware</Filter>
+    </ClCompile>
+    <ClInclude Include="RenderWare.h">
+      <Filter>Renderware</Filter>
+    </ClInclude>
+    <ClCompile Include="MyEngine.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClInclude Include="MyEngine.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClCompile Include="MainWindow.cpp">
+      <Filter>Window</Filter>
+    </ClCompile>
+    <ClInclude Include="MainWindow.h">
+      <Filter>Window</Filter>
+    </ClInclude>
+    <ClCompile Include="UITActionDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITActionDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITCustomControlDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITCustomControlDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITDisplayMapDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITDisplayMapDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITEventMapDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITEventMapDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITHotkeyDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITHotkeyDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITMessageMapDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITMessageMapDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITModeDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITModeDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITPropertyPage.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITPropertyPage.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITStatusDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITStatusDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITUserDataDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITUserDataDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWindowProperties.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWindowProperties.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWinPropertyDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWinPropertyDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include=".\UITWPAnimationDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include=".\UITWPAnimationDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPBarDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPBarDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPButtonDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPButtonDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPClockDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPClockDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPComboDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPComboDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPEditDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPEditDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPGridDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPGridDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPListDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPListDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPMapDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPMapDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPScroll.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPScroll.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPSkillTreeDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPSkillTreeDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPStyleDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPStyleDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPTreeDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPTreeDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITWPUIDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITWPUIDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+</Project>

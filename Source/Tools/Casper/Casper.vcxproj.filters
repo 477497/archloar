@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AgcmCasper">
+      <UniqueIdentifier>{6ECF6C90-D2C2-5E40-9594-BAEE97B9974B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dialog">
+      <UniqueIdentifier>{DBE87EF3-0AAB-553A-8B27-4AD4CC62B8BA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{FD9CE5E0-D68C-56F9-8C14-BD50A14DBA46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{4DEC4E26-BE18-5785-A449-2BDEF2569C5F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RenderWare">
+      <UniqueIdentifier>{CD23E4B0-7BB2-568F-B792-FC9253DD7981}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{5376F809-77B9-5AA4-8661-4C71DAB8FAF2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{9734499C-00DB-5832-96F3-8ACBAF6DD276}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Window">
+      <UniqueIdentifier>{9C7F8676-76A5-5EE3-951D-9AB55B1F8EF4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Casper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ResourceCompile Include="Casper.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ClCompile Include="ChildView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UserListView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include="Casper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChildView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UserListView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <None Include="res\Casper.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Casper.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Toolbar.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ClCompile Include="RenderWare.cpp">
+      <Filter>RenderWare</Filter>
+    </ClCompile>
+    <ClInclude Include="RenderWare.h">
+      <Filter>RenderWare</Filter>
+    </ClInclude>
+    <ClCompile Include="MyEngine.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClInclude Include="MyEngine.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClCompile Include="MainWindow.cpp">
+      <Filter>Window</Filter>
+    </ClCompile>
+    <ClInclude Include="MainWindow.h">
+      <Filter>Window</Filter>
+    </ClInclude>
+    <ClCompile Include="TestEnvDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="TestEnvDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="AgcmCasper.cpp">
+      <Filter>AgcmCasper</Filter>
+    </ClCompile>
+    <ClInclude Include="AgcmCasper.h">
+      <Filter>AgcmCasper</Filter>
+    </ClInclude>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+</Project>

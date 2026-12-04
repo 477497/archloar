@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AgsmLoginDB">
+      <UniqueIdentifier>{ADDAA3E4-06D5-5231-9FE0-960EB24CF1F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgsmLoginDB\소스 파일">
+      <UniqueIdentifier>{25CA0416-0C78-583F-847B-FAA2777197E3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AgsmLoginDB\헤더 파일">
+      <UniqueIdentifier>{3B8F8CC4-71DE-5BA0-9ADE-E14D8AE0CD39}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Modules\AServer\AgsmLoginDB\AgsmLoginDB.cpp">
+      <Filter>AgsmLoginDB\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AServer\AgsmLoginDB\AgsmSessionMgr.cpp">
+      <Filter>AgsmLoginDB\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AServer\AgsmLoginDB\AgsmLoginDB.h">
+      <Filter>AgsmLoginDB\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AServer\AgsmLoginDB\AgsmSessionMgr.h">
+      <Filter>AgsmLoginDB\헤더 파일</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

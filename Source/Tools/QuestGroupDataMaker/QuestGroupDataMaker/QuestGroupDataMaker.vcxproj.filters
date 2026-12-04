@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{1CEB93CF-6F19-5573-894A-B9FB7FD51EF4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{F09A9E5B-701A-5D9C-97DA-0AA295F52DBC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{812368DA-4BDC-5471-9202-9B99B6491ACD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\HashMapNPC.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\HashMapTemplate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\QuestGroupDataMaker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\QuestGroupDataMakerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include=".\HashMapNPC.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\HashMapTemplate.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\QuestGroupDataMaker.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\QuestGroupDataMakerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <None Include=".\res\QuestGroupDataMaker.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ResourceCompile Include=".\QuestGroupDataMaker.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+    <None Include=".\res\QuestGroupDataMaker.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include=".\res\QuestGroupDataMaker.manifest" />
+    <None Include=".\ReadMe.txt" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{6C53889C-1351-4446-9D4A-D551BE7214D0}</ProjectGuid>
+    <RootNamespace>MatD3DFxTool</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>MatD3DFxTool</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)bin\</OutDir>
+    <IntDir>$(SolutionDir)Obj\$(Configuration)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)bin\</OutDir>
+    <IntDir>$(SolutionDir)Obj\$(Configuration)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderOutputFile>.\Release/MatD3DFxTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Rw\Include;$(SolutionDir)include;$(ProjectDir)AtlasCreation;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4996;4819;4018;4244;4117;4805;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>d3dx9.lib;User32.lib;Advapi32.lib;Gdi32.lib;dxerr9.lib;rtfsyst.lib;RtRay.lib;rppvs.lib;RtRAS.lib;RpSpline.lib;rprandom.lib;rtbary.lib;RpMorph.lib;RtWing.lib;RtGCond.lib;RpLODAtm.lib;RtPITexD.lib;RtQuat.lib;RpSkin.lib;RtAnim.lib;RpHAnim.lib;rpusrdat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rpworld.lib;rwcore.lib;rplogo.lib;winmm.lib;rtray.lib;rtdict.lib;rpuvanim.lib;rtskinsp.lib;Comdlg32.lib;dbghelp.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)Rw\Lib\release;$(SolutionDir)lib\release;$(SolutionDir)Lib\release\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcd;libcp;libcpd;libcmt;libcmtd;nafxcwd;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>$(OutDir)\$(ProjectName).exe</OutputFile>
+      <ProgramDatabaseFile>../../Bin/MatD3DFxTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <PrecompiledHeaderOutputFile>.\Debug/MatD3DFxTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;RWDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Rw\Include;$(SolutionDir)include;$(ProjectDir)AtlasCreation;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4996;4819;4018;4244;4117;4805;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>d3dx9.lib;User32.lib;Advapi32.lib;Gdi32.lib;dxerr9.lib;rtfsyst.lib;RtRay.lib;rppvs.lib;RtRAS.lib;RpSpline.lib;rprandom.lib;rtbary.lib;RpMorph.lib;RtWing.lib;RtGCond.lib;RpLODAtm.lib;RtPITexD.lib;RtQuat.lib;RpSkin.lib;RtAnim.lib;RpHAnim.lib;rpusrdat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rpworld.lib;rwcore.lib;rplogo.lib;winmm.lib;rtray.lib;rtdict.lib;rpuvanim.lib;rtskinsp.lib;Comdlg32.lib;dbghelp.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)Rw\Lib\Debug;$(SolutionDir)lib\debug;$(SolutionDir)Lib\Debug\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcd;libcp;libcpd;libcmt;libcmtd;nafxcwd;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../bin/MatD3DFxToolD.exe</OutputFile>
+      <ProgramDatabaseFile>../../bin/MatD3DFxToolD.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Control.cpp" />
+    <ClCompile Include="FXUI.cpp" />
+    <ClCompile Include="MatD3DFxTool.cpp" />
+    <ClCompile Include="Scene.cpp" />
+    <ClInclude Include="Control.h" />
+    <ClInclude Include="FXUI.h" />
+    <ClInclude Include="Scene.h" />
+    <None Include="skel\main.ico" />
+    <ResourceCompile Include="skel\win.rc" />
+    <ClCompile Include="skel\camera.c" />
+    <ClInclude Include="skel\camera.h" />
+    <ClCompile Include="skel\menu.c" />
+    <ClInclude Include="skel\menu.h" />
+    <ClCompile Include="skel\mouse.c" />
+    <ClInclude Include="skel\mouse.h" />
+    <ClInclude Include="skel\mousedat.h" />
+    <ClInclude Include="skel\platform.h" />
+    <ClInclude Include="skel\ptrdata.h" />
+    <ClInclude Include="skel\resource.h" />
+    <ClCompile Include="skel\skeleton.c" />
+    <ClInclude Include="skel\skeleton.h" />
+    <ClCompile Include="skel\win.c" />
+    <ClInclude Include="skel\win.h" />
+    <ClCompile Include="DXUTgui\DXUTgui.cpp" />
+    <ClInclude Include="DXUTgui\DXUTgui.h" />
+    <ClCompile Include="DXUTgui\DXUTmisc.cpp" />
+    <ClInclude Include="DXUTgui\DXUTmisc.h" />
+    <ClCompile Include="MemoryManager\mmgr.cpp" />
+    <ClInclude Include="MemoryManager\mmgr.h" />
+    <ClInclude Include="MemoryManager\nommgr.h" />
+    <ClInclude Include="XCrashReport\CrashFileNames.h" />
+    <ClInclude Include="XCrashReport\dbghelp.h" />
+    <ClCompile Include="XCrashReport\ExceptionHandler.cpp" />
+    <ClInclude Include="XCrashReport\ExceptionHandler.h" />
+    <ClCompile Include="XCrashReport\GetWinVer.cpp" />
+    <ClInclude Include="XCrashReport\GetWinVer.h" />
+    <ClCompile Include="XCrashReport\MiniVersion.cpp" />
+    <ClInclude Include="XCrashReport\MiniVersion.h" />
+    <ClCompile Include=".\AtlasCreation\AtlasContainer.cpp" />
+    <ClInclude Include=".\AtlasCreation\AtlasContainer.h" />
+    <ClCompile Include=".\AtlasCreation\CmdLineOptions.cpp" />
+    <ClInclude Include=".\AtlasCreation\CmdLineOptions.h" />
+    <ClCompile Include=".\AtlasCreation\Packer.cpp" />
+    <ClInclude Include=".\AtlasCreation\Packer.h" />
+    <ClInclude Include=".\AtlasCreation\TATypes.h" />
+    <ClCompile Include=".\AtlasCreation\TextureObject.cpp" />
+    <ClInclude Include=".\AtlasCreation\TextureObject.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

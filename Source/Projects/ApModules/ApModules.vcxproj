@@ -1,0 +1,2250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Chinese|Win32">
+      <Configuration>Debug Chinese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Chinese|x64">
+      <Configuration>Debug Chinese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Chinese|Win32">
+      <Configuration>Release Chinese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Chinese|x64">
+      <Configuration>Release Chinese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug EM64T|Win32">
+      <Configuration>Debug EM64T</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug EM64T|x64">
+      <Configuration>Debug EM64T</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release English|Win32">
+      <Configuration>Release English</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release English|x64">
+      <Configuration>Release English</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release EM64T|Win32">
+      <Configuration>Release EM64T</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release EM64T|x64">
+      <Configuration>Release EM64T</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug English|Win32">
+      <Configuration>Debug English</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug English|x64">
+      <Configuration>Debug English</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release MT|Win32">
+      <Configuration>Release MT</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release MT|x64">
+      <Configuration>Release MT</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release EM64T Chinese|Win32">
+      <Configuration>Release EM64T Chinese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release EM64T Chinese|x64">
+      <Configuration>Release EM64T Chinese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Japanese|Win32">
+      <Configuration>Release Japanese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Japanese|x64">
+      <Configuration>Release Japanese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Japanese|Win32">
+      <Configuration>Debug Japanese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Japanese|x64">
+      <Configuration>Debug Japanese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Global|Win32">
+      <Configuration>Release Global</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Global|x64">
+      <Configuration>Release Global</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Global|Win32">
+      <Configuration>Debug Global</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Global|x64">
+      <Configuration>Debug Global</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Taiwan|Win32">
+      <Configuration>Debug Taiwan</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Taiwan|x64">
+      <Configuration>Debug Taiwan</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_Taiwan|Win32">
+      <Configuration>Release_Taiwan</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_Taiwan|x64">
+      <Configuration>Release_Taiwan</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Taiwan|Win32">
+      <Configuration>Release Taiwan</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Taiwan|x64">
+      <Configuration>Release Taiwan</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A5C4630C-E440-4767-87CC-6B53905D260E}</ProjectGuid>
+    <RootNamespace>ApModules</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>ApModules</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release English|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release English|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug English|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug English|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release MT|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release MT|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T Chinese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T Chinese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>NotSet</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Taiwan|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Taiwan|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release English|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release English|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug English|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug English|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release MT|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release MT|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T Chinese|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T Chinese|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|x64'">
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Taiwan|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Taiwan|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;_AREA_KOREA_;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_DEBUG;_LIB;_AREA_KOREA_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>Cdecl</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;APMEMORY_CHECKER;_AREA_KOREA_;USE_MFC;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;NDEBUG;_LIB;_AREA_KOREA_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;_AREA_CHINA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <AdditionalLibraryDirectories>D:\svn\source_repos\branches\releaseCHN\Alef\Lib\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_DEBUG;_LIB;_AREA_CHINA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <AdditionalDependencies>AuDynCodeClientD.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;_AREA_CHINA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;NDEBUG;_LIB;_AREA_CHINA_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_DEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:EM64T %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release English|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;_AREA_WESTERN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release English|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;NDEBUG;_LIB;_AREA_WESTERN_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;NDEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:EM64T %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug English|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;_AREA_WESTERN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug English|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_DEBUG;_LIB;_AREA_WESTERN_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release MT|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;_AREA_KOREA_;_MT_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release MT|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;NDEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:EM64T %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T Chinese|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T Chinese|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;NDEBUG;_LIB;_AREA_CHINA_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:EM64T %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;_AREA_JAPAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;NDEBUG;_LIB;_AREA_JAPAN_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;_AREA_JAPAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_WIN64;WIN64;_DEBUG;_LIB;_AREA_JAPAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;_AREA_GLOBAL_;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>WIN64;NDEBUG;_LIB;_AREA_GLOBAL_;APMEMORY_CHECKER;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;_AREA_GLOBAL_;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuMappedPool\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN64;_DEBUG;_LIB;_AREA_GLOBAL_;APMEMORY_CHECKER;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:EM64T %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib\DXLib\x64;$(SolutionDir)lib\DXLib\;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;_AREA_TAIWAN_;_BIN_EXEC_;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;_AREA_TAIWAN_;_BIN_EXEC_;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|x64'">
+    <ClCompile>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Taiwan|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;_AREA_TAIWAN_;_BIN_EXEC_;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Taiwan|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)\include;$(SolutionDir)\include\stlport\stlport;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+dir /ad /b "..\..\Modules\AUtility" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AUtility\%%i\*.h" "..\..\include"
+del subdir.txt
+
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\*.h" "..\..\include"
+copy "..\..\Modules\AUtility\AuCryptAlgorithm\AuDynCode\*.h" "..\..\include"
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Modules\APublic\ApAdmin\ApAdmin.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApAdmin\ApSet.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApAdmin\ApAdmin.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApAdmin\ApArray.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApAdmin\ApSet.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApAdmin\ApSort.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApBase\ApLockManager.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApBase\ApMemoryChecker.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApBase\ApMutualEx.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApBase\ApRWLock.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApBase\CSLog.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApBase\MagDebug.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApBase.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApDefine.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApLockManager.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApMemoryChecker.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApMutualEx.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApRWLock.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApSafeArray.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApString.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApUtil.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApVector.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\AuEzSTL.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\CSLog.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\MagDebug.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApBase\NoMemoryChecker.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApMemory\ApHeap.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApMemory\ApMemoryManager.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApHeap.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApMemory.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApMemoryAllocator.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApMemoryManager.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApMemoryPool.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApMemoryTracker\ApMemoryTracker.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApMemoryTracker\ApCRTHeader.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApMemoryTracker\ApMemoryTracker.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApModule\ApModule.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApModule\ApModuleManager.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApModule\ApModuleStream.cpp" />
+    <ClInclude Include="..\..\Include\ApErrorCode.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApModule\ApModule.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApModule\ApModuleManager.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApModule\ApModuleStream.h" />
+    <ClInclude Include="..\..\Include\ApPacket.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApServerMonitor\ApServerMonitor.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApServerMonitor\ApServerMonitorPacket.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApServerMonitor\ApServerMonitor.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApServerMonitor\ApServerMonitorPacket.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuConsole\AuConsole.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuConsole\AuConsole.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelBinaryLib.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelTxtLib.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelBinaryLib.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelTxtLib.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuFileFind\AuFileFind.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuFileFind\AuFileFind.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuGenerateID\AuGenerateID.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuGenerateID\AuGenerateID.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuIniManager\AuIniManager.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuIniManager\AuIniManager.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuMD5EnCrypt\AuMD5Encrypt.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuMD5EnCrypt\AuMD5Encrypt.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuMath\AuMath.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuMath\AuMathEx.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuMath\AuMath.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuMath\AuMathEx.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuPacket\AuCircularBuffer.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuPacket\AuMiniLZO.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuPacket\AuPacket.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuPacket\minilzo.c" />
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\AuCircularBuffer.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\AuMiniLZO.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\AuPacket.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\AuType.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\lzoconf.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\minilzo.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuPackingManager\AuPackingManager.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuPackingManager\AuPackingManager.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuPatchCheckCode\AuPatchCheckCode.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuPatchCheckCode\AuPatchCheckCode.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuProcessManager\AuProcessManager.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release English|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release EM64T|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug English|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release MT|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release EM64T Chinese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Taiwan|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuProcessManager\AuSingleProcessChecker.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release English|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release EM64T|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug English|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release MT|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release EM64T Chinese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Taiwan|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuProcessManager\AuProcessManager.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuProcessManager\AuSingleProcessChecker.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuProfileManager\AuProfileManager.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuProfileManager\AuProfileManager.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuRandomNumberGenerator\AuRandomNumber.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuRandomNumberGenerator\AuRandomNumber.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuScriptEngine\AuAngelScriptEngine.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuScriptEngine\AuScriptEngine.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuScriptEngine\stdstring.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuScriptEngine\AuAngelScriptEngine.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuScriptEngine\AuScriptEngine.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuScriptEngine\stdstring.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuScriptEngine\stdvector.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuTickCounter\AuTickCounter.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuTickCounter\AuTickCounter.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuTimeStamp\AuTimeStamp.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuTimeStamp\AuTimeStamp.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\CrashFileNames.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\dbghelp.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuXCrashReport\ExceptionHandler.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\ExceptionHandler.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuXCrashReport\GetWinVer.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\GetWinVer.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuXCrashReport\MiniVersion.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\MiniVersion.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuXCrashReport\StackWalker.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\StackWalker.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuCrypt\AuCrypt.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuCrypt\AuCryptManager.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuCrypt\AuCrypt.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuCrypt\AuCryptManager.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuCryptAlgorithm.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuCryptAlgorithmBase.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\AuBlowFish.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\AuBlowFish.h" />
+    <None Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\AuBlowFish.h2" />
+    <ClCompile Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\AuMD5Mac.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\AuMD5Mac.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\AuRijnDael.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\AuRijnDael.h" />
+    <None Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\AuRijnDael.h2" />
+    <ClCompile Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\AuSeed.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\AuSeed.h" />
+    <None Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\AuSeed.h2" />
+    <ClInclude Include="..\..\Modules\AUtility\AuEtcUtil\MemMappedFile.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuEtcUtil\StrUtil.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuEtcUtil\MemMappedFile.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuEtcUtil\StrUtil.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuStrTable\AuStrTable.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuStrTable\AuStrTable.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuStringConv\AuStringConv.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuStringConv\AuStringConv.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuJapan\AuGameInfoJpn.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\AuGameInfoJpn.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuJapan\AuJapaneseClientAuth.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\AuJapaneseClientAuth.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\HanAuthForClient.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\HanBillingForSvr.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\HanGameInfoForClient.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\HanReportForClient.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuGameEnv\AuGameEnv.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuGameEnv\AuGameEnv.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\AuXmlParser.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuXmlParser\AuXmlParser.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinystr.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinystr.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinyxml.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinyxml.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinyxmlerror.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinyxmlparser.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuLocalize\AuRegionNameConver.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuLocalize\AuRegionNameConvert.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuLocalize\AuTranslateRegionName.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuLocalize\AuTranslateRegionName.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuLua\AuLua.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuLua\AuLua.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuZpackLoader\AuZpackLoader.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuZpackLoader\AuZpackLoader.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuLog\AuLog.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuLog\AuLog.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuLog\AuLogUtil.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuLog\AuLogUtil.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuParallel\for_each.hpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuParallel\thread.hpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuExportedFileDic\AuExportedFileDic.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuExportedFileDic\AuExportedFileDic.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuIgnoringHelper\AuIgnoringHelper.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuIgnoringHelper\AuIgnoringHelper.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuSnappy\snappy.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuSnappy\snappy-c.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-c.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-internal.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuSnappy\snappy-sinksource.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-sinksource.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuSnappy\snappy-stubs-internal.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-stubs-internal.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-stubs-public.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuMappedPool\mapped_file.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuMappedPool\mapped_file.h" />
+    <ClCompile Include="..\..\Modules\AUtility\AuMappedPool\mapped_memory.cpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuMappedPool\mapped_memory.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuStaticPool\allocator.hpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuStaticPool\memory_manager.h" />
+    <ClInclude Include="..\..\Modules\AUtility\AuStaticPool\memory_manager.hpp" />
+    <ClInclude Include="..\..\Modules\AUtility\AuStaticPool\static_pool.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

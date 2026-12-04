@@ -1,0 +1,1464 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug EM64T|Win32">
+      <Configuration>Debug EM64T</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug EM64T|x64">
+      <Configuration>Debug EM64T</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release EM64T|Win32">
+      <Configuration>Release EM64T</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release EM64T|x64">
+      <Configuration>Release EM64T</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Japanese|Win32">
+      <Configuration>Release Japanese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Japanese|x64">
+      <Configuration>Release Japanese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Japanese|Win32">
+      <Configuration>Debug Japanese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Japanese|x64">
+      <Configuration>Debug Japanese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Global|Win32">
+      <Configuration>Release Global</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Global|x64">
+      <Configuration>Release Global</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Global|Win32">
+      <Configuration>Debug Global</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Global|x64">
+      <Configuration>Debug Global</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Chinese|Win32">
+      <Configuration>Debug Chinese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Chinese|x64">
+      <Configuration>Debug Chinese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Chinese|Win32">
+      <Configuration>Release Chinese</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Chinese|x64">
+      <Configuration>Release Chinese</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Taiwan|Win32">
+      <Configuration>Debug Taiwan</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Taiwan|x64">
+      <Configuration>Debug Taiwan</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_Taiwan|Win32">
+      <Configuration>Release_Taiwan</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_Taiwan|x64">
+      <Configuration>Release_Taiwan</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{55DEEE27-6B81-4BE1-BBB0-FD4894E6806D}</ProjectGuid>
+    <RootNamespace>AgpModules</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>AgpModules</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>NotSet</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>NotSet</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>NotSet</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>NotSet</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>NotSet</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|Win32'">
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|x64'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'">
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'">
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|Win32'">
+    <OutDir>$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|x64'">
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;NDEBUG;_LIB;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|Win32'">
+    <ClCompile>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:EM64T %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|Win32'">
+    <ClCompile>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release EM64T|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;NDEBUG;_LIB;_AREA_KOREA_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:EM64T %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_JAPAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;NDEBUG;_LIB;_AREA_JAPAN_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_JAPAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;_AREA_JAPAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_GLOBAL_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;NDEBUG;_LIB;APMEMORY_CHECKER;_AREA_GLOBAL_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_GLOBAL_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;_AREA_GLOBAL_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_CHINA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|x64'">
+    <ClCompile>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_CHINA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Chinese|x64'">
+    <ClCompile>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <CallingConvention>FastCall</CallingConvention>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Debug\$(ProjectName)D_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|Win32'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName).lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+dir /ad /b "..\..\Modules\APublic" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\APublic\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>헤더 파일들을 복사합니다...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|x64'">
+    <ClCompile>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Modules\APublic\AgpmAI2\AgpaAI2.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmAI2\AgpmAI2.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAI2\AgpaAI2.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAI2\AgpdAI2.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAI2\AgpmAI2.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmAdmin\AgpmAdmin.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAdmin\AgpdAdmin.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAdmin\AgpmAdmin.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAdmin\AgppAdmin.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmAreaChatting\AgpmAreaChatting.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAreaChatting\AgpmAreaChatting.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmAuction\AgpaAuction.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmAuction\AgpmAuction.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAuction\AgpaAuction.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAuction\AgpdAuction.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAuction\AgpmAuction.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmAuctionCategory\AgpmAuctionCategory.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmAuctionCategory\AgpmAuctionCategory.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmBillInfo\AgpmBillInfo.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmBillInfo\AgpdBillInfo.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmBillInfo\AgpmBillInfo.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmBuddy\AgpmBuddy.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmBuddy\AgpdBuddy.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmBuddy\AgpmBuddy.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCashMall\AgpmCashMall.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCashMall\AgpmCashMallPacket.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCashMall\AgpmCashMallStream.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCashMall\AgpdCashMall.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCashMall\AgpmCashMall.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCasper\AgpmCasper.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCasper\AgpmCasper.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCastle\AgpmCastle.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCastle\AgpmCastle.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmChannel\AgpaChannel.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmChannel\AgpmChannel.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmChannel\AgpaChannel.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmChannel\AgpdChannel.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmChannel\AgpmChannel.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpaCharacter.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpaCharacterTemplate.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacter.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacterAction.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacterMoney.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacterStream.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacterUpdate.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpaCharacter.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpaCharacterTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpdCharacter.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpdCharacterImportData.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgpmCharacter.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\AgppCharacter.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCharacter\ApAutoLockCharacter.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmChatting\AgpmChatting.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmChatting\AgpdChatting.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmChatting\AgpmChatting.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmCombat\AgpmCombat.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmCombat\AgpmCombat.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmConfig\AgpmConfig.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmConfig\AgpmConfig.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmDropItem\AgpaDropItem.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmDropItem\AgpmDropItem.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem\AgpaDropItem.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem\AgpdDropItem.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem\AgpmDropItem.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmDropItem2\AgpmDropItem2.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem2\AgpdDropItem2.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmDropItem2\AgpmDropItem2.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventBank\AgpmEventBank.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventBank\AgpmEventBank.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventBinding\AgpaEventBinding.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventBinding\AgpmEventBinding.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventBinding\AgpmEventBindingStream.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventBinding\AgpaEventBinding.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventBinding\AgpdEventBinding.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventBinding\AgpmEventBinding.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventCharCustomize\AgpmEventCharCustomize.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventCharCustomize\AgpmEventCharCustomize.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventFactors\AgpmEventFactors.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventFactors\AgpmEventFactors.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventGuild\AgpmEventGuild.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventGuild\AgpmEventGuild.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventItemConvert\AgpmEventItemConvert.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventItemConvert\AgpmEventItemConvert.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventItemRepair\AgpmEventItemRepair.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventItemRepair\AgpmEventItemRepair.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgpaEventNPCDialog.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgpmEventNPCDialog.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgpdEventNPCDialog.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgpmEventNPCDialog.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCDialog\AgppEventNPCDialog.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNPCTrade\AgpaEventNPCTrade.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNPCTrade\AgpmEventNPCTrade.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCTrade\AgpdEventNPCTrade.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNPCTrade\AgpmEventNPCTrade.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventNature\AgpmEventNature.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNature\AgpdEventNature.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventNature\AgpmEventNature.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventPointLight\AgpmEventPointLight.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventPointLight\AgpmEventPointLight.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventProduct\AgpmEventProduct.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventProduct\AgpmEventProduct.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventQuest\AgpmEventQuest.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventQuest\AgpmEventQuest.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventRefinery\AgpmEventRefinery.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventRefinery\AgpmEventRefinery.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpmEventSkillMaster.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpmEventSkillMasterStream.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpdEventSkillMaster.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpmEventSkillMaster.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSkillMaster\AgpmEventSkillMasterEvolution.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSpawn\AgpaSpawnGroup.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSpawn\AgpmEventSpawn.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSpawn\AgpaSpawnGroup.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSpawn\AgpdEventSpawn.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSpawn\AgpmEventSpawn.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventTeleport\AgpmEventTeleport.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventTeleport\AgpmEventTeleportStream.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventTeleport\AgpdEventTeleport.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventTeleport\AgpmEventTeleport.h" />
+    <None Include="..\..\Modules\APublic\AgpmFactors\AgpmFactors.ini" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmFactors\AgpmFactors.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmFactors\AgpdFactors.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmFactors\AgpmFactors.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmGrid\AgpmGrid.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGrid\AgpdGrid.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGrid\AgpmGrid.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmGuild\AgpaGuild.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmGuild\AgpdGuild.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmGuild\AgpmGuild.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuild\AgpaGuild.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuild\AgpdGuild.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuild\AgpmGuild.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuild\AgppGuild.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpaItem.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItem.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemBank.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemCashInventory.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemChargingInventory.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemClientGrid.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemEquip.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemField.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemGrid.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemInventory.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemQuest.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemSalesBox.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemStream.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemSubInventory.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItem\AgpmItemTradeGrid.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpaItem.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpdItem.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpdItemImportData.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpdItemOptionTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpdItemTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgpmItem.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\AgppItem.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\ApdItem.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItem\ApdItemTemplate.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvert.cpp">
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug EM64T|x64'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Release EM64T|x64'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Release Japanese|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Release Japanese|x64'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug Japanese|x64'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug Global|x64'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug Chinese|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Release Chinese|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|x64'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Release_Taiwan|Win32'">$(IntDir)/%(Filename)1.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertPacket.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertPhysicalAttr.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertRune.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertSocket.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertSpiritStone.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertStream.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemEgo.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItemConvert\AgpdItemConvert.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvert.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmItemConvert\AgpmItemConvertStream.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmLog\AgpmLog.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmLog\AgpdLog.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmLog\AgpmLog.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmLogin\AgpmLogin.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmLogin\AgpmLogin.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmMailBox\AgpaMailBox.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmMailBox\AgpmMailBox.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmMailBox\AgpaMailBox.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmMailBox\AgpdMailBox.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmMailBox\AgpmMailBox.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmOptimizedPacket2\AgpmOptimizedPacket2.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmOptimizedPacket2\AgpmOptimizedPacket2.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmParty\AgpaParty.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmParty\AgpmParty.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmParty\AgpaParty.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmParty\AgpdParty.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmParty\AgpmParty.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmPathFind\AgpmPathFind.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathFind\AgpdPathFind.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathFind\AgpmPathFind.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathFind\SpecializeListPathFind.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmProduct\AgpaProduct.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmProduct\AgpmProduct.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmProduct\AgpmProductStream.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmProduct\AgpaProduct.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmProduct\AgpdProduct.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmProduct\AgpmProduct.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmPvP\AgpmPvP.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmPvP\AgpmPvPPacket.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmPvP\AgpmPvPStream.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPvP\AgpdPvP.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPvP\AgpmPvP.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpaQuestGroup.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpaQuestTemplate.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpdQuest.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpdQuestFlag.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpmQuest.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpmQuestPacket.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmQuest\AgpmQuestStream.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpaQuestGroup.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpaQuestTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpdQuest.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpdQuestFlag.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpdQuestTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpmQuest.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmQuest\AgpmQuestStringTable.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmRecruit\AgpmRecruit.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmRecruit\AgpmRecruit.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmRefinery\AgpaRefinery.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmRefinery\AgpdRefinery.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmRefinery\AgpmRefinery.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmRefinery\AgpaRefinery.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmRefinery\AgpmRefinery.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmRemission\AgpmRemission.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmRemission\AgpmRemission.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmResourceInfo\AgpmResourceInfo.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmResourceInfo\AgpmResourceInfo.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmRide\AgpmRide.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmRide\AgpmRide.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmScript\AgpmScript.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmScript\AgpmScript.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrine\AgpaShrine.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrine\AgpaShrineTemplate.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrine\AgpmShrine.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrine\AgpaShrine.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrine\AgpaShrineTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrine\AgpdShrine.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrine\AgpmShrine.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSiegeWar\AgpmSiegeWar.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSiegeWar\AgpmSiegeWarApplication.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSiegeWar\AgpdSiegeWar.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSiegeWar\AgpmSiegeWar.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkill.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillProductTemplate.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillSpecializeTemplate.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillTemplate.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillTooltipTemplate.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpmSkill.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpmSkillMakePacket.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpmSkillMastery.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSkill\AgpmSkillStream.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkill.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillProductTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillSpecializeTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpaSkillTooltipTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpdSkill.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpdSkillImportData.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpdSkillProduct.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSkill\AgpmSkill.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSummons\AgpmSummons.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSummons\AgpdSummons.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSummons\AgpmSummons.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSystemMessage\AgpmSystemMessage.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSystemMessage\AgpdSystemMessage.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSystemMessage\AgpmSystemMessage.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmTimer\AgpmTimer.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTimer\AgpdTimer.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTimer\AgpmTimer.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmUIStatus\AgpmUIStatus.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmUIStatus\AgpdUIStatus.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmUIStatus\AgpmUIStatus.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmUnion\AgpmUnion.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmUnion\AgpmUnion.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmWorld\AgpmWorld.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmWorld\AgpmWorld.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApmFactors\ApmFactors.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApmFactors\ApmFactors.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\ApMapBlocking.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\ApmMap.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\ApWorldSector.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\ApMapBlocking.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\ApmMap.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\ApWorldSector.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\AuOTree.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\AuOTree.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\MagPackManager.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\MagPackManager.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApmMap\MagUnpackManager.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApmMap\MagUnpackManager.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApmObject\ApdObject.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApmObject\ApmObject.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApmObject\ApdObject.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApmObject\ApmObject.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApmOcTree\ApmOcTree.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApmOcTree\ApmOcTree.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmReturnToLogin\AgpmReturnToLogin.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmReturnToLogin\AgpmReturnToLogin.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmWantedCriminal\AgpmWantedCriminal.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmWantedCriminal\AgpdWantedCriminal.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmWantedCriminal\AgpmWantedCriminal.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmNatureEffect\AgpmNatureEffect.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmNatureEffect\AgpmNatureEffect.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmStartupEncryption\AgpmStartupEncryption.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmStartupEncryption\AgpmStartupEncryption.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventSiegeWarNPC\AgpmEventSiegeWarNPC.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventSiegeWarNPC\AgpmEventSiegeWarNPC.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSearch\AgpdSearch.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmSearch\AgpmSearch.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmSearch\AgpmSearch.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTax\AgpdTax.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTax\AgpmTax.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmTax\AgpmTax.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuildWarehouse\AgpdGuildWarehouse.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGuildWarehouse\AgpmGuildWarehouse.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmGuildWarehouse\AgpmGuildWarehouse.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmArchlord\AgpmArchlord.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmArchlord\AgpmArchlord.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmGamble\AgpmGamble.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGamble\AgpdGamble.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmGamble\AgpmGamble.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventGacha\AgpdEventGacha.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventGacha\AgpmEventGacha.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventGacha\AgpmEventGacha.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmBattleGround\AgpmBattleGround.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmBattleGround\AgpmBattleGround.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmBattleGround\AgppBattleGround.h" />
+    <ClCompile Include="..\..\Modules\APublic\ApmEventManager\ApaEvent.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApmEventManager\ApmEventCondition.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\ApmEventManager\ApmEventManager.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\ApmEventManager\ApaEvent.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApmEventManager\ApdEvent.h" />
+    <ClInclude Include="..\..\Modules\APublic\ApmEventManager\ApmEventManager.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmTransform\AgpmTransform.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTransform\AgpmTransform.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEpicZone\AgpmEpicZone.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEpicZone\AgpmEpicZone.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmMonsterPath\AgpdMonsterPath.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmMonsterPath\AgpmMonsterPath.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmMonsterPath\AgpmMonsterPath.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpaTitle.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpdTitle.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpdTitleQuest.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpmTitle.cpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmTitle\AgpmTItleStream.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpaTitle.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpdTitle.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpdTitleQuest.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpdTitleTemplate.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\AgpmTitle.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmTitle\agppTitle.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\AgpdPathPoint.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmPathManager\AgpmPath.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\AgpmPath.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmPathManager\AgpmPathManager.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\AgpmPathManager.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\astar.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmPathManager\astar.hpp" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmWarInfo\AgpmWarInfo.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmWarInfo\AgpmWarInfo.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmWarInfo\AgppWarInfo.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmEventGuide\AgpmEventGuide.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmEventGuide\AgpmEventGuide.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrineBattle\AgpdShrineBattle.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrineBattle\AgpdShrineBattle.h" />
+    <ClCompile Include="..\..\Modules\APublic\AgpmShrineBattle\AgpmShrineBattle.cpp" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrineBattle\AgpmShrineBattle.h" />
+    <ClInclude Include="..\..\Modules\APublic\AgpmShrineBattle\AgppShrineBattle.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
+

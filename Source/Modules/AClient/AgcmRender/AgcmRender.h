@@ -22,6 +22,7 @@
 #include "effect.h"
 #include "ContainerUtil.h"
 
+#include <functional>
 #include <set>
 #include <list>
 #include <map>

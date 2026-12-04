@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="HanAuthForSvr">
+      <UniqueIdentifier>{635F3D70-647E-5884-B1DF-F7D980772247}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="HanIPCheckForSvr">
+      <UniqueIdentifier>{B0DA6F4D-45E1-5B5D-B5DB-9971C7289135}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="HangameTPack">
+      <UniqueIdentifier>{93FDC07B-9AEA-5EDB-A5AF-8DFD782F7DF5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Server\HanGameForServer\HanIPCheckForSvr\AuHanIPCheckForServer.cpp">
+      <Filter>HanIPCheckForSvr</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Server\HanGameForServer\HanIPCheckForSvr\AuHanIPCheckForServer.h">
+      <Filter>HanIPCheckForSvr</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Server\HanGameForServer\HanIPCheckForSvr\HanIPCheckForSvr.h">
+      <Filter>HanIPCheckForSvr</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Server\HanGameForServer\HanAuthForSvr\HanAuthForSvr.h">
+      <Filter>HanAuthForSvr</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Server\HanGameForServer\HanAuthForSvr\HanServerAuth.cpp">
+      <Filter>HanAuthForSvr</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Server\HanGameForServer\HanAuthForSvr\HanServerAuth.h">
+      <Filter>HanAuthForSvr</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Server\HanGameForServer\HangameTPack\AuHangameTPack.cpp">
+      <Filter>HangameTPack</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Server\HanGameForServer\HangameTPack\AuHangameTPack.h">
+      <Filter>HangameTPack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Server\HanGameForServer\HangameTPack\DORIAN_Connector\Include\DORIAN_3.0.h">
+      <Filter>HangameTPack</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

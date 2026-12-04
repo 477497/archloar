@@ -1,0 +1,844 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ApAdmin">
+      <UniqueIdentifier>{673A334C-C06D-503B-87E5-1542B654A2A9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApAdmin\소스 파일">
+      <UniqueIdentifier>{959ECF0A-C673-5EB8-988A-7D1CC7E66C30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApAdmin\헤더 파일">
+      <UniqueIdentifier>{32C93466-6E50-5A53-B33B-85D3460DC99A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApBase">
+      <UniqueIdentifier>{2B241887-CEC8-5D28-9FC5-EBDFE55D7512}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApBase\소스 파일">
+      <UniqueIdentifier>{99ED5AB1-5143-57C2-AAB2-9866D563F3C6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApBase\헤더 파일">
+      <UniqueIdentifier>{1A9CBEDC-3BE9-5D3F-B88C-E769F533AA1D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApMemory">
+      <UniqueIdentifier>{DEE04915-93E3-562A-8C5F-07892DAAB871}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApMemoryTracker">
+      <UniqueIdentifier>{927F680A-67A8-588A-B072-5AB2FBDBBC76}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApMemoryTracker\소스 파일">
+      <UniqueIdentifier>{93F3330C-DC58-5A43-B674-B7181B0F1641}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApMemoryTracker\헤더 파일">
+      <UniqueIdentifier>{3F9CBA21-7B26-590E-8F7E-1B5A7415DBC4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApMemory\소스 파일">
+      <UniqueIdentifier>{57CA2D1A-4794-5A0A-87CC-B48B30719092}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApMemory\헤더 파일">
+      <UniqueIdentifier>{AB34D723-D4C1-51C3-924A-B91215AF1E14}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApModule">
+      <UniqueIdentifier>{99903303-A86B-58A6-92ED-8CDCD62E309E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApModule\소스 파일">
+      <UniqueIdentifier>{D7982F22-90FA-5318-A5C0-CF6143878419}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApModule\헤더 파일">
+      <UniqueIdentifier>{B3254D19-1466-5CE6-8E11-EC8CCAD05A03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApServerMonitor">
+      <UniqueIdentifier>{CFDD45EA-D50D-5FAD-B038-BA067FD834E7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApServerMonitor\소스 파일">
+      <UniqueIdentifier>{C13C2D84-A4C1-5E76-9F36-7A6687D81781}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApServerMonitor\헤더 파일">
+      <UniqueIdentifier>{87A6661C-5A54-5405-AF4B-58AD478DB8F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuConsole">
+      <UniqueIdentifier>{35D0EC87-4EA6-5A66-A971-737F64929A62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuConsole\소스 파일">
+      <UniqueIdentifier>{0B2D4F11-61F5-5DD8-88D4-FFF2DFD0C879}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuConsole\헤더 파일">
+      <UniqueIdentifier>{D829A980-01C1-5930-A61F-1F46018B015E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuCrypt">
+      <UniqueIdentifier>{D1D7AAAF-6BC7-5B13-A045-023E6A0ABB91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuCryptAlgorithm">
+      <UniqueIdentifier>{41B6B9F5-0CD2-53FE-97C9-299FB59FBE52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuCryptAlgorithm\AuBlowFish">
+      <UniqueIdentifier>{86C268C7-42EC-5F96-BA11-8C8C8DA85C71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuCryptAlgorithm\AuMD5Mac">
+      <UniqueIdentifier>{9A0DDEC9-3D48-54F3-9A9F-F9EFAC0C2039}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuCryptAlgorithm\AuRijnDael">
+      <UniqueIdentifier>{38DE594A-F5C8-56FF-A506-78C766D342DF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuCryptAlgorithm\AuSeed">
+      <UniqueIdentifier>{1DD5F4A9-9136-5E33-B6B9-E4D438AD1553}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuCrypt\소스 파일">
+      <UniqueIdentifier>{B122C321-472A-584D-AFBE-04276F75BF2A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuCrypt\헤더 파일">
+      <UniqueIdentifier>{D076174B-AE0E-543E-9EA4-9DFA59578251}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuEtcUtil">
+      <UniqueIdentifier>{B94D402A-920F-53AA-B44D-52444DF4F34B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuEtcUtil\소스 파일">
+      <UniqueIdentifier>{302368FC-DA2F-579C-B9D2-59A1BB10F409}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuEtcUtil\헤더 파일">
+      <UniqueIdentifier>{06AA867B-FA0A-593B-A2B5-4BC6C239448D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuExcelTxtLib">
+      <UniqueIdentifier>{A07E9492-A943-505E-BDD4-255C1ADB18E9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuExcelTxtLib\소스 파일">
+      <UniqueIdentifier>{92754343-EB29-5535-A7DE-8A6F9BA50BEA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuExcelTxtLib\헤더 파일">
+      <UniqueIdentifier>{ED0388B2-7190-5222-AABA-4C2EEE0EFF73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuExportedFileDic">
+      <UniqueIdentifier>{682E0F00-AC71-5D2C-B1A2-473F704F7AB9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuFileFind">
+      <UniqueIdentifier>{3E557CF2-1B09-5E4C-A1BD-98C4B8E0EF3C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuGameEnv">
+      <UniqueIdentifier>{88384969-D6CB-5071-AAC8-581155A9F20F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuGenerateID">
+      <UniqueIdentifier>{C3F1CC1E-ABC3-596A-B469-A89A1B4550C3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuGenerateID\소스 파일">
+      <UniqueIdentifier>{EC1C4BCD-9C7B-5164-A18D-B2E4295CFF95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuGenerateID\헤더 파일">
+      <UniqueIdentifier>{39F40E89-B625-538C-A06C-8914B78B0586}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuIgnoringHelper">
+      <UniqueIdentifier>{74AB2248-1D21-53F4-99AC-15349B4BC8A9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuIniManager">
+      <UniqueIdentifier>{84B6F0F8-9856-52A6-8149-FD2B1E3DB119}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuIniManager\소스 파일">
+      <UniqueIdentifier>{3CB2B7B9-260F-5B78-A6C2-7D2BC89A9662}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuIniManager\헤더 파일">
+      <UniqueIdentifier>{B3B86D00-132E-5CB7-84CE-08417E92E50C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuJapan">
+      <UniqueIdentifier>{98B09588-B586-580C-B9A5-FF94310BCAAF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuLocalize">
+      <UniqueIdentifier>{A13B24C4-295A-5639-88B6-514383E17E5C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuLog">
+      <UniqueIdentifier>{F671B74D-810F-539E-A407-78BA7CA21D96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuLua">
+      <UniqueIdentifier>{F58351C4-2FDA-5C7E-8215-21222D45C401}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuMD5EnCrypt">
+      <UniqueIdentifier>{98CFA3FE-22BC-5743-B07A-5788A1A3A164}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuMD5EnCrypt\소스 파일">
+      <UniqueIdentifier>{2B34051D-14C5-5983-A430-622A8F5B0AE2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuMD5EnCrypt\헤더 파일">
+      <UniqueIdentifier>{7B005734-EBF1-50C1-8D62-345EAF804EFD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuMappedPool">
+      <UniqueIdentifier>{D7416D17-4F2B-5FBF-9A08-275B4222BFF3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuMath">
+      <UniqueIdentifier>{D099204B-6345-5CC8-98ED-5A0BAA162A23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuMath\소스 파일">
+      <UniqueIdentifier>{31A7CB0C-2E77-5175-9E7E-B15443445F69}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuMath\헤더 파일">
+      <UniqueIdentifier>{7EC7CF1C-B4A6-5C7E-AB34-067160D05278}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuPacket">
+      <UniqueIdentifier>{166A38AD-528B-551A-B412-566893127632}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuPacket\소스 파일">
+      <UniqueIdentifier>{044FBA79-6524-5AF9-BF9A-4FB6445DA704}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuPacket\헤더 파일">
+      <UniqueIdentifier>{56FD4766-3FFF-5321-ABA3-EE9A355CCC92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuPackingManager">
+      <UniqueIdentifier>{349FAE71-F935-5FFD-B662-80C8DA1E947E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuParallel">
+      <UniqueIdentifier>{7C6BD752-2057-53DF-95B9-4745E8E5D0F2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuPatchCheckCode">
+      <UniqueIdentifier>{CF2B3311-DD67-57BD-86A0-9768EC82BAF0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuProcessManager">
+      <UniqueIdentifier>{C7CC73A2-350E-5AE4-9F89-813A7BF6B5C5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuProcessManager\소스 파일">
+      <UniqueIdentifier>{32C223D1-5028-5E69-915A-4C645448527A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuProcessManager\헤더 파일">
+      <UniqueIdentifier>{354BF657-4445-534D-AE5C-413466D7B248}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuProfileManager">
+      <UniqueIdentifier>{CC726250-46A6-58F9-9D73-83B0B1597153}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuProfileManager\소스 파일">
+      <UniqueIdentifier>{37E5300A-5036-54F3-9716-EA689482E268}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuProfileManager\헤더 파일">
+      <UniqueIdentifier>{25C97BBF-046B-532A-BE44-A04AA2D2BD37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuRandomNumberGenerator">
+      <UniqueIdentifier>{6D877C85-74E7-5CCB-9B93-653AD29DEBDA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuRandomNumberGenerator\소스 파일">
+      <UniqueIdentifier>{24EC1218-002D-53D4-8649-A533E0EB439E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuRandomNumberGenerator\헤더 파일">
+      <UniqueIdentifier>{C8295C49-A43E-5F4A-89F2-E8C4534A17BB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuScriptEngine">
+      <UniqueIdentifier>{EC66E095-3016-5D1F-8909-E6D009DAFA62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuScriptEngine\소스 파일">
+      <UniqueIdentifier>{2AD9192C-08C3-553F-90B0-7042FA54A739}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuScriptEngine\헤더 파일">
+      <UniqueIdentifier>{8AD28B45-B25B-5AE2-A4AC-6C6BA0732182}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuSnappy">
+      <UniqueIdentifier>{E76A628E-9487-5087-83A5-9F8AC0C03F22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuSnappy\snappyImpl">
+      <UniqueIdentifier>{3DA69774-EF95-5C53-929F-6E09561D3E30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuStaticPool">
+      <UniqueIdentifier>{B5746D9C-087A-5CB9-8A6F-268E3F2DBC50}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuStrTable">
+      <UniqueIdentifier>{35C8DA83-A550-5FBE-9C4E-01F63C70AE78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuStrTable\소스 파일">
+      <UniqueIdentifier>{914E5112-E2FF-5468-8570-2B094EDA931A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuStrTable\헤더 파일">
+      <UniqueIdentifier>{8226A1A3-2D2D-5BA8-B6DF-F85F3DA2FBB8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuStringConv">
+      <UniqueIdentifier>{5FB155CD-22E8-55CE-81B6-61D6332F1369}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuTickCounter">
+      <UniqueIdentifier>{4A49C2D9-E83C-514A-8F4A-4C8E15E53ACE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuTickCounter\소스 파일">
+      <UniqueIdentifier>{0365A359-7B7B-509C-B43C-1A9FB4E7CC6F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuTickCounter\헤더 파일">
+      <UniqueIdentifier>{D5E3DFEF-19C1-50C8-ABB4-4B27EB32B065}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuTimeStamp">
+      <UniqueIdentifier>{622A366C-FACC-5DA0-B450-019799215294}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuTimeStamp\소스 파일">
+      <UniqueIdentifier>{E354B837-31FB-5DB4-9FBC-9FDCD8D339B5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuTimeStamp\헤더 파일">
+      <UniqueIdentifier>{0D187A91-8907-5C40-B875-C2460A246B9E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuXCrashReport">
+      <UniqueIdentifier>{309C39A6-D4CB-58D2-A782-F39232DF2663}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuXmlParser">
+      <UniqueIdentifier>{56B8D380-AFA7-5A78-9711-D7CDAE48AD8D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuXmlParser\TinyXml">
+      <UniqueIdentifier>{26FD2544-1C17-5524-9DF5-60E0C33083C1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AuZpackLoader">
+      <UniqueIdentifier>{1684CE8A-E1C2-5DC5-A5C6-AE44FF6EE05C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Modules\APublic\ApAdmin\ApAdmin.cpp">
+      <Filter>ApAdmin\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApAdmin\ApSet.cpp">
+      <Filter>ApAdmin\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApAdmin\ApAdmin.h">
+      <Filter>ApAdmin\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApAdmin\ApArray.h">
+      <Filter>ApAdmin\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApAdmin\ApSet.h">
+      <Filter>ApAdmin\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApAdmin\ApSort.h">
+      <Filter>ApAdmin\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApBase\ApLockManager.cpp">
+      <Filter>ApBase\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApBase\ApMemoryChecker.cpp">
+      <Filter>ApBase\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApBase\ApMutualEx.cpp">
+      <Filter>ApBase\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApBase\ApRWLock.cpp">
+      <Filter>ApBase\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApBase\CSLog.cpp">
+      <Filter>ApBase\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApBase\MagDebug.cpp">
+      <Filter>ApBase\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApBase.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApDefine.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApLockManager.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApMemoryChecker.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApMutualEx.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApRWLock.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApSafeArray.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApString.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApUtil.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\ApVector.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\AuEzSTL.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\CSLog.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\MagDebug.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApBase\NoMemoryChecker.h">
+      <Filter>ApBase\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApMemory\ApHeap.cpp">
+      <Filter>ApMemory\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApMemory\ApMemoryManager.cpp">
+      <Filter>ApMemory\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApHeap.h">
+      <Filter>ApMemory\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApMemory.h">
+      <Filter>ApMemory\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApMemoryAllocator.h">
+      <Filter>ApMemory\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApMemoryManager.h">
+      <Filter>ApMemory\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApMemory\ApMemoryPool.h">
+      <Filter>ApMemory\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApMemoryTracker\ApMemoryTracker.cpp">
+      <Filter>ApMemoryTracker\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApMemoryTracker\ApCRTHeader.h">
+      <Filter>ApMemoryTracker\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApMemoryTracker\ApMemoryTracker.h">
+      <Filter>ApMemoryTracker\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApModule\ApModule.cpp">
+      <Filter>ApModule\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApModule\ApModuleManager.cpp">
+      <Filter>ApModule\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApModule\ApModuleStream.cpp">
+      <Filter>ApModule\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Include\ApErrorCode.h">
+      <Filter>ApModule\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApModule\ApModule.h">
+      <Filter>ApModule\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApModule\ApModuleManager.h">
+      <Filter>ApModule\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApModule\ApModuleStream.h">
+      <Filter>ApModule\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Include\ApPacket.h">
+      <Filter>ApModule\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\APublic\ApServerMonitor\ApServerMonitor.cpp">
+      <Filter>ApServerMonitor\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\APublic\ApServerMonitor\ApServerMonitorPacket.cpp">
+      <Filter>ApServerMonitor\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\APublic\ApServerMonitor\ApServerMonitor.h">
+      <Filter>ApServerMonitor\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\APublic\ApServerMonitor\ApServerMonitorPacket.h">
+      <Filter>ApServerMonitor\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuConsole\AuConsole.cpp">
+      <Filter>AuConsole\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuConsole\AuConsole.h">
+      <Filter>AuConsole\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelBinaryLib.cpp">
+      <Filter>AuExcelTxtLib\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelTxtLib.cpp">
+      <Filter>AuExcelTxtLib\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelBinaryLib.h">
+      <Filter>AuExcelTxtLib\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelTxtLib.h">
+      <Filter>AuExcelTxtLib\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuFileFind\AuFileFind.cpp">
+      <Filter>AuFileFind</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuFileFind\AuFileFind.h">
+      <Filter>AuFileFind</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuGenerateID\AuGenerateID.cpp">
+      <Filter>AuGenerateID\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuGenerateID\AuGenerateID.h">
+      <Filter>AuGenerateID\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuIniManager\AuIniManager.cpp">
+      <Filter>AuIniManager\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuIniManager\AuIniManager.h">
+      <Filter>AuIniManager\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuMD5EnCrypt\AuMD5Encrypt.cpp">
+      <Filter>AuMD5EnCrypt\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuMD5EnCrypt\AuMD5Encrypt.h">
+      <Filter>AuMD5EnCrypt\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuMath\AuMath.cpp">
+      <Filter>AuMath\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuMath\AuMathEx.cpp">
+      <Filter>AuMath\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuMath\AuMath.h">
+      <Filter>AuMath\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuMath\AuMathEx.h">
+      <Filter>AuMath\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuPacket\AuCircularBuffer.cpp">
+      <Filter>AuPacket\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuPacket\AuMiniLZO.cpp">
+      <Filter>AuPacket\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuPacket\AuPacket.cpp">
+      <Filter>AuPacket\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuPacket\minilzo.c">
+      <Filter>AuPacket\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\AuCircularBuffer.h">
+      <Filter>AuPacket\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\AuMiniLZO.h">
+      <Filter>AuPacket\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\AuPacket.h">
+      <Filter>AuPacket\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\AuType.h">
+      <Filter>AuPacket\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\lzoconf.h">
+      <Filter>AuPacket\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuPacket\minilzo.h">
+      <Filter>AuPacket\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuPackingManager\AuPackingManager.cpp">
+      <Filter>AuPackingManager</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuPackingManager\AuPackingManager.h">
+      <Filter>AuPackingManager</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuPatchCheckCode\AuPatchCheckCode.cpp">
+      <Filter>AuPatchCheckCode</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuPatchCheckCode\AuPatchCheckCode.h">
+      <Filter>AuPatchCheckCode</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuProcessManager\AuProcessManager.cpp">
+      <Filter>AuProcessManager\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuProcessManager\AuSingleProcessChecker.cpp">
+      <Filter>AuProcessManager\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuProcessManager\AuProcessManager.h">
+      <Filter>AuProcessManager\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuProcessManager\AuSingleProcessChecker.h">
+      <Filter>AuProcessManager\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuProfileManager\AuProfileManager.cpp">
+      <Filter>AuProfileManager\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuProfileManager\AuProfileManager.h">
+      <Filter>AuProfileManager\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuRandomNumberGenerator\AuRandomNumber.cpp">
+      <Filter>AuRandomNumberGenerator\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuRandomNumberGenerator\AuRandomNumber.h">
+      <Filter>AuRandomNumberGenerator\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuScriptEngine\AuAngelScriptEngine.cpp">
+      <Filter>AuScriptEngine\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuScriptEngine\AuScriptEngine.cpp">
+      <Filter>AuScriptEngine\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuScriptEngine\stdstring.cpp">
+      <Filter>AuScriptEngine\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuScriptEngine\AuAngelScriptEngine.h">
+      <Filter>AuScriptEngine\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuScriptEngine\AuScriptEngine.h">
+      <Filter>AuScriptEngine\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuScriptEngine\stdstring.h">
+      <Filter>AuScriptEngine\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuScriptEngine\stdvector.h">
+      <Filter>AuScriptEngine\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuTickCounter\AuTickCounter.cpp">
+      <Filter>AuTickCounter\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuTickCounter\AuTickCounter.h">
+      <Filter>AuTickCounter\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuTimeStamp\AuTimeStamp.cpp">
+      <Filter>AuTimeStamp\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuTimeStamp\AuTimeStamp.h">
+      <Filter>AuTimeStamp\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\CrashFileNames.h">
+      <Filter>AuXCrashReport</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\dbghelp.h">
+      <Filter>AuXCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuXCrashReport\ExceptionHandler.cpp">
+      <Filter>AuXCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\ExceptionHandler.h">
+      <Filter>AuXCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuXCrashReport\GetWinVer.cpp">
+      <Filter>AuXCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\GetWinVer.h">
+      <Filter>AuXCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuXCrashReport\MiniVersion.cpp">
+      <Filter>AuXCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\MiniVersion.h">
+      <Filter>AuXCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuXCrashReport\StackWalker.cpp">
+      <Filter>AuXCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuXCrashReport\StackWalker.h">
+      <Filter>AuXCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuCrypt\AuCrypt.cpp">
+      <Filter>AuCrypt\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuCrypt\AuCryptManager.cpp">
+      <Filter>AuCrypt\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuCrypt\AuCrypt.h">
+      <Filter>AuCrypt\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuCrypt\AuCryptManager.h">
+      <Filter>AuCrypt\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuCryptAlgorithm.h">
+      <Filter>AuCryptAlgorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuCryptAlgorithmBase.h">
+      <Filter>AuCryptAlgorithm</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\AuBlowFish.cpp">
+      <Filter>AuCryptAlgorithm\AuBlowFish</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\AuBlowFish.h">
+      <Filter>AuCryptAlgorithm\AuBlowFish</Filter>
+    </ClInclude>
+    <None Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuBlowFish\AuBlowFish.h2">
+      <Filter>AuCryptAlgorithm\AuBlowFish</Filter>
+    </None>
+    <ClCompile Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\AuMD5Mac.cpp">
+      <Filter>AuCryptAlgorithm\AuMD5Mac</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuMD5Mac\AuMD5Mac.h">
+      <Filter>AuCryptAlgorithm\AuMD5Mac</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\AuRijnDael.cpp">
+      <Filter>AuCryptAlgorithm\AuRijnDael</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\AuRijnDael.h">
+      <Filter>AuCryptAlgorithm\AuRijnDael</Filter>
+    </ClInclude>
+    <None Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuRijnDael\AuRijnDael.h2">
+      <Filter>AuCryptAlgorithm\AuRijnDael</Filter>
+    </None>
+    <ClCompile Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\AuSeed.cpp">
+      <Filter>AuCryptAlgorithm\AuSeed</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\AuSeed.h">
+      <Filter>AuCryptAlgorithm\AuSeed</Filter>
+    </ClInclude>
+    <None Include="..\..\Modules\AUtility\AuCryptAlgorithm\AuSeed\AuSeed.h2">
+      <Filter>AuCryptAlgorithm\AuSeed</Filter>
+    </None>
+    <ClInclude Include="..\..\Modules\AUtility\AuEtcUtil\MemMappedFile.h">
+      <Filter>AuEtcUtil\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuEtcUtil\StrUtil.h">
+      <Filter>AuEtcUtil\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuEtcUtil\MemMappedFile.cpp">
+      <Filter>AuEtcUtil\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuEtcUtil\StrUtil.cpp">
+      <Filter>AuEtcUtil\소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuStrTable\AuStrTable.h">
+      <Filter>AuStrTable\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuStrTable\AuStrTable.cpp">
+      <Filter>AuStrTable\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuStringConv\AuStringConv.cpp">
+      <Filter>AuStringConv</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuStringConv\AuStringConv.h">
+      <Filter>AuStringConv</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuJapan\AuGameInfoJpn.cpp">
+      <Filter>AuJapan</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\AuGameInfoJpn.h">
+      <Filter>AuJapan</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuJapan\AuJapaneseClientAuth.cpp">
+      <Filter>AuJapan</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\AuJapaneseClientAuth.h">
+      <Filter>AuJapan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\HanAuthForClient.h">
+      <Filter>AuJapan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\HanBillingForSvr.h">
+      <Filter>AuJapan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\HanGameInfoForClient.h">
+      <Filter>AuJapan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuJapan\HanReportForClient.h">
+      <Filter>AuJapan</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuGameEnv\AuGameEnv.cpp">
+      <Filter>AuGameEnv</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuGameEnv\AuGameEnv.h">
+      <Filter>AuGameEnv</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\AuXmlParser.cpp">
+      <Filter>AuXmlParser</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuXmlParser\AuXmlParser.h">
+      <Filter>AuXmlParser</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinystr.cpp">
+      <Filter>AuXmlParser\TinyXml</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinystr.h">
+      <Filter>AuXmlParser\TinyXml</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinyxml.cpp">
+      <Filter>AuXmlParser\TinyXml</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinyxml.h">
+      <Filter>AuXmlParser\TinyXml</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinyxmlerror.cpp">
+      <Filter>AuXmlParser\TinyXml</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuXmlParser\TinyXml\tinyxmlparser.cpp">
+      <Filter>AuXmlParser\TinyXml</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Modules\AUtility\AuLocalize\AuRegionNameConver.cpp">
+      <Filter>AuLocalize</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuLocalize\AuRegionNameConvert.h">
+      <Filter>AuLocalize</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuLocalize\AuTranslateRegionName.cpp">
+      <Filter>AuLocalize</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuLocalize\AuTranslateRegionName.h">
+      <Filter>AuLocalize</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuLua\AuLua.cpp">
+      <Filter>AuLua</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuLua\AuLua.h">
+      <Filter>AuLua</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuZpackLoader\AuZpackLoader.cpp">
+      <Filter>AuZpackLoader</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuZpackLoader\AuZpackLoader.h">
+      <Filter>AuZpackLoader</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuLog\AuLog.cpp">
+      <Filter>AuLog</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuLog\AuLog.h">
+      <Filter>AuLog</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuLog\AuLogUtil.cpp">
+      <Filter>AuLog</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuLog\AuLogUtil.h">
+      <Filter>AuLog</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuParallel\for_each.hpp">
+      <Filter>AuParallel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuParallel\thread.hpp">
+      <Filter>AuParallel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuExportedFileDic\AuExportedFileDic.cpp">
+      <Filter>AuExportedFileDic</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuExportedFileDic\AuExportedFileDic.h">
+      <Filter>AuExportedFileDic</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuIgnoringHelper\AuIgnoringHelper.cpp">
+      <Filter>AuIgnoringHelper</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuIgnoringHelper\AuIgnoringHelper.h">
+      <Filter>AuIgnoringHelper</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuSnappy\snappy.cpp">
+      <Filter>AuSnappy</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy.h">
+      <Filter>AuSnappy</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuSnappy\snappy-c.cpp">
+      <Filter>AuSnappy\snappyImpl</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-c.h">
+      <Filter>AuSnappy\snappyImpl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-internal.h">
+      <Filter>AuSnappy\snappyImpl</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuSnappy\snappy-sinksource.cpp">
+      <Filter>AuSnappy\snappyImpl</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-sinksource.h">
+      <Filter>AuSnappy\snappyImpl</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuSnappy\snappy-stubs-internal.cpp">
+      <Filter>AuSnappy\snappyImpl</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-stubs-internal.h">
+      <Filter>AuSnappy\snappyImpl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuSnappy\snappy-stubs-public.h">
+      <Filter>AuSnappy\snappyImpl</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuMappedPool\mapped_file.cpp">
+      <Filter>AuMappedPool</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuMappedPool\mapped_file.h">
+      <Filter>AuMappedPool</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Modules\AUtility\AuMappedPool\mapped_memory.cpp">
+      <Filter>AuMappedPool</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Modules\AUtility\AuMappedPool\mapped_memory.h">
+      <Filter>AuMappedPool</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuStaticPool\allocator.hpp">
+      <Filter>AuStaticPool</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuStaticPool\memory_manager.h">
+      <Filter>AuStaticPool</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuStaticPool\memory_manager.hpp">
+      <Filter>AuStaticPool</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Modules\AUtility\AuStaticPool\static_pool.h">
+      <Filter>AuStaticPool</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

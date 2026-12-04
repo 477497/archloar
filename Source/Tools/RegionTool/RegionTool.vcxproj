@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug MFC|Win32">
+      <Configuration>Debug MFC</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug(Profile)|Win32">
+      <Configuration>Debug(Profile)</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release(Profile)|Win32">
+      <Configuration>Release(Profile)</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{2F65AB02-F851-4362-A1EF-FFEE3DBE4DD4}</ProjectGuid>
+    <RootNamespace>RegionTool</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <ProjectName>RegionTool</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug MFC|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug MFC|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug MFC|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug/RegionTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Projects\DShowLib;$(ProjectDir)CxImageLib\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>AgcmDialogsD.lib;ApmDialogsD.lib;AgcModulesD_MFC.lib;AgpModulesD.lib;ApModulesD.lib;mpr.lib;angelscriptd.lib;CxImage.lib;png.lib;jpeg.lib;tiff.lib;zlib.lib;jasper.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)CxImageLib\Debug;$(SolutionDir)rw\lib\Debug;$(SolutionDir)Lib\Debug\STLPort_32bit;$(SolutionDir)lib/Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../Bin/RegionTool.exe</OutputFile>
+      <ProgramDatabaseFile>../../Bin/RegionTool.pdb</ProgramDatabaseFile>
+      <StackCommitSize>1048576</StackCommitSize>
+      <StackReserveSize>1048576</StackReserveSize>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/RegionTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Projects\DShowLib;$(ProjectDir)CxImageLib\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>ApmDialogs.lib;AgcModules_MFC.lib;AgpModules.lib;ApModules.lib;mpr.lib;angelscript.lib;CxImage.lib;png.lib;jpeg.lib;tiff.lib;zlib.lib;jasper.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)CxImageLib\Release;$(SolutionDir)lib\Release;$(SolutionDir)rw\lib\Release;$(SolutionDir)Lib\Release\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../Bin/Release/RegionTool.exe</OutputFile>
+      <ProgramDatabaseFile>../../Bin/Release/RegionTool.pdb</ProgramDatabaseFile>
+      <StackCommitSize>1048576</StackCommitSize>
+      <StackReserveSize>1048576</StackReserveSize>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug/RegionTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>AgcmDialogsD.lib;ApmDialogsD.lib;AgcModulesD_MFC.lib;AuResourceKeeperDLLD.lib;mpr.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../Bin/RegionTool.exe</OutputFile>
+      <ProgramDatabaseFile>../../Bin/RegionTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/RegionTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>AgcmDialogs.lib;ApmDialogs.lib;AgcModules_MFC.lib;AuResourceKeeperDLL.lib;mpr.lib;angelscript.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>../../Bin/Release/RegionTool.exe</OutputFile>
+      <ProgramDatabaseFile>../../Bin/Release/RegionTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="EventNatureSettingDlg.cpp" />
+    <ClCompile Include="GoToDlg.cpp" />
+    <ClCompile Include="LoginDlg.cpp" />
+    <ClCompile Include=".\RegionSelectDlg.cpp" />
+    <ClCompile Include="RegionTool.cpp" />
+    <ClCompile Include="RegionToolDlg.cpp" />
+    <ClCompile Include="RegionViewStatic.cpp" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug MFC|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include=".\TeleportDlg.cpp" />
+    <ClCompile Include="TemplateEditDlg.cpp" />
+    <ClCompile Include=".\WorldPosExportDlg.cpp" />
+    <ClInclude Include="EventNatureSettingDlg.h" />
+    <ClInclude Include="GoToDlg.h" />
+    <ClInclude Include="LoginDlg.h" />
+    <ClInclude Include=".\RegionSelectDlg.h" />
+    <ClInclude Include="RegionTool.h" />
+    <ClInclude Include="RegionToolDlg.h" />
+    <ClInclude Include="RegionViewStatic.h" />
+    <ClInclude Include="StdAfx.h" />
+    <ClInclude Include=".\TeleportDlg.h" />
+    <ClInclude Include="TemplateEditDlg.h" />
+    <ClCompile Include=".\UploadDataDlg.cpp" />
+    <ClInclude Include=".\UploadDataDlg.h" />
+    <ClInclude Include=".\WorldPosExportDlg.h" />
+    <None Include="res\RegionTool.ico" />
+    <ResourceCompile Include="RegionTool.rc" />
+    <None Include="res\RegionTool.rc2" />
+    <ClInclude Include="Resource.h" />
+    <ClCompile Include="RegionMenuDlg.cpp" />
+    <ClInclude Include="RegionMenuDlg.h" />
+    <ClCompile Include=".\RTMenuBlock.cpp" />
+    <ClInclude Include=".\RTMenuBlock.h" />
+    <ClCompile Include=".\RTMenuDistance.cpp" />
+    <ClInclude Include=".\RTMenuDistance.h" />
+    <ClCompile Include="RTMenuRegion.cpp" />
+    <ClInclude Include="RTMenuRegion.h" />
+    <ClCompile Include="RTMenuSky.cpp" />
+    <ClInclude Include="RTMenuSky.h" />
+    <ClCompile Include="RTMenuSpawn.cpp" />
+    <ClInclude Include="RTMenuSpawn.h" />
+    <ClCompile Include="BugSlay\BSUFunctions.cpp" />
+    <ClInclude Include="BugSlay\BugslayerUtil.h" />
+    <ClCompile Include="BugSlay\CrashHandler.cpp" />
+    <ClInclude Include="BugSlay\CrashHandler.h" />
+    <ClCompile Include="BugSlay\GetLoadedModules.cpp" />
+    <ClInclude Include="BugSlay\Internal.h" />
+    <ClCompile Include="BugSlay\IsNT.cpp" />
+    <ClCompile Include="BugSlay\NT4ProcessInfo.cpp" />
+    <ClCompile Include="BugSlay\PCH.cpp" />
+    <ClInclude Include="BugSlay\PCH.h" />
+    <ClInclude Include="BugSlay\SymbolEngine.h" />
+    <ClCompile Include="BugSlay\TLHELPProcessInfo.cpp" />
+    <ClInclude Include="BugSlay\WarningsOff.h" />
+    <ClInclude Include="BugSlay\WarningsOn.h" />
+    <ClCompile Include="PathDialog.cpp" />
+    <ClInclude Include="PathDialog.h" />
+    <ClCompile Include=".\ProgressDlg.cpp" />
+    <ClInclude Include=".\ProgressDlg.h" />
+    <ClCompile Include=".\ItemSelectDlg.cpp" />
+    <ClInclude Include=".\ItemSelectDlg.h" />
+    <ClCompile Include=".\SelectSkySetDlg.cpp" />
+    <ClInclude Include=".\SelectSkySetDlg.h" />
+    <ClCompile Include=".\WorldMapCalcDlg.cpp" />
+    <ClInclude Include=".\WorldMapCalcDlg.h" />
+    <ClCompile Include=".\WorldMapEditDlg.cpp" />
+    <ClInclude Include=".\WorldMapEditDlg.h" />
+    <ClCompile Include=".\WorldMapSelectDlg.cpp" />
+    <ClInclude Include=".\WorldMapSelectDlg.h" />
+    <None Include="ReadMe.txt" />
+    <None Include=".\SelectSkySetDlg.htm" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

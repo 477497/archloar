@@ -1,0 +1,458 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug(Profile)|Win32">
+      <Configuration>Debug(Profile)</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release(Profile)|Win32">
+      <Configuration>Release(Profile)</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ReleaseMFC_EffTool|Win32">
+      <Configuration>ReleaseMFC_EffTool</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{DFA4418F-2317-43AC-88BC-4131238533AC}</ProjectGuid>
+    <RootNamespace>EffTool</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <ProjectName>EffTool</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">
+    <OutDir>$(Configuration)\$(Platform)\</OutDir>
+    <IntDir>$(Configuration)\$(Platform)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Create</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug/EffTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;RWDEBUG;USE_MFC;EFF2_SHOWINFO;EFF2_SHOWLOG;EFF2_SHOWERR;_CALCBOUNDINFO;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\include;$(SolutionDir)Include\STLport\stlport;$(SolutionDir)Tools\EffTool;$(SolutionDir)Include\XtreamToolKit;$(SolutionDir)Include\DX;$(SolutionDir)Include\XtreamToolKit\PropertyGrid;$(SolutionDir)SoundLibrary\Include;$(SolutionDir)SoundLibrary\FMOD\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/Zm200 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;rtfsyst.lib;rplodatm.lib;rtpitexd.lib;mss32.lib;rtanim.lib;RpUsrDat.lib;rpspline.lib;rpskin.lib;rphanim.lib;rpmorph.lib;rtquat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rtras.lib;rpworld.lib;rplogo.lib;winmm.lib;rtgcond.lib;rtwing.lib;rtray.lib;rwcore.lib;libfreetype.lib;angelscriptd.lib;rprandom.lib;rppvs.lib;rtbary.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib/debug;$(SolutionDir)rw/lib/debug;D:\svn\source_repos\Xtreme ToolkitPro v11.1.3\lib\vc80;$(SolutionDir)lib/DXLib;$(SolutionDir)lib/debug\XtreamToolKit;$(SolutionDir)lib/debug\STLPort_32bit;$(SolutionDir)SoundLibrary\FMOD\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcd;libcpd;libcmt;libcmtd;libcpmt;libcpmtd;d3dx9.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>..\..\BIN\EffToolD.exe</OutputFile>
+      <ProgramDatabaseFile>.\Debug/EffToolD.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <AdditionalOptions>PatchZipLibD.lib zlibstat.lib Imagehlp.lib %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/EffTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;USE_MFC;EFF2_SHOWINFO;EFF2_SHOWLOG;EFF2_SHOWERR;_CALCBOUNDINFO;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\svn\source_repos\Xtreme ToolkitPro v11.1.3\Source\PropertyGrid;D:\svn\source_repos\Xtreme ToolkitPro v11.1.3\Source;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW/Include;$(SolutionDir)Include/STLPort/stlport;$(SolutionDir)Tools\EffTool;$(SolutionDir)Include\XtreamToolKit;$(SolutionDir)Include\XtreamToolKit\PropertyGrid;$(SolutionDir)Include\DX;$(SolutionDir)SoundLibrary\FMOD\Include;$(SolutionDir)SoundLibrary\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <AdditionalOptions>/Zm200 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;rtfsyst.lib;rplodatm.lib;rtpitexd.lib;mss32.lib;rtanim.lib;RpUsrDat.lib;rpspline.lib;rpskin.lib;rphanim.lib;rpmorph.lib;rtquat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rtras.lib;rpworld.lib;rplogo.lib;winmm.lib;rtgcond.lib;rtwing.lib;rtray.lib;rwcore.lib;libfreetype.lib;rprandom.lib;rppvs.lib;rtbary.lib;angelscript.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib/release;$(SolutionDir)rw/lib/release;$(SolutionDir)lib/release/STLPort_32bit;$(SolutionDir)lib/Release\XtreamToolKit;$(SolutionDir)lib/DXLib;$(SolutionDir)SoundLibrary\FMOD\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcd;libcpd;libcmt;libcmtd;libcpmt;libcpmtd;d3dx9.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Release/EffTool.exe</OutputFile>
+      <ProgramDatabaseFile>.\Release/EffTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Create</PrecompiledHeader>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug/EffTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;RWDEBUG;EFF2_SHOWINFO;EFF2_SHOWLOG;EFF2_SHOWERR;_CALCBOUNDINFO;EFF2_FORTOOL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Program Files\Codejock Software\MFC\ToolkitPro\include\PropertyGrid;C:\Program Files\Codejock Software\MFC\ToolkitPro\include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW/Include;$(SolutionDir)Include/STLPort/stlport;D:\Work\Alef\Tools\EffTool;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>rtfsyst.lib;rplodatm.lib;rtpitexd.lib;mss32.lib;rtanim.lib;RpUsrDat.lib;rpspline.lib;rpskin.lib;rphanim.lib;rpmorph.lib;rtquat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rtras.lib;rpworld.lib;rplogo.lib;winmm.lib;rtgcond.lib;rtwing.lib;rtray.lib;rwcore.lib;libfreetype.lib;AgcModulesD_MFC_Efftool.lib;ApModulesD.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Program Files\Codejock Software\MFC\ToolkitPro\lib_vc71;C:\Program Files\Codejock Software\MFC\ToolkitPro\bin_vc71;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcd;libcpd;libcmt;libcmtd;libcpmt;libcpmtd;d3dx9.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Debug\EffToolD.exe</OutputFile>
+      <ProgramDatabaseFile>.\Debug/EffToolD.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <AdditionalOptions>PatchZipLibD.lib zlibstat.lib Imagehlp.lib %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/EffTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Release/EffTool.exe</OutputFile>
+      <ProgramDatabaseFile>.\Release/EffTool.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>$(IntDir)/vc70.pdb</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/EffTool.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;EFF2_SHOWLOG;EFF2_SHOWERR;_CALCBOUNDINFO;EFF2_FORTOOL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Program Files\Codejock Software\MFC\ToolkitPro\include\PropertyGrid;C:\Program Files\Codejock Software\MFC\ToolkitPro\include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Tools\EffTool;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x412</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>randomam.lib;RtDict.lib;RpUVAnim.lib;rtfsyst.lib;RtRay.lib;rttiff.lib;rtwing.lib;rtgcond.lib;rtimport.lib;RtPITexD.lib;rpmatfx.lib;rplodatm.lib;rpmorph.lib;rtanim.lib;rpspline.lib;rtquat.lib;rpskinmatfx.lib;rtras.lib;rphanim.lib;rpusrdat.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rpworld.lib;rwcore.lib;rplogo.lib;mss32.lib;winmm.lib;libfreetype.lib;ApModules.lib;AgpModules.lib;AgcModules_MFC_Efftool.lib;PatchZipLib.lib;angelscript.lib;rprandom.lib;rppvs.lib;rtbary.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)BIN;C:\Program Files\Codejock Software\MFC\ToolkitPro\lib_vc71;C:\Program Files\Codejock Software\MFC\ToolkitPro\bin_vc71;$(SolutionDir)rw\lib\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>libc;libcd;libcpd;libcmt;libcmtd;libcpmt;libcpmtd;d3dx9.lib;nafxcw.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>..\..\BIN\EffTool.exe</OutputFile>
+      <ProgramDatabaseFile>$(SolutionDir)/Bin/$(ProjectName).pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="BrowserView.cpp" />
+    <ClCompile Include="ChildFrm.cpp" />
+    <ClCompile Include=".\Dlg_PostFX.cpp" />
+    <ClCompile Include="EdtView.cpp" />
+    <ClCompile Include="EffTool.cpp" />
+    <ClCompile Include="EffToolDoc.cpp" />
+    <ClCompile Include="EffToolView.cpp" />
+    <ClCompile Include="FrmView.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="ToolOption.cpp" />
+    <ClCompile Include=".\XTPPropertyGridItemCustum\XTPGI_Camera.cpp" />
+    <ClCompile Include=".\XTPPropertyGridItemCustum\XTPGI_PostFX.cpp" />
+    <ClInclude Include="BrowserView.h" />
+    <ClInclude Include="ChildFrm.h" />
+    <ClInclude Include=".\Dlg_PostFX.h" />
+    <ClInclude Include="EdtView.h" />
+    <ClInclude Include="EffTool.h" />
+    <ClInclude Include="EffToolDoc.h" />
+    <ClInclude Include="EffToolView.h" />
+    <ClInclude Include="FrmView.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="ToolOption.h" />
+    <ClInclude Include=".\XTPPropertyGridItemCustum\XTPGI_Camera.h" />
+    <ClInclude Include=".\XTPPropertyGridItemCustum\XTPGI_PostFX.h" />
+    <None Include="res\bitmap1.bmp" />
+    <None Include="res\bmp00001.bmp" />
+    <None Include="res\EffTool.ico" />
+    <ResourceCompile Include="EffTool.rc" />
+    <None Include="res\EffTool.rc2" />
+    <None Include="res\EffToolDoc.ico" />
+    <ClInclude Include="Resource.h" />
+    <None Include="res\Toolbar.bmp" />
+    <None Include="res\toolbar1.bmp" />
+    <ClCompile Include=".\Util\Arrow.cpp" />
+    <ClInclude Include=".\Util\Arrow.h" />
+    <ClCompile Include=".\Util\Axis.cpp" />
+    <ClInclude Include=".\Util\Axis.h" />
+    <ClCompile Include=".\Util\BitmapLoader.cpp" />
+    <ClInclude Include=".\Util\BitmapLoader.h" />
+    <ClCompile Include=".\Util\Camera.cpp" />
+    <ClInclude Include=".\Util\Camera.h" />
+    <ClInclude Include=".\Util\d3dutil.h" />
+    <ClInclude Include=".\Util\dxutil.h" />
+    <ClInclude Include=".\Util\EffUt_Geo.h" />
+    <ClCompile Include=".\Util\EffUt_HFMap.cpp" />
+    <ClInclude Include=".\Util\EffUt_HFMap.h" />
+    <ClCompile Include=".\Util\EffUt_Vtx.cpp" />
+    <ClInclude Include=".\Util\EffUt_Vtx.h" />
+    <ClCompile Include=".\Util\Grid.cpp" />
+    <ClInclude Include=".\Util\Grid.h" />
+    <ClCompile Include=".\Util\MainWindow.cpp" />
+    <ClInclude Include=".\Util\MainWindow.h" />
+    <ClCompile Include=".\Util\MyEngine.cpp" />
+    <ClInclude Include=".\Util\MyEngine.h" />
+    <ClCompile Include=".\Util\PickUser.cpp" />
+    <ClInclude Include=".\Util\PickUser.h" />
+    <ClCompile Include=".\Util\RenderWare.cpp" />
+    <ClInclude Include=".\Util\RenderWare.h" />
+    <ClCompile Include=".\Util\ShowFrm.cpp" />
+    <ClInclude Include=".\Util\ShowFrm.h" />
+    <ClInclude Include=".\Util\Singleton.hpp" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_EffSet.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_EffSet.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_UINT.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_UINT.h" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPPropertyGridItemEnum.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Board.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Board.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_EffBase.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_EffBase.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Light.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Light.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_MFrm.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_MFrm.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Obj.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Obj.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_PSys.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_PSys.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_PSysSBH.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_PSysSBH.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Sound.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Sound.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Tail.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Tail.h" />
+    <ClInclude Include=".\XTPPropertyGridItemCustum\XTPGI_TerrainBoard.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_AColr.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_AColr.h" />
+    <ClCompile Include="XTPPropertyGridItemCustum\XTPGI_Anim.cpp" />
+    <ClInclude Include="XTPPropertyGridItemCustum\XTPGI_Anim.h" />
+    <ClCompile Include=".\Dlg\Dlg_Effbase.cpp">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\Dlg_Effbase.h" />
+    <ClCompile Include="Dlg\Dlg_EffRenderBase.cpp" />
+    <ClInclude Include="Dlg\Dlg_EffRenderBase.h" />
+    <ClCompile Include=".\Dlg\Dlg_Newanimitem.cpp">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\Dlg_Newanimitem.h" />
+    <ClCompile Include=".\Dlg\Dlg_Neweffanim.cpp">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\Dlg_Neweffanim.h" />
+    <ClCompile Include=".\Dlg\Dlg_Texuvselect.cpp">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\Dlg_Texuvselect.h" />
+    <ClCompile Include="Dlg\DlgEdit.cpp">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgEdit.h" />
+    <ClCompile Include="Dlg\DlgListEffSet.cpp" />
+    <ClInclude Include="Dlg\DlgListEffSet.h" />
+    <ClCompile Include=".\Dlg\DlgNewDpnd.cpp" />
+    <ClInclude Include=".\Dlg\DlgNewDpnd.h" />
+    <ClCompile Include="Dlg\DlgNewEffBase.cpp">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include=".\Dlg\DlgNewEffBase.h" />
+    <ClCompile Include="Dlg\DlgNewEffSet.cpp" />
+    <ClInclude Include="Dlg\DlgNewEffSet.h" />
+    <ClCompile Include="Dlg\DlgStaticPropGrid.cpp" />
+    <ClInclude Include="Dlg\DlgStaticPropGrid.h" />
+    <ClCompile Include="Dlg\DlgTreeEffSet.cpp" />
+    <ClInclude Include="Dlg\DlgTreeEffSet.h" />
+    <ClCompile Include="Dlg\DlgList.cpp">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgList.h" />
+    <ClCompile Include="Dlg\DlgStatic.cpp" />
+    <ClInclude Include="Dlg\DlgStatic.h" />
+    <ClCompile Include="Dlg\DlgTree.cpp">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">..;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="Dlg\DlgTree.h" />
+    <None Include="ReadMe.txt" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClInclude Include="StdAfx.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

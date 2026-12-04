@@ -1,0 +1,761 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AmbOcclMap">
+      <UniqueIdentifier>{E8217DC6-B451-57EE-90A5-404B06291538}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BugSlayer">
+      <UniqueIdentifier>{1F978ED2-32D6-5A9B-9E06-B2752E86A01E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DIBLib">
+      <UniqueIdentifier>{6BC9F701-DE70-564C-9A2D-EB76044EF610}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dialog">
+      <UniqueIdentifier>{366A8D3F-B14B-57D5-8126-D4E728657351}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dungeon">
+      <UniqueIdentifier>{2C80017F-1C67-5E6B-99AE-F744357E6AA1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EngineClass">
+      <UniqueIdentifier>{255EF76E-A381-5B69-95FC-BF4E4F5994EB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{1985F0BD-4CCE-59FF-BD47-49B879645BC6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MainWindow">
+      <UniqueIdentifier>{F65B9670-61AA-5043-9525-4B60C7A7C78A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Map">
+      <UniqueIdentifier>{A2544C87-DAA2-5E23-A849-8B05AE350049}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins">
+      <UniqueIdentifier>{4CA6E0EC-E1F2-5246-9CBC-C339BDA0FC9E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource">
+      <UniqueIdentifier>{F82A920A-3F6B-581E-9C67-EDE74EED9EE9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{C2DFD770-A723-5DD9-A172-0514BB96FBD6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{68A57287-2D88-5131-B953-4F08AA063165}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UTIL">
+      <UniqueIdentifier>{04C022FD-FF8E-59E8-B9C9-29CAD814E804}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Undo">
+      <UniqueIdentifier>{4664885C-C7D7-5530-883D-A80A6F80070D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AdjustHeightDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AlefMapDocument.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AlefToolBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BobbyUtil.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ChildView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ClipPlaneSetDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ConstManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ConvertTextureDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DDSConvertDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EventNatureChangeFilterDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\FindObjectSettingDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GrassSetDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HtmlWnd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="KeyReferenceDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LoginDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapSelectStatic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapTool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\NatureEffectDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="NPCNameDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectBrushSettingDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PositionDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderWare.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RgbSelectStatic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\SpawnDataLoad.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UIMiniMapWnd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UIOutputWnd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UITileList_MapTabWnd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UITileList_ObjectTabWnd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UITileList_TileTabWnd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UITileListWnd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WaterHeightDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <None Include="res\alpha.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\ambient.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\anim.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\background.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\backgroundforEvent.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Blocking_Plugin.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\camera.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\clump.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\color.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\colortable.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\cursor1.cur">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\directional.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\hsv_tabl.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\HSV_Table.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\MapTool.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\MapTool.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\snapto.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\softspot.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Splash.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\spotlight.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Toolbar.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\toolbar1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\TOOLBAT_ICON_DOWN.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\TOOLBAT_ICON_UP.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\trash.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\world.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\zdolly.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\노멀셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\섭디비전셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\섭디비전언셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\알파셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\오브젝트셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\오브젝트언셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\지오메트리셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\지오메트리언셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\타일선택이미지.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\타일선택이미지2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\타일셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\타일언셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\타일창타일.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\타일카테고리셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\타일카테고리언셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\통짜셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\플로트셀렉트.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ClCompile Include="MyEngine.cpp">
+      <Filter>EngineClass</Filter>
+    </ClCompile>
+    <ClInclude Include="MyEngine.h">
+      <Filter>EngineClass</Filter>
+    </ClInclude>
+    <ClCompile Include="MainWindow.cpp">
+      <Filter>MainWindow</Filter>
+    </ClCompile>
+    <ClInclude Include="MainWindow.h">
+      <Filter>MainWindow</Filter>
+    </ClInclude>
+    <ClInclude Include="MapToolConst.h">
+      <Filter>MainWindow</Filter>
+    </ClInclude>
+    <ClCompile Include="HeightMap.cpp">
+      <Filter>Map</Filter>
+    </ClCompile>
+    <ClInclude Include="HeightMap.h">
+      <Filter>Map</Filter>
+    </ClInclude>
+    <ResourceCompile Include="MapTool.rc">
+      <Filter>Resource</Filter>
+    </ResourceCompile>
+    <ClInclude Include="resource.h">
+      <Filter>Resource</Filter>
+    </ClInclude>
+    <ClCompile Include="AtomicFilterDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="AtomicFilterDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="ConstDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="ConstDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="EditConsoleDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="EditConsoleDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="ExportDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="ExportDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="HSVControlStatic.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="HSVControlStatic.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="MapSelectDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="MapSelectDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="ObjectDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="ObjectDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="ObjectPropertiesDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="ObjectPropertiesDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="OptionDialog.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="OptionDialog.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="PortionStatic.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="PortionStatic.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="PrelightAdjustDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="PrelightAdjustDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="ProgressDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="ProgressDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="RgbSelectDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="RgbSelectDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include=".\RoughDisplayDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include=".\RoughDisplayDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="RoughMapGenerateDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="RoughMapGenerateDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="SaveDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="SaveDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="SectorCreateDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="SectorCreateDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="SkyTemplatePreviewDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="SkyTemplatePreviewDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="SkyValueChangeDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="SkyValueChangeDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="SplashDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="SplashDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="SubDivisionDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="SubDivisionDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="TileEditCategoryDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="TileEditCategoryDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="TileNameEditDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="TileNameEditDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UITileList_EditTileDlg.cpp">
+      <Filter>Dialog</Filter>
+    </ClCompile>
+    <ClInclude Include="UITileList_EditTileDlg.h">
+      <Filter>Dialog</Filter>
+    </ClInclude>
+    <ClCompile Include="UndoManager.cpp">
+      <Filter>Undo</Filter>
+    </ClCompile>
+    <ClInclude Include="UndoManager.h">
+      <Filter>Undo</Filter>
+    </ClInclude>
+    <ClCompile Include=".\BossSpawnDlg.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\BossSpawnDlg.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_AmbOcclMap.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_AmbOcclMap.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="Plugin_BitmapExport.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="Plugin_BitmapExport.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="Plugin_Blocking.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="Plugin_Blocking.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_BossSpawn.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_BossSpawn.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="Plugin_CameraWalk.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="Plugin_CameraWalk.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_GeometryEffect.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_GeometryEffect.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="Plugin_Grass.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="Plugin_Grass.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_LineBlock.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_LineBlock.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_LoadBlock.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_LoadBlock.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_MonsterPath.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_MonsterPath.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_NatureEffect.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_NatureEffect.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_NoLayer.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_NoLayer.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="Plugin_NPC.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="Plugin_NPC.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_PathEditor.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_PathEditor.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Plugin_PointLight.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Plugin_PointLight.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="Plugin_TextureInfo.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="Plugin_TextureInfo.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="Plugin_Water.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="Plugin_Water.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="UITileList_Others.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="UITileList_Others.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="UITileList_PluginBase.cpp">
+      <Filter>Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="UITileList_PluginBase.h">
+      <Filter>Plugins</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\BSUFunctions.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\BugslayerUtil.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\CrashHandler.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\CrashHandler.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\GetLoadedModules.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\Internal.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\IsNT.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClCompile Include="BugSlay\NT4ProcessInfo.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClCompile Include="BugSlay\PCH.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\PCH.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClInclude Include="BugSlay\SymbolEngine.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClCompile Include="BugSlay\TLHELPProcessInfo.cpp">
+      <Filter>BugSlayer</Filter>
+    </ClCompile>
+    <ClInclude Include="BugSlay\WarningsOff.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClInclude Include="BugSlay\WarningsOn.h">
+      <Filter>BugSlayer</Filter>
+    </ClInclude>
+    <ClInclude Include=".\DIBAPI.h">
+      <Filter>DIBLib</Filter>
+    </ClInclude>
+    <ClCompile Include=".\DIBUTIL.cpp">
+      <Filter>DIBLib</Filter>
+    </ClCompile>
+    <ClInclude Include=".\DIBUTIL.h">
+      <Filter>DIBLib</Filter>
+    </ClInclude>
+    <ClCompile Include="DungeonTemplateEditDlg.cpp">
+      <Filter>Dungeon</Filter>
+    </ClCompile>
+    <ClInclude Include="DungeonTemplateEditDlg.h">
+      <Filter>Dungeon</Filter>
+    </ClInclude>
+    <ClCompile Include="DungeonToolBar.cpp">
+      <Filter>Dungeon</Filter>
+    </ClCompile>
+    <ClInclude Include="DungeonToolBar.h">
+      <Filter>Dungeon</Filter>
+    </ClInclude>
+    <ClCompile Include="DungeonWnd.cpp">
+      <Filter>Dungeon</Filter>
+    </ClCompile>
+    <ClInclude Include="DungeonWnd.h">
+      <Filter>Dungeon</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AmbOcclMap\AmbOcclMap.cpp">
+      <Filter>AmbOcclMap</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AmbOcclMap\AmbOcclMap.h">
+      <Filter>AmbOcclMap</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AxisManager.cpp">
+      <Filter>UTIL</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AxisManager.h">
+      <Filter>UTIL</Filter>
+    </ClInclude>
+    <ClInclude Include="AdjustHeightDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AlefMapDocument.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AlefToolBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BobbyUtil.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChildView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ClipPlaneSetDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ConstManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ConvertTextureDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DDSConvertDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EventNatureChangeFilterDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\FindObjectSettingDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GrassSetDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HtmlWnd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyReferenceDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LoginDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapSelectStatic.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapTool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\NatureEffectDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="NPCNameDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectBrushSettingDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\PositionDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderWare.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RgbSelectStatic.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\SpawnDataLoad.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UIMiniMapWnd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UIOutputWnd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UITileList_MapTabWnd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UITileList_ObjectTabWnd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UITileList_TileTabWnd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UITileListWnd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WaterHeightDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ApmEventManagerDlg">
+      <UniqueIdentifier>{02DE50EA-306A-5416-B570-22327E40B251}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmEventManagerDlg\소스 파일">
+      <UniqueIdentifier>{D4C8A3AF-4579-57BA-B574-99747F4C31AF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApmEventManagerDlg\헤더 파일">
+      <UniqueIdentifier>{462AC3D8-67BC-5409-80CE-C839F8A868B5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{EE22A9DB-E234-5912-BF88-EEBA20CED70A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{D428C82F-244A-5372-AD82-B1F7708A22B1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{68F8AFDA-28C2-58B1-8E2B-463B397F564A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\ApmDialogs.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <None Include=".\ApmDialogs.def">
+      <Filter>소스 파일</Filter>
+    </None>
+    <ClCompile Include=".\stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ResourceCompile Include=".\ApmDialogs.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+    <None Include=".\res\ApmDialogs.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ClInclude Include=".\ApmEventManagerdlg\ApmEventConditionDlg.h">
+      <Filter>ApmEventManagerDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ApmEventManagerdlg\ApmEventListDlg.h">
+      <Filter>ApmEventManagerDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\ApmEventManagerdlg\ApmEventManagerDlg.h">
+      <Filter>ApmEventManagerDlg\헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ApmEventManagerdlg\ApmEventConditionDlg.cpp">
+      <Filter>ApmEventManagerDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ApmEventManagerdlg\ApmEventListDlg.cpp">
+      <Filter>ApmEventManagerDlg\소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\ApmEventManagerdlg\ApmEventManagerDlg.cpp">
+      <Filter>ApmEventManagerDlg\소스 파일</Filter>
+    </ClCompile>
+    <None Include=".\ReadMe.txt" />
+  </ItemGroup>
+</Project>
