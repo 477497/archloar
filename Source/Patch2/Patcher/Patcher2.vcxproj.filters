@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{7455BD30-09DF-56AB-9BF1-3A2A82EA620B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MFC">
+      <UniqueIdentifier>{34DB6B6D-124B-59FE-B4C6-D7522BCF5A39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{8DFEC5A1-F304-5393-926F-F26F1978B9C7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{6F51AA3D-A9A3-5377-A854-719DFA86E31F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\AuThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AuThread.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Ftp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\FullScanOptionDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Patcher2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Patcher2Dlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Ftp.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\FullScanOptionDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Patcher2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Patcher2Dlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <None Include="res\Patcher2.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ResourceCompile Include="Patcher2.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+    <None Include="res\Patcher2.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ClCompile Include=".\DelayedDirectoryChangeHandler.cpp">
+      <Filter>MFC</Filter>
+    </ClCompile>
+    <ClInclude Include=".\DelayedDirectoryChangeHandler.h">
+      <Filter>MFC</Filter>
+    </ClInclude>
+    <ClCompile Include=".\DirectoryChangeHandler_LB.cpp">
+      <Filter>MFC</Filter>
+    </ClCompile>
+    <ClInclude Include=".\DirectoryChangeHandler_LB.h">
+      <Filter>MFC</Filter>
+    </ClInclude>
+    <ClCompile Include=".\DirectoryChanges.cpp">
+      <Filter>MFC</Filter>
+    </ClCompile>
+    <ClInclude Include=".\DirectoryChanges.h">
+      <Filter>MFC</Filter>
+    </ClInclude>
+    <ClCompile Include=".\FolderPointingDlg.cpp">
+      <Filter>MFC</Filter>
+    </ClCompile>
+    <ClInclude Include=".\FolderPointingDlg.h">
+      <Filter>MFC</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ListBoxDrag.cpp">
+      <Filter>MFC</Filter>
+    </ClCompile>
+    <ClInclude Include=".\ListBoxDrag.h">
+      <Filter>MFC</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ServerEditDlg.cpp">
+      <Filter>MFC</Filter>
+    </ClCompile>
+    <ClInclude Include=".\ServerEditDlg.h">
+      <Filter>MFC</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ServerListCtrl.cpp">
+      <Filter>MFC</Filter>
+    </ClCompile>
+    <ClInclude Include=".\ServerListCtrl.h">
+      <Filter>MFC</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ServerSettingDlg.cpp">
+      <Filter>MFC</Filter>
+    </ClCompile>
+    <ClInclude Include=".\ServerSettingDlg.h">
+      <Filter>MFC</Filter>
+    </ClInclude>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+</Project>

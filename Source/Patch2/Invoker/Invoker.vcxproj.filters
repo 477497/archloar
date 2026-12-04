@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{6944A50C-F90C-5957-8BC7-6653F21AF615}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{623D2003-0DEC-51C1-A916-1D5FFACB7B26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{CBB31472-B4C3-5697-BAFA-6296F0C2856F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\Invoker.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <None Include=".\ArchLord.ico">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <ResourceCompile Include=".\Invoker.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

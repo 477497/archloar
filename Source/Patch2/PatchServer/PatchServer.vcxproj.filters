@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{62C30E2B-F81C-5AD1-9049-0E03D6DD4667}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{B00687E3-3971-513E-A8BB-40FFD2CD73F3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\PatchServer.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PatchServerIOCP.CPP">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PatchServerOverlapped.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PatchServerWinSockLib.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClInclude Include=".\PatchServerIOCP.H">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\PatchServerOverlapped.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\PatchServerWinSockLib.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

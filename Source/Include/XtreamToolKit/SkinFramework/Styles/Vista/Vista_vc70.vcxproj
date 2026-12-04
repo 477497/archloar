@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid></ProjectGuid>
+    <RootNamespace>Vista</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>Vista</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>.\Release/vc70\</OutDir>
+    <IntDir>.\Release/vc70\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MinSpace</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/vc70/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/vc70/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/vc70/</AssemblerListingLocation>
+      <PrecompiledHeaderOutputFile>.\Release/vc70/Vista.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>NDEBUG;WIN32;_WINDOWS;_USRDLL;XTPRESOURCE_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../../../Source;../../../Source/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;_AFXDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x409</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ImportLibrary>.\Release/vc70/Vista.lib</ImportLibrary>
+      <OutputFile>../Vista.cjstyles</OutputFile>
+      <ProgramDatabaseFile>.\Release/vc70/Vista.pdb</ProgramDatabaseFile>
+      <AdditionalOptions>/MACHINE:I386 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Vista.rc" />
+    <None Include="res\Blue_Button.png" />
+    <None Include="res\Blue_CaptionButton.png" />
+    <None Include="res\Blue_CheckBox13.png" />
+    <None Include="res\Blue_CheckBox16.png" />
+    <None Include="res\Blue_CheckBox25.png" />
+    <None Include="res\Blue_Chevron.png" />
+    <None Include="res\Blue_CloseButton.png" />
+    <None Include="res\Blue_CloseGlyph.png" />
+    <None Include="res\Blue_CloseGlyph19.png" />
+    <None Include="res\Blue_CloseGlyph23.png" />
+    <None Include="res\Blue_ComboButton.png" />
+    <None Include="res\Blue_ComboButtonGlyph.png" />
+    <None Include="res\Blue_ExplorerBarHeaderClose.png" />
+    <None Include="res\Blue_ExplorerBarHeaderPin.png" />
+    <None Include="res\Blue_FieldOutlineBlue.png" />
+    <None Include="res\Blue_FrameBottom.png" />
+    <None Include="res\Blue_FrameCaption.png" />
+    <None Include="res\Blue_FrameCaptionMin.png" />
+    <None Include="res\Blue_FrameCaptionSizing.png" />
+    <None Include="res\Blue_FrameLeft.png" />
+    <None Include="res\Blue_FrameMaximized.png" />
+    <None Include="res\Blue_FrameRight.png" />
+    <None Include="res\Blue_Gripper.png" />
+    <None Include="res\Blue_GripperVert.png" />
+    <None Include="res\Blue_GroupBox.png" />
+    <None Include="res\Blue_HelpGlyph.png" />
+    <None Include="res\Blue_HelpGlyph19.png" />
+    <None Include="res\Blue_HelpGlyph23.png" />
+    <None Include="res\Blue_ListViewHeader.png" />
+    <None Include="res\Blue_ListviewHeaderBackground.png" />
+    <None Include="res\Blue_MDICaptionButton.png" />
+    <None Include="res\Blue_MDIGlyphClose.png" />
+    <None Include="res\Blue_MDIGlyphMinimize.png" />
+    <None Include="res\Blue_MDIGlyphRestore.png" />
+    <None Include="res\Blue_MaximizeGlyph.png" />
+    <None Include="res\Blue_MaximizeGlyph19.png" />
+    <None Include="res\Blue_MaximizeGlyph23.png" />
+    <None Include="res\Blue_MinimizeGlyph.png" />
+    <None Include="res\Blue_MinimizeGlyph19.png" />
+    <None Include="res\Blue_MinimizeGlyph23.png" />
+    <None Include="res\Blue_ProgressChunk.png" />
+    <None Include="res\Blue_ProgressChunkVert.png" />
+    <None Include="res\Blue_ProgressTrack.png" />
+    <None Include="res\Blue_ProgressTrackVert.png" />
+    <None Include="res\Blue_RadioButton13.png" />
+    <None Include="res\Blue_RadioButton16.png" />
+    <None Include="res\Blue_RadioButton25.png" />
+    <None Include="res\Blue_ResizeGrip2.png" />
+    <None Include="res\Blue_RestoreGlyph.png" />
+    <None Include="res\Blue_RestoreGlyph19.png" />
+    <None Include="res\Blue_RestoreGlyph23.png" />
+    <None Include="res\Blue_ScrollArrowGlyphs.png" />
+    <None Include="res\Blue_ScrollArrowGlyphsSmall.png" />
+    <None Include="res\Blue_ScrollArrows.png" />
+    <None Include="res\Blue_ScrollShaftHorizontal.png" />
+    <None Include="res\Blue_ScrollShaftVertical.png" />
+    <None Include="res\Blue_ScrollThumbGripperHorizontal.png" />
+    <None Include="res\Blue_ScrollThumbGripperVertical.png" />
+    <None Include="res\Blue_ScrollThumbHorizontal.png" />
+    <None Include="res\Blue_ScrollThumbVertical.png" />
+    <None Include="res\Blue_Separator.png" />
+    <None Include="res\Blue_SeparatorVert.png" />
+    <None Include="res\Blue_SliderTrack.png" />
+    <None Include="res\Blue_SmallCloseButton.png" />
+    <None Include="res\Blue_SmallCloseGlyph.png" />
+    <None Include="res\Blue_SmallFrameCaption.png" />
+    <None Include="res\Blue_SpinButtonBackgroundDown.png" />
+    <None Include="res\Blue_SpinButtonBackgroundLeft.png" />
+    <None Include="res\Blue_SpinButtonBackgroundRight.png" />
+    <None Include="res\Blue_SpinButtonBackgroundUp.png" />
+    <None Include="res\Blue_SpinDownGlyph.png" />
+    <None Include="res\Blue_SpinLeftGlyph.png" />
+    <None Include="res\Blue_SpinRightGlyph.png" />
+    <None Include="res\Blue_SpinUpGlyph.png" />
+    <None Include="res\Blue_StatusBackground.png" />
+    <None Include="res\Blue_StatusPane.png" />
+    <None Include="res\Blue_TabBackground.png" />
+    <None Include="res\Blue_TabItem.png" />
+    <None Include="res\Blue_TabItemLeft.png" />
+    <None Include="res\Blue_TabPaneEdge.png" />
+    <None Include="res\Blue_ToolbarBackground.png" />
+    <None Include="res\Blue_ToolbarButtons.png" />
+    <None Include="res\Blue_ToolbarButtonsSplit.png" />
+    <None Include="res\Blue_ToolbarButtonsSplitDropdown.png" />
+    <None Include="res\Blue_ToolbarButtonsSplitDropdownGlyph.png" />
+    <None Include="res\Blue_ToolbarGripper.png" />
+    <None Include="res\Blue_ToolbarGripperVert.png" />
+    <None Include="res\Blue_TrackBarDown13.png" />
+    <None Include="res\Blue_TrackBarDown16.png" />
+    <None Include="res\Blue_TrackBarDown25.png" />
+    <None Include="res\Blue_TrackBarLeft13.png" />
+    <None Include="res\Blue_TrackBarLeft16.png" />
+    <None Include="res\Blue_TrackBarLeft25.png" />
+    <None Include="res\Blue_TrackBarRight16.png" />
+    <None Include="res\Blue_TrackBarRight25.png" />
+    <None Include="res\Blue_TrackBarUp13.png" />
+    <None Include="res\Blue_TrackBarUp16.png" />
+    <None Include="res\Blue_TrackBarUp25.png" />
+    <None Include="res\Blue_TrackbarHorizontal.png" />
+    <None Include="res\Blue_TrackbarRight13.png" />
+    <None Include="res\Blue_TrackbarVertical.png" />
+    <None Include="res\Blue_TreeExpandCollapse.png" />
+    <None Include="res\Blue_TreeExpandCollapse10.png" />
+    <None Include="res\Blue_TreeExpandCollapse15.png" />
+    <None Include="res\Blue_Normal.ini" />
+    <None Include="res\Blue_Normal.ini" />
+    <None Include="res\Themes.ini" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

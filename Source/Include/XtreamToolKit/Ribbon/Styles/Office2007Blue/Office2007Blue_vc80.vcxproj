@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid></ProjectGuid>
+    <RootNamespace>Office2007Blue</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>Office2007Blue</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>.\Release/vc80\</OutDir>
+    <IntDir>.\Release/vc80\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>.\Release/vc80x64\</OutDir>
+    <IntDir>.\Release/vc80x64\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MinSpace</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/vc80/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/vc80/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/vc80/</AssemblerListingLocation>
+      <PrecompiledHeaderOutputFile>.\Release/vc80/Office2007Blue.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>NDEBUG;WIN32;_WINDOWS;_USRDLL;XTPRESOURCE_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../../../Source;../../../Source/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;_AFXDLL;_XTP_INCLUDE_VERSION;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../../../;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Culture>0x409</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ImportLibrary>.\Release/vc80/Office2007Blue.lib</ImportLibrary>
+      <OutputFile>../Office2007Blue.dll</OutputFile>
+      <ProgramDatabaseFile>.\Release/vc80/Office2007Blue.pdb</ProgramDatabaseFile>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <Optimization>MinSpace</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/vc80x64/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/vc80x64/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/vc80x64/</AssemblerListingLocation>
+      <PrecompiledHeaderOutputFile>.\Release/vc80x64/Office2007Blue.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>NDEBUG;WIN32;_WINDOWS;_USRDLL;XTPRESOURCE_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../../../Source;../../../Source/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;_AFXDLL;_XTP_INCLUDE_VERSION;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../../../;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Culture>0x409</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ImportLibrary>.\Release/vc80x64/Office2007Blue.lib</ImportLibrary>
+      <OutputFile>../Office2007Blue.dll</OutputFile>
+      <ProgramDatabaseFile>.\Release/vc80x64/Office2007Blue.pdb</ProgramDatabaseFile>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Office2007Blue.rc" />
+    <None Include="res\Office2007_ContextTabBlue.png" />
+    <None Include="res\Office2007_ContextTabBlueClient.png" />
+    <None Include="res\Office2007_ContextTabBlueGroupButton.png" />
+    <None Include="res\Office2007_ContextTabBlueHeader.png" />
+    <None Include="res\Office2007_ContextTabCyan.png" />
+    <None Include="res\Office2007_ContextTabCyanClient.png" />
+    <None Include="res\Office2007_ContextTabCyanGroupButtton.png" />
+    <None Include="res\Office2007_ContextTabCyanHeader.png" />
+    <None Include="res\Office2007_ContextTabGreen.png" />
+    <None Include="res\Office2007_ContextTabGreenClient.png" />
+    <None Include="res\Office2007_ContextTabGreenGroupButton.png" />
+    <None Include="res\Office2007_ContextTabGreenHeader.png" />
+    <None Include="res\Office2007_ContextTabGroupCaption.png" />
+    <None Include="res\Office2007_ContextTabGroupClient.png" />
+    <None Include="res\Office2007_ContextTabOrange.png" />
+    <None Include="res\Office2007_ContextTabOrangeClient.png" />
+    <None Include="res\Office2007_ContextTabOrangeGroupButton.png" />
+    <None Include="res\Office2007_ContextTabOrangeHeader.png" />
+    <None Include="res\Office2007_ContextTabPurple.png" />
+    <None Include="res\Office2007_ContextTabPurpleClient.png" />
+    <None Include="res\Office2007_ContextTabPurpleGroupButton.png" />
+    <None Include="res\Office2007_ContextTabPurpleHeader.png" />
+    <None Include="res\Office2007_ContextTabRed.png" />
+    <None Include="res\Office2007_ContextTabRedClient.png" />
+    <None Include="res\Office2007_ContextTabRedGroupButton.png" />
+    <None Include="res\Office2007_ContextTabRedHeader.png" />
+    <None Include="res\Office2007_ContextTabSeparator.png" />
+    <None Include="res\Office2007_ContextTabYellow.png" />
+    <None Include="res\Office2007_ContextTabYellowClient.png" />
+    <None Include="res\Office2007_ContextTabYellowGroupButton.png" />
+    <None Include="res\Office2007_ContextTabYellowHeader.png" />
+    <None Include="res\Office2007_ControlGalleryDown.png" />
+    <None Include="res\Office2007_ControlGalleryPopup.png" />
+    <None Include="res\Office2007_ControlGalleryScrollArrowGlyphs.png" />
+    <None Include="res\Office2007_ControlGalleryScrollArrowsVerticalDark.png" />
+    <None Include="res\Office2007_ControlGalleryScrollArrowsVerticalLight.png" />
+    <None Include="res\Office2007_ControlGalleryScrollThumbGripperVertical.png" />
+    <None Include="res\Office2007_ControlGalleryScrollThumbVertical.png" />
+    <None Include="res\Office2007_ControlGalleryScrollVerticalDark.png" />
+    <None Include="res\Office2007_ControlGalleryScrollVerticalLight.png" />
+    <None Include="res\Office2007_ControlGalleryUp.png" />
+    <None Include="res\Office2007_FrameBottomLeft.png" />
+    <None Include="res\Office2007_FrameBottomRight.png" />
+    <None Include="res\Office2007_FrameCaptionButton.png" />
+    <None Include="res\Office2007_FrameCaptionClose13.png" />
+    <None Include="res\Office2007_FrameCaptionClose17.png" />
+    <None Include="res\Office2007_FrameCaptionClose23.png" />
+    <None Include="res\Office2007_FrameCaptionMaximize13.png" />
+    <None Include="res\Office2007_FrameCaptionMaximize17.png" />
+    <None Include="res\Office2007_FrameCaptionMaximize23.png" />
+    <None Include="res\Office2007_FrameCaptionMinimize13.png" />
+    <None Include="res\Office2007_FrameCaptionMinimize17.png" />
+    <None Include="res\Office2007_FrameCaptionMinimize23.png" />
+    <None Include="res\Office2007_FrameCaptionRestore13.png" />
+    <None Include="res\Office2007_FrameCaptionRestore17.png" />
+    <None Include="res\Office2007_FrameCaptionRestore23.png" />
+    <None Include="res\Office2007_FrameSystemButton.png" />
+    <None Include="res\Office2007_FrameTopCenter.png" />
+    <None Include="res\Office2007_FrameTopLeft.png" />
+    <None Include="res\Office2007_FrameTopRight.png" />
+    <None Include="res\Office2007_MenuCheckedItem.png" />
+    <None Include="res\Office2007_MenuCheckedItemMark.png" />
+    <None Include="res\Office2007_MenuSelectedDisabledItem22.png" />
+    <None Include="res\Office2007_MenuSelectedDisabledItem54.png" />
+    <None Include="res\Office2007_MenuSelectedItem22.png" />
+    <None Include="res\Office2007_MenuSelectedItem54.png" />
+    <None Include="res\Office2007_PopupBarFrame.png" />
+    <None Include="res\Office2007_RibbonGroupButton.png" />
+    <None Include="res\Office2007_RibbonGroupButtonIcon.png" />
+    <None Include="res\Office2007_RibbonGroupCaption.png" />
+    <None Include="res\Office2007_RibbonGroupClient.png" />
+    <None Include="res\Office2007_RibbonGroupQuickAccess.png" />
+    <None Include="res\Office2007_RibbonGroups.png" />
+    <None Include="res\Office2007_RibbonGroupsScrollLeft.png" />
+    <None Include="res\Office2007_RibbonGroupsScrollLeftGlyph.png" />
+    <None Include="res\Office2007_RibbonGroupsScrollRight.png" />
+    <None Include="res\Office2007_RibbonGroupsScrollRightGlyph.png" />
+    <None Include="res\Office2007_RibbonOptionButton.png" />
+    <None Include="res\Office2007_RibbonQuickAccessButton.png" />
+    <None Include="res\Office2007_RibbonQuickAccessFrame.png" />
+    <None Include="res\Office2007_RibbonQuickAccessMore.png" />
+    <None Include="res\Office2007_RibbonTab.png" />
+    <None Include="res\Office2007_RibbonTabSeparator.png" />
+    <None Include="res\Office2007_StatusBarDark.png" />
+    <None Include="res\Office2007_StatusBarDevider.png" />
+    <None Include="res\Office2007_StatusBarGripper.png" />
+    <None Include="res\Office2007_StatusBarLight.png" />
+    <None Include="res\Office2007_StatusBarSeparator.png" />
+    <None Include="res\Office2007_ToolbarButtonCheckBox.png" />
+    <None Include="res\Office2007_ToolbarButtonDropDownGlyph.png" />
+    <None Include="res\Office2007_ToolbarButtons22.png" />
+    <None Include="res\Office2007_ToolbarButtons50.png" />
+    <None Include="res\Office2007_ToolbarButtonsComboDropDown.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialCenter.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialLeft.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialRight.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialSingle.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialSplitCenter.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialSplitDropDownCenter.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialSplitDropDownLeft.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialSplitDropDownRight.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialSplitLeft.png" />
+    <None Include="res\Office2007_ToolbarButtonsSpecialSplitRight.png" />
+    <None Include="res\Office2007_ToolbarButtonsSplit22.png" />
+    <None Include="res\Office2007_ToolbarButtonsSplit50.png" />
+    <None Include="res\Office2007_ToolbarButtonsSplitDropDown22.png" />
+    <None Include="res\Office2007_ToolbarButtonsSplitDropDown50.png" />
+    <None Include="res\Office2007_WorkspaceTopLeft.png" />
+    <None Include="res\Office2007Theme.ini" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

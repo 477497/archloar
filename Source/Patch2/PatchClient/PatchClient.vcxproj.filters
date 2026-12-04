@@ -1,0 +1,522 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="BugSlay">
+      <UniqueIdentifier>{20A39B83-98F8-5B56-9BBD-9A1714D6D2E4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Lib">
+      <UniqueIdentifier>{5B97B1E9-2D10-5792-841C-49FDF50313C0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MFCControl">
+      <UniqueIdentifier>{13DB456C-3EA4-57F5-A815-59A9993FC128}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main">
+      <UniqueIdentifier>{16D8831A-5369-5FCB-B281-390A05B858A5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\Base">
+      <UniqueIdentifier>{E71392A7-D110-5DD5-A689-422A91B6D2A5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\PatchClient">
+      <UniqueIdentifier>{C94E9097-5681-5357-B74F-242D4AA7B468}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Util">
+      <UniqueIdentifier>{D3280866-6100-567E-B085-986C7B2409F7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XCrashReport">
+      <UniqueIdentifier>{140D062A-6965-5A5B-8B21-DBB8EDCB8CEE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="리소스">
+      <UniqueIdentifier>{EF288CA4-1FE5-58D3-95CD-AA104EF8DA5A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="리소스\글로벌">
+      <UniqueIdentifier>{1D334785-DB76-5886-99F1-A4870AE7C95A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="리소스\모듬">
+      <UniqueIdentifier>{A9219BF8-F21A-5D03-BE54-083BAFCB8903}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{3BD5CAFE-28ED-5F83-88CC-4DB0504D030B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{240D3D10-AE3F-5660-879A-6DF788B4FD85}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include=".\AcArchlordInfo.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\DlgAgreement.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\DriverDownDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\LangControl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\zpack\lexical_cast.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\PatchClient.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\PatchClientDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\PatchClientOptionDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\PatchException.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\resource1.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\resource2.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\TaiwanPatchClient.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include=".\zpack\zpack.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AuHanAuth.cpp">
+      <Filter>Lib</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AuHanAuth.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AuJapaneseClientAuth.cpp">
+      <Filter>Lib</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AuJapaneseClientAuth.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AuThread.cpp">
+      <Filter>Lib</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AuThread.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ClientNetworkLib.cpp">
+      <Filter>Lib</Filter>
+    </ClCompile>
+    <ClInclude Include=".\ClientNetworkLib.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClInclude Include=".\HanAuthForClient.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClInclude Include=".\HanAuthForClientKor.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClCompile Include=".\PatchClientLib.cpp">
+      <Filter>Lib</Filter>
+    </ClCompile>
+    <ClInclude Include=".\PatchClientLib.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClCompile Include=".\PatchClientRegistry.cpp">
+      <Filter>Lib</Filter>
+    </ClCompile>
+    <ClInclude Include=".\PatchClientRegistry.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClCompile Include=".\PatchOptionFile.cpp">
+      <Filter>Lib</Filter>
+    </ClCompile>
+    <ClInclude Include=".\PatchOptionFile.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClCompile Include=".\CustomProgressBar.cpp">
+      <Filter>MFCControl</Filter>
+    </ClCompile>
+    <ClInclude Include=".\CustomProgressBar.h">
+      <Filter>MFCControl</Filter>
+    </ClInclude>
+    <ClCompile Include=".\KbcBmp.cpp">
+      <Filter>MFCControl</Filter>
+    </ClCompile>
+    <ClInclude Include=".\KbcBmp.h">
+      <Filter>MFCControl</Filter>
+    </ClInclude>
+    <ClCompile Include=".\KbcButton.cpp">
+      <Filter>MFCControl</Filter>
+    </ClCompile>
+    <ClInclude Include=".\KbcButton.h">
+      <Filter>MFCControl</Filter>
+    </ClInclude>
+    <ClCompile Include=".\MoreButton.cpp">
+      <Filter>MFCControl</Filter>
+    </ClCompile>
+    <ClInclude Include=".\MoreButton.h">
+      <Filter>MFCControl</Filter>
+    </ClInclude>
+    <ClCompile Include=".\NewStatic.cpp">
+      <Filter>MFCControl</Filter>
+    </ClCompile>
+    <ClInclude Include=".\NewStatic.h">
+      <Filter>MFCControl</Filter>
+    </ClInclude>
+    <ClCompile Include=".\TestHtmlView.cpp">
+      <Filter>MFCControl</Filter>
+    </ClCompile>
+    <ClInclude Include=".\TestHtmlView.h">
+      <Filter>MFCControl</Filter>
+    </ClInclude>
+    <ClCompile Include=".\TransparentListBox.cpp">
+      <Filter>MFCControl</Filter>
+    </ClCompile>
+    <ClInclude Include=".\TransparentListBox.h">
+      <Filter>MFCControl</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AutoDetectMemoryLeak.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\cpu_info.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\cpu_info.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include=".\GetDisplayInfo.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Hyperlinks.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Hyperlinks.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\XmlLogger\XmlLogger.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\XmlLogger\XmlLogger.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AcArchlordInfo.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\DlgAgreement.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\DriverDownDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\LangControl.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PatchClient.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PatchClientDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PatchClientOptionDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PatchException.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\TaiwanPatchClient.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\zpack\zpack.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include=".\BasePatchClient.cpp">
+      <Filter>Main\Base</Filter>
+    </ClCompile>
+    <ClInclude Include=".\BasePatchClient.h">
+      <Filter>Main\Base</Filter>
+    </ClInclude>
+    <ClCompile Include=".\ChinaPatchClient.cpp">
+      <Filter>Main\PatchClient</Filter>
+    </ClCompile>
+    <ClInclude Include=".\ChinaPatchClient.h">
+      <Filter>Main\PatchClient</Filter>
+    </ClInclude>
+    <ClCompile Include=".\EnglishPatchClient.cpp">
+      <Filter>Main\PatchClient</Filter>
+    </ClCompile>
+    <ClInclude Include=".\EnglishPatchClient.h">
+      <Filter>Main\PatchClient</Filter>
+    </ClInclude>
+    <ClCompile Include=".\JapanPatchClient.cpp">
+      <Filter>Main\PatchClient</Filter>
+    </ClCompile>
+    <ClInclude Include=".\JapanPatchClient.h">
+      <Filter>Main\PatchClient</Filter>
+    </ClInclude>
+    <ClCompile Include=".\KoreaPatchClient.cpp">
+      <Filter>Main\PatchClient</Filter>
+    </ClCompile>
+    <ClInclude Include=".\KoreaPatchClient.h">
+      <Filter>Main\PatchClient</Filter>
+    </ClInclude>
+    <ClCompile Include=".\TestPatchClient.cpp">
+      <Filter>Main\PatchClient</Filter>
+    </ClCompile>
+    <ClInclude Include=".\TestPatchClient.h">
+      <Filter>Main\PatchClient</Filter>
+    </ClInclude>
+    <ClCompile Include=".\BugSlay\BSUFunctions.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include=".\BugSlay\BugslayerUtil.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClCompile Include=".\BugSlay\CrashHandler.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include=".\BugSlay\CrashHandler.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClCompile Include=".\BugSlay\GetLoadedModules.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include=".\BugSlay\Internal.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClCompile Include=".\BugSlay\IsNT.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClCompile Include=".\BugSlay\NT4ProcessInfo.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClCompile Include=".\BugSlay\PCH.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include=".\BugSlay\PCH.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClInclude Include=".\BugSlay\SymbolEngine.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClCompile Include=".\BugSlay\TLHELPProcessInfo.cpp">
+      <Filter>BugSlay</Filter>
+    </ClCompile>
+    <ClInclude Include=".\BugSlay\WarningsOff.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClInclude Include=".\BugSlay\WarningsOn.h">
+      <Filter>BugSlay</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AuXCrashReport\CrashFileNames.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClInclude Include=".\AuXCrashReport\dbghelp.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AuXCrashReport\ExceptionHandler.cpp">
+      <Filter>XCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AuXCrashReport\ExceptionHandler.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AuXCrashReport\GetWinVer.cpp">
+      <Filter>XCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AuXCrashReport\GetWinVer.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <ClCompile Include=".\AuXCrashReport\MiniVersion.cpp">
+      <Filter>XCrashReport</Filter>
+    </ClCompile>
+    <ClInclude Include=".\AuXCrashReport\MiniVersion.h">
+      <Filter>XCrashReport</Filter>
+    </ClInclude>
+    <None Include=".\ArchLord.ico">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\base.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\BaseBackground.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\button2.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\button2_1.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\button2_2.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\button2_3.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\button2_4.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\button2_5.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\button3.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\button4.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\GlobalImage\Button_Cancel_Set.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\Option\Button_Cancel_Set.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\Button_Close_Set.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\GlobalImage\Button_Close_Set.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\button_option.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\GlobalImage\Button_Save_Set.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\Option\Button_Save_Set.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\GlobalImage\Button_Setup_Set.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\Button_Setup_Set.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\button_start.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\Button_Start_.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\GlobalImage\button_start_Set.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\Common_Button_X.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\res\cursor1.cur">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\Option\OptionBackground_e.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\GlobalImage\OptionBackground_e.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\Option\OptionBackground_k.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\patch_main.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\res\PatchClient.ico">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <ResourceCompile Include=".\PatchClient.rc">
+      <Filter>리소스\모듬</Filter>
+    </ResourceCompile>
+    <None Include=".\res\PatchClient.rc2">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <ResourceCompile Include=".\PatchClient_CHN.rc">
+      <Filter>리소스\모듬</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include=".\PatchClient_jp.rc">
+      <Filter>리소스\모듬</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include=".\PatchClient_Tw.rc">
+      <Filter>리소스\모듬</Filter>
+    </ResourceCompile>
+    <None Include=".\CHNImages\progressbar.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\progressbar_total.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\progressbar_update.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\RandomBackground01.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\RandomBackground02.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\RandomBackground03.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <ClInclude Include=".\Resource.h">
+      <Filter>리소스\모듬</Filter>
+    </ClInclude>
+    <None Include=".\CHNImages\scrollpointer.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\selectserver.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\selectserver_a.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\selectserver_b.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\tab1.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\tab2.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\CHNImages\tab3.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\title_1.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\title_2.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\title_3.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\title_4.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\title_5.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\BMPImages\title_6.bmp">
+      <Filter>리소스\모듬</Filter>
+    </None>
+    <None Include=".\GlobalImage\base.bmp">
+      <Filter>리소스\글로벌</Filter>
+    </None>
+    <None Include=".\GlobalImage\button_option.bmp">
+      <Filter>리소스\글로벌</Filter>
+    </None>
+    <None Include=".\GlobalImage\button_start.bmp">
+      <Filter>리소스\글로벌</Filter>
+    </None>
+    <ResourceCompile Include=".\PatchClient_ENG.rc">
+      <Filter>리소스\글로벌</Filter>
+    </ResourceCompile>
+    <None Include=".\GlobalImage\title_1.bmp">
+      <Filter>리소스\글로벌</Filter>
+    </None>
+    <None Include=".\GlobalImage\title_2.bmp">
+      <Filter>리소스\글로벌</Filter>
+    </None>
+    <None Include=".\GlobalImage\title_3.bmp">
+      <Filter>리소스\글로벌</Filter>
+    </None>
+    <None Include=".\GlobalImage\title_4.bmp">
+      <Filter>리소스\글로벌</Filter>
+    </None>
+    <ClCompile Include=".\stdafx.cpp" />
+    <ClInclude Include=".\stdafx.h" />
+  </ItemGroup>
+</Project>

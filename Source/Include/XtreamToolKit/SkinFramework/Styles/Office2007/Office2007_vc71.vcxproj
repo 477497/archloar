@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid></ProjectGuid>
+    <RootNamespace>Office2007</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>Office2007</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>.\Release/vc71\</OutDir>
+    <IntDir>.\Release/vc71\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MinSpace</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ObjectFileName>.\Release/vc71/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/vc71/</ProgramDataBaseFileName>
+      <AssemblerListingLocation>.\Release/vc71/</AssemblerListingLocation>
+      <PrecompiledHeaderOutputFile>.\Release/vc71/Office2007.pch</PrecompiledHeaderOutputFile>
+      <PreprocessorDefinitions>NDEBUG;WIN32;_WINDOWS;_USRDLL;XTPRESOURCE_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../../../Source;../../../Source/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;_AFXDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x409</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ImportLibrary>.\Release/vc71/Office2007vc71.lib</ImportLibrary>
+      <OutputFile>../Office2007.cjstyles</OutputFile>
+      <ProgramDatabaseFile>.\Release/vc71/Office2007.pdb</ProgramDatabaseFile>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Office2007.rc" />
+    <None Include="res\Office2007_Button.png" />
+    <None Include="res\Office2007_CaptionButton.png" />
+    <None Include="res\Office2007_CheckBox13.png" />
+    <None Include="res\Office2007_CloseGlyph13.png" />
+    <None Include="res\Office2007_CloseGlyph17.png" />
+    <None Include="res\Office2007_CloseGlyph23.png" />
+    <None Include="res\Office2007_ComboButton.png" />
+    <None Include="res\Office2007_ComboButtonGlyph.png" />
+    <None Include="res\Office2007_FrameBottom.png" />
+    <None Include="res\Office2007_FrameCaption.png" />
+    <None Include="res\Office2007_FrameCaptionMin.png" />
+    <None Include="res\Office2007_FrameCaptionSizing.png" />
+    <None Include="res\Office2007_FrameLeft.png" />
+    <None Include="res\Office2007_FrameMaximized.png" />
+    <None Include="res\Office2007_FrameRight.png" />
+    <None Include="res\Office2007_Gripper.png" />
+    <None Include="res\Office2007_GripperVert.png" />
+    <None Include="res\Office2007_GroupBox.png" />
+    <None Include="res\Office2007_HelpGlyph13.png" />
+    <None Include="res\Office2007_HelpGlyph17.png" />
+    <None Include="res\Office2007_ListViewHeader.png" />
+    <None Include="res\Office2007_ListViewHeaderBackground.png" />
+    <None Include="res\Office2007_MaximizeGlyph13.png" />
+    <None Include="res\Office2007_MaximizeGlyph17.png" />
+    <None Include="res\Office2007_MaximizeGlyph23.png" />
+    <None Include="res\Office2007_MinimizeGlyph13.png" />
+    <None Include="res\Office2007_MinimizeGlyph17.png" />
+    <None Include="res\Office2007_MinimizeGlyph23.png" />
+    <None Include="res\Office2007_ProgressChunk.png" />
+    <None Include="res\Office2007_ProgressTrack.png" />
+    <None Include="res\Office2007_RadioButton13.png" />
+    <None Include="res\Office2007_ResizeGrip2.png" />
+    <None Include="res\Office2007_RestoreGlyph13.png" />
+    <None Include="res\Office2007_RestoreGlyph17.png" />
+    <None Include="res\Office2007_RestoreGlyph23.png" />
+    <None Include="res\Office2007_ScrollArrowGlyphs.png" />
+    <None Include="res\Office2007_ScrollArrows.png" />
+    <None Include="res\Office2007_ScrollArrowsHorizontalDark.png" />
+    <None Include="res\Office2007_ScrollArrowsHorizontalLight.png" />
+    <None Include="res\Office2007_ScrollArrowsVerticalDark.png" />
+    <None Include="res\Office2007_ScrollArrowsVerticalLight.png" />
+    <None Include="res\Office2007_ScrollHorizontalDark.png" />
+    <None Include="res\Office2007_ScrollHorizontalLight.png" />
+    <None Include="res\Office2007_ScrollThumbGripperHorizontal.png" />
+    <None Include="res\Office2007_ScrollThumbGripperVertical.png" />
+    <None Include="res\Office2007_ScrollThumbHorizontal.png" />
+    <None Include="res\Office2007_ScrollThumbVertical.png" />
+    <None Include="res\Office2007_ScrollVerticalDark.png" />
+    <None Include="res\Office2007_ScrollVerticalLight.png" />
+    <None Include="res\Office2007_Separator.png" />
+    <None Include="res\Office2007_SeparatorVert.png" />
+    <None Include="res\Office2007_SliderTrack.png" />
+    <None Include="res\Office2007_SmallFrameCaption.png" />
+    <None Include="res\Office2007_SpinButtonBackgroundDown.png" />
+    <None Include="res\Office2007_SpinButtonBackgroundLeft.png" />
+    <None Include="res\Office2007_SpinButtonBackgroundRight.png" />
+    <None Include="res\Office2007_SpinButtonBackgroundUp.png" />
+    <None Include="res\Office2007_SpinDownGlyph.png" />
+    <None Include="res\Office2007_SpinLeftGlyph.png" />
+    <None Include="res\Office2007_SpinRightGlyph.png" />
+    <None Include="res\Office2007_SpinUpGlyph.png" />
+    <None Include="res\Office2007_StatusBackground.png" />
+    <None Include="res\Office2007_StatusPane.png" />
+    <None Include="res\Office2007_TabBackground.png" />
+    <None Include="res\Office2007_TabItemTop.png" />
+    <None Include="res\Office2007_TabItemTopLeft.png" />
+    <None Include="res\Office2007_TabPaneEdge.png" />
+    <None Include="res\Office2007_ToolbarBackground.png" />
+    <None Include="res\Office2007_ToolbarButtons.png" />
+    <None Include="res\Office2007_ToolbarButtonsSplit.png" />
+    <None Include="res\Office2007_ToolbarButtonsSplitDropDown.png" />
+    <None Include="res\Office2007_ToolbarButtonsSplitDropDownGlyph.png" />
+    <None Include="res\Office2007_ToolbarGripper.png" />
+    <None Include="res\Office2007_ToolbarGripperVert.png" />
+    <None Include="res\Office2007_TrackbarDown13.png" />
+    <None Include="res\Office2007_TrackbarHorizontal.png" />
+    <None Include="res\Office2007_TrackbarLeft13.png" />
+    <None Include="res\Office2007_TrackbarRight13.png" />
+    <None Include="res\Office2007_TrackbarUp13.png" />
+    <None Include="res\Office2007_TrackbarVertical.png" />
+    <None Include="res\Office2007_TreeExpandCollapse.png" />
+    <None Include="res\Office2007_TreeExpandCollapse10.png" />
+    <None Include="res\Office2007_TreeExpandCollapse15.png" />
+    <None Include="res\Office2007_Normal.ini" />
+    <None Include="res\Themes.ini" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

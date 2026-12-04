@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{29E76504-FDDF-5FF8-9679-117552B65769}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{FBC0E04E-5E6D-5C02-882D-F13F29E7AB75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0362CB23-85C8-5390-9618-0C1C1FE563EC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\PatchCodeViewer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\PatchCodeViewerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include=".\stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include=".\PatchCodeViewer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\PatchCodeViewerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include=".\stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <None Include=".\res\PatchCodeViewer.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <ResourceCompile Include=".\PatchCodeViewer.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+    <None Include=".\res\PatchCodeViewer.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include=".\res\PatchCodeViewer.manifest" />
+    <None Include=".\ReadMe.txt" />
+  </ItemGroup>
+</Project>

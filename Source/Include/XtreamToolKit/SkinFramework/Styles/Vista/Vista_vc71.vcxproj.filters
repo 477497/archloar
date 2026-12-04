@@ -1,0 +1,340 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Image Files">
+      <UniqueIdentifier>{A4CEEEA2-0C43-5946-8906-6C2E0298EA52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ini Files">
+      <UniqueIdentifier>{D285B0FA-B4B6-5595-82D2-84A051ACD522}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{DB8A653E-0C77-5A4D-A7E9-9643627909C5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Vista.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <None Include="res\Blue_Button.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_CaptionButton.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_CheckBox13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_CheckBox16.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_CheckBox25.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_Chevron.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_CloseButton.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_CloseGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_CloseGlyph19.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_CloseGlyph23.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ComboButton.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ComboButtonGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ExplorerBarHeaderClose.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ExplorerBarHeaderPin.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_FieldOutlineBlue.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_FrameBottom.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_FrameCaption.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_FrameCaptionMin.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_FrameCaptionSizing.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_FrameLeft.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_FrameMaximized.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_FrameRight.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_Gripper.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_GripperVert.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_GroupBox.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_HelpGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_HelpGlyph19.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_HelpGlyph23.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ListViewHeader.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ListviewHeaderBackground.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MaximizeGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MaximizeGlyph19.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MaximizeGlyph23.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MDICaptionButton.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MDIGlyphClose.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MDIGlyphMinimize.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MDIGlyphRestore.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MinimizeGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MinimizeGlyph19.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_MinimizeGlyph23.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ProgressChunk.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ProgressChunkVert.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ProgressTrack.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ProgressTrackVert.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_RadioButton13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_RadioButton16.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_RadioButton25.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ResizeGrip2.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_RestoreGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_RestoreGlyph19.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_RestoreGlyph23.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ScrollArrowGlyphs.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ScrollArrowGlyphsSmall.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ScrollArrows.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ScrollShaftHorizontal.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ScrollShaftVertical.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ScrollThumbGripperHorizontal.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ScrollThumbGripperVertical.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ScrollThumbHorizontal.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ScrollThumbVertical.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_Separator.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SeparatorVert.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SliderTrack.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SmallCloseButton.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SmallCloseGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SmallFrameCaption.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SpinButtonBackgroundDown.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SpinButtonBackgroundLeft.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SpinButtonBackgroundRight.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SpinButtonBackgroundUp.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SpinDownGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SpinLeftGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SpinRightGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_SpinUpGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_StatusBackground.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_StatusPane.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TabBackground.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TabItem.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TabItemLeft.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TabPaneEdge.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ToolbarBackground.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ToolbarButtons.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ToolbarButtonsSplit.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ToolbarButtonsSplitDropdown.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ToolbarButtonsSplitDropdownGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ToolbarGripper.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_ToolbarGripperVert.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarDown13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarDown16.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarDown25.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackbarHorizontal.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarLeft13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarLeft16.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarLeft25.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackbarRight13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarRight16.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarRight25.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarUp13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarUp16.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackBarUp25.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TrackbarVertical.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TreeExpandCollapse.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TreeExpandCollapse10.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_TreeExpandCollapse15.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Blue_Normal.ini">
+      <Filter>Ini Files</Filter>
+    </None>
+    <None Include="res\Blue_Normal.ini">
+      <Filter>Ini Files</Filter>
+    </None>
+    <None Include="res\Themes.ini">
+      <Filter>Ini Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>

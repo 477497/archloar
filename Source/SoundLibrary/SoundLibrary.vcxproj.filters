@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="SoundInstance">
+      <UniqueIdentifier>{1BB8358F-9EF8-51E5-A499-E4C58F7A097A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SoundManager">
+      <UniqueIdentifier>{D044795D-EE59-5006-9DAA-457A7BE3C705}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SoundResource">
+      <UniqueIdentifier>{247A7076-FBF3-505D-9668-8C029DD758EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Util">
+      <UniqueIdentifier>{3C5FBE7A-7CFA-5D01-878F-A6C6439D0E16}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include=".\SoundResource\SoundResource.cpp">
+      <Filter>SoundResource</Filter>
+    </ClCompile>
+    <ClInclude Include=".\SoundResource\SoundResource.h">
+      <Filter>SoundResource</Filter>
+    </ClInclude>
+    <ClCompile Include=".\SoundInstance\Sound2D.cpp">
+      <Filter>SoundInstance</Filter>
+    </ClCompile>
+    <ClInclude Include=".\SoundInstance\Sound2D.h">
+      <Filter>SoundInstance</Filter>
+    </ClInclude>
+    <ClCompile Include=".\SoundInstance\Sound3D.cpp">
+      <Filter>SoundInstance</Filter>
+    </ClCompile>
+    <ClInclude Include=".\SoundInstance\Sound3D.h">
+      <Filter>SoundInstance</Filter>
+    </ClInclude>
+    <ClCompile Include=".\SoundInstance\SoundInstance.cpp">
+      <Filter>SoundInstance</Filter>
+    </ClCompile>
+    <ClInclude Include=".\SoundInstance\SoundInstance.h">
+      <Filter>SoundInstance</Filter>
+    </ClInclude>
+    <ClCompile Include=".\SoundManager\SoundManager.cpp">
+      <Filter>SoundManager</Filter>
+    </ClCompile>
+    <ClInclude Include=".\SoundManager\SoundManager.h">
+      <Filter>SoundManager</Filter>
+    </ClInclude>
+    <ClCompile Include=".\Util\SoundUtil.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClInclude Include=".\Util\SoundUtil.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include=".\Include\DefineSoundMacro.h" />
+  </ItemGroup>
+</Project>

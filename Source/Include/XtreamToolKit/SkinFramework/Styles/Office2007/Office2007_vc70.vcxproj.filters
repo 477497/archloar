@@ -1,0 +1,274 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Image Files">
+      <UniqueIdentifier>{3B937377-ED03-550F-B66F-D9844E412865}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ini Files">
+      <UniqueIdentifier>{F04464DF-9476-5EF5-A7C2-C7733B7CE14F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0ADD172F-C1FD-5D52-872E-4D980BBDC0ED}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Office2007.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <None Include="res\Office2007_Button.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_CaptionButton.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_CheckBox13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_CloseGlyph13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_CloseGlyph17.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_CloseGlyph23.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ComboButton.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ComboButtonGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_FrameBottom.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_FrameCaption.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_FrameCaptionMin.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_FrameCaptionSizing.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_FrameLeft.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_FrameMaximized.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_FrameRight.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_Gripper.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_GripperVert.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_GroupBox.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_HelpGlyph13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_HelpGlyph17.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ListViewHeader.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ListViewHeaderBackground.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_MaximizeGlyph13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_MaximizeGlyph17.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_MaximizeGlyph23.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_MinimizeGlyph13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_MinimizeGlyph17.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_MinimizeGlyph23.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ProgressChunk.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ProgressTrack.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_RadioButton13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ResizeGrip2.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_RestoreGlyph13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_RestoreGlyph17.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_RestoreGlyph23.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollArrowGlyphs.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollArrows.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollArrowsHorizontalDark.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollArrowsHorizontalLight.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollArrowsVerticalDark.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollArrowsVerticalLight.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollHorizontalDark.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollHorizontalLight.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollThumbGripperHorizontal.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollThumbGripperVertical.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollThumbHorizontal.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollThumbVertical.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollVerticalDark.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ScrollVerticalLight.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_Separator.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SeparatorVert.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SliderTrack.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SmallFrameCaption.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SpinButtonBackgroundDown.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SpinButtonBackgroundLeft.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SpinButtonBackgroundRight.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SpinButtonBackgroundUp.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SpinDownGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SpinLeftGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SpinRightGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_SpinUpGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_StatusBackground.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_StatusPane.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TabBackground.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TabItemTop.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TabItemTopLeft.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TabPaneEdge.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ToolbarBackground.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ToolbarButtons.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ToolbarButtonsSplit.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ToolbarButtonsSplitDropDown.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ToolbarButtonsSplitDropDownGlyph.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ToolbarGripper.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_ToolbarGripperVert.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TrackbarDown13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TrackbarHorizontal.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TrackbarLeft13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TrackbarRight13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TrackbarUp13.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TrackbarVertical.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TreeExpandCollapse.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TreeExpandCollapse10.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_TreeExpandCollapse15.png">
+      <Filter>Image Files</Filter>
+    </None>
+    <None Include="res\Office2007_Normal.ini">
+      <Filter>Ini Files</Filter>
+    </None>
+    <None Include="res\Themes.ini">
+      <Filter>Ini Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>
