@@ -7,12 +7,14 @@
 
 int _tmain(int argc, _TCHAR* argv[])
 {
-  	int	i	= _set_SSE2_enable(1);
+  	#ifndef _M_X64
+int	i	= _set_SSE2_enable(1);
 
 	if (i)
 		printf("SSE2 enabled. \n");
 	else
 		printf("SSE2 not enabled; processor does not supoort SSE2.\n");
+#endif
 
   // Init COM so we can use CoCreateInstance
     HRESULT hr = CoInitializeEx( NULL, COINIT_MULTITHREADED );
