@@ -1271,7 +1271,7 @@ attrib +r ..\..\include\*.h
       <WarningLevel>Level3</WarningLevel>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>false</BufferSecurityCheck>
-      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_CONSOLE;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_AREA_GLOBAL_;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -1361,7 +1361,7 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
-      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_CONSOLE;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_AREA_GLOBAL_;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>

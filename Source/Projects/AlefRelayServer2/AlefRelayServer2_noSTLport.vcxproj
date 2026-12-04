@@ -480,14 +480,14 @@
       <WarningLevel>Level3</WarningLevel>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
-      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)Include\Billing\nano;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_AREA_GLOBAL_;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)Include\DX;$(SolutionDir)Include\Billing\nano;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Psapi.lib;AuDynCodeServerD.lib;AgsModulesD.lib;dbghelp.lib;angelscriptd.lib;HanGameForServerD.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(SolutionDir)lib\Debug;$(SolutionDir)lib\Debug\Oracle_32bit;$(SolutionDir)lib\Debug\DynCode_32bit;$(SolutionDir)lib\Debug\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>Psapi.lib;AuDynCodeServerD.lib;ApModulesD.lib;AgpModulesD.lib;AsNetworkLibD.lib;AgsModulesD.lib;dbghelp.lib;angelscriptd.lib;HanGameForServerD.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib\DXLib;$(SolutionDir)lib\Debug;$(SolutionDir)lib\Debug\Oracle_32bit;$(SolutionDir)lib\Debug\DynCode_32bit;$(SolutionDir)lib\Debug\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <OutputFile>$(SolutionDir)Bin\AlefRelayServer2D.exe</OutputFile>
       <ProgramDatabaseFile>$(OutDir)/AlefRelayServer2.pdb</ProgramDatabaseFile>
@@ -543,14 +543,14 @@
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FloatingPointModel>Fast</FloatingPointModel>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
-      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_CONSOLE;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)\include;$(SolutionDir)include\Billing\nano;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_AREA_GLOBAL_;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_CONSOLE;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)Include\DX;F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)\include;$(SolutionDir)include\Billing\nano;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>AgsModules.lib;dbghelp.lib;angelscript.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(SolutionDir)lib\Release;$(SolutionDir)lib\Release\Oracle_32bit;$(SolutionDir)lib\Release\DynCode_32bit;$(SolutionDir)lib\Release\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ApModules.lib;AgpModules.lib;AgsModules.lib;dbghelp.lib;angelscript.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib\DXLib;$(SolutionDir)lib\Release;$(SolutionDir)lib\Release\Oracle_32bit;$(SolutionDir)lib\Release\DynCode_32bit;$(SolutionDir)lib\Release\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <IgnoreSpecificDefaultLibraries>LIBCMT.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>

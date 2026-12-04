@@ -111,7 +111,7 @@ class AgsmLoginQueueInfo : public ApMemory<AgsmLoginQueueInfo, 10000>
 		TCHAR			m_szNewCharacterID[AGPACHARACTER_MAX_ID_STRING + 1];
 #if defined(_AREA_KOREA_) || defined(_AREA_JAPAN_)
 		TCHAR			m_szHanAuthString[2048+1];
-#else if _AREA_GLOBAL_
+#else // _AREA_GLOBAL_ and other non-KOREA/JAPAN areas
 		TCHAR			m_szGBAuthString[2048+1]; //global service authstring
 		DWORD			m_dwAccountGUID;
 		DWORD			m_dwAccountType;
@@ -145,7 +145,7 @@ class AgsmLoginQueueInfo : public ApMemory<AgsmLoginQueueInfo, 10000>
 			ZeroMemory(m_szNewCharacterID, sizeof(m_szNewCharacterID));
 #if defined(_AREA_KOREA_) || defined(_AREA_JAPAN_)
 			ZeroMemory(m_szHanAuthString, sizeof(m_szHanAuthString));
-#else if _AREA_GLOBAL_
+#else // _AREA_GLOBAL_ and other non-KOREA/JAPAN areas
 			ZeroMemory(m_szGBAuthString, sizeof(m_szGBAuthString));
 			m_dwAccountGUID = 0;
 			m_dwAccountType = 0;
