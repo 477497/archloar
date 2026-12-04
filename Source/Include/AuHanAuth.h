@@ -1,14 +1,14 @@
 #ifdef _AREA_KOREA_
 #pragma once
 
-//阿 唱扼喊.. 霸烙喊 滚傈阑 父甸绢 躇栏搁 亮疽阑刨单...
+//如果为每个国家、每个游戏都做好各自的版本就好了...
 #include <windows.h>
 #include <stdio.h>
 
 class CAuHangAuth
 {
 public:
-	//Factory镜鳖 沁绰淡 Mode啊 滴俺扼..
+	//本想用 Factory，但 Mode 有两个..
 	enum eHangAuthType
 	{
 		eHangAuthPatcher	 = 0,

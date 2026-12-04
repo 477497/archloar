@@ -23,3 +23,5 @@ Release MFC/
 *.sdf
 *.VC.db
 *.VC.opendb
+Debug Global/
+Release Global/
