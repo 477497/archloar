@@ -5,6 +5,7 @@
 
 #include "AgsmPvP.h"
 #include <list>
+#include <functional>
 #include "AgsmAI2.h"
 #include "AgpmBattleGround.h"
 #include "AgsmBattleGround.h"

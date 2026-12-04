@@ -16,6 +16,7 @@ AgcmRegistryManager::AgcmRegistryManager()
 	const char * subKey_alpha	= "SOFTWARE\\Webzen\\ArchLord_GB_TEST";
 #else
 	const char * subKey = "SOFTWARE\\ArchLord";
+	const char * subKey_alpha = subKey;
 #endif
 
 #ifndef USE_MFC

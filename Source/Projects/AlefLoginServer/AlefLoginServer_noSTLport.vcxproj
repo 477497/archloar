@@ -294,13 +294,13 @@
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_CONSOLE;_WIN32_WINNT=0x0500;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)Include\DX;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>AuDynCodeServerD.lib;ApModulesD.lib;AgsmLoginDBD.lib;AgsModulesD.lib;dbghelp.lib;angelscriptd.lib;HanGameForServerD.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(SolutionDir)lib\Debug;$(SolutionDir)lib\Debug\Oracle_32bit;$(SolutionDir)lib\Debug\DynCode_32bit;$(SolutionDir)lib\Debug\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>AuDynCodeServerD.lib;ApModulesD.lib;AgpModulesD.lib;AsNetworkLibD.lib;AgsmLoginDBD.lib;AgsModulesD.lib;dbghelp.lib;angelscriptd.lib;HanGameForServerD.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib\Debug;$(SolutionDir)lib\Debug\Oracle_32bit;$(SolutionDir)lib\Debug\DynCode_32bit;$(SolutionDir)lib\Debug\STLPort_32bit;$(SolutionDir)lib\Debug\HanGame\HanGameKorea;$(SolutionDir)lib\DXLib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <OutputFile>$(SolutionDir)Bin\AlefLoginServerD.exe</OutputFile>
       <ProgramDatabaseFile>$(SolutionDir)/Bin/$(ProjectName)D.pdb</ProgramDatabaseFile>
@@ -834,6 +834,7 @@
     <ClCompile Include="..\..\Server\AlefLoginServer\AlefLoginServer.cpp" />
     <ClCompile Include="..\..\Server\AlefLoginServer\ServerEngine.cpp" />
     <ClCompile Include="..\..\Server\AlefLoginServer\ServiceEngine.cpp" />
+    <ClCompile Include="lua_compat.cpp" />
     <ClInclude Include="..\..\Server\AlefLoginServer\ServerEngine.h" />
     <ClInclude Include="..\..\Server\AlefLoginServer\ServiceEngine.h" />
   </ItemGroup>

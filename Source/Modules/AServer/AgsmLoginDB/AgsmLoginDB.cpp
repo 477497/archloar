@@ -2776,7 +2776,11 @@ BOOL AgsmLoginDB::ProcessRemoveCharacterCheckPW( AgsmLoginQueueInfo *pQueryInfo 
 	else
 	{
 		// iQueryResult = ProcessCheckAccountFromDB( pQueryInfo );
+#ifdef _AREA_GLOBAL_
 		iQueryResult = GlobalAuthFromDB( pQueryInfo );
+#else
+		iQueryResult = ProcessCheckAccountFromDB( pQueryInfo );
+#endif
 	}
 
 	if( 1 == iQueryResult )
