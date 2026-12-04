@@ -272,6 +272,7 @@
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
+      <AdditionalOptions>/MANIFEST:NO %(AdditionalOptions)</AdditionalOptions>
       <AdditionalDependencies>rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;randomam.lib;RtDict.lib;RpUVAnim.lib;RtRay.lib;rttiff.lib;rtwing.lib;rtgcond.lib;rtimport.lib;RtPITexD.lib;rpmatfx.lib;rplodatm.lib;rpmorph.lib;rtanim.lib;rpspline.lib;rtquat.lib;rpskinmatfx.lib;rtras.lib;rphanim.lib;rpusrdat.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rpworld.lib;rwcore.lib;rplogo.lib;rtfsyst.lib;winmm.lib;libfreetype.lib;ApModulesD.lib;AgpModulesD.lib;AgcModulesD.lib;PatchZipLibD.lib;angelscriptd.lib;rprandom.lib;rppvs.lib;rtbary.lib;fmodex_vc.lib;HanAuthForClientD.lib;legacy_stdio_definitions.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <AdditionalLibraryDirectories>$(SolutionDir)Lib\DXLib;$(SolutionDir)rw/lib/debug;$(SolutionDir)Lib\Debug\HanGame\HanGameKorea;$(SolutionDir)lib/debug;$(SolutionDir)lib/debug/STLPort_32bit;$(SolutionDir)SoundLibrary\FMOD\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <IgnoreSpecificDefaultLibraries>libcmt;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
