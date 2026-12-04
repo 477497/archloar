@@ -272,8 +272,8 @@
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;randomam.lib;RtDict.lib;RpUVAnim.lib;RtRay.lib;rttiff.lib;rtwing.lib;rtgcond.lib;rtimport.lib;RtPITexD.lib;rpmatfx.lib;rplodatm.lib;rpmorph.lib;rtanim.lib;rpspline.lib;rtquat.lib;rpskinmatfx.lib;rtras.lib;rphanim.lib;rpusrdat.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rpworld.lib;rwcore.lib;rplogo.lib;rtfsyst.lib;winmm.lib;libfreetype.lib;ApModulesD.lib;AgpModulesD.lib;AgcModulesD.lib;PatchZipLibD.lib;angelscriptd.lib;rprandom.lib;rppvs.lib;rtbary.lib;fmodex_vc.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(SolutionDir)rw/lib/debug;$(SolutionDir)Lib\Debug\HanGame\HanGameKorea;$(SolutionDir)lib/debug;$(SolutionDir)lib/debug/STLPort_32bit;$(SolutionDir)SoundLibrary\FMOD\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;randomam.lib;RtDict.lib;RpUVAnim.lib;RtRay.lib;rttiff.lib;rtwing.lib;rtgcond.lib;rtimport.lib;RtPITexD.lib;rpmatfx.lib;rplodatm.lib;rpmorph.lib;rtanim.lib;rpspline.lib;rtquat.lib;rpskinmatfx.lib;rtras.lib;rphanim.lib;rpusrdat.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rpworld.lib;rwcore.lib;rplogo.lib;rtfsyst.lib;winmm.lib;libfreetype.lib;ApModulesD.lib;AgpModulesD.lib;AgcModulesD.lib;PatchZipLibD.lib;angelscriptd.lib;rprandom.lib;rppvs.lib;rtbary.lib;fmodex_vc.lib;HanAuthForClientD.lib;legacy_stdio_definitions.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)Lib\DXLib;$(SolutionDir)rw/lib/debug;$(SolutionDir)Lib\Debug\HanGame\HanGameKorea;$(SolutionDir)lib/debug;$(SolutionDir)lib/debug/STLPort_32bit;$(SolutionDir)SoundLibrary\FMOD\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <IgnoreSpecificDefaultLibraries>libcmt;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <OutputFile>$(SolutionDir)Bin\AlefClientD.exe</OutputFile>
@@ -766,6 +766,8 @@
     <ClCompile Include="..\..\Client\AlefClient\MainWindow.cpp" />
     <ClCompile Include="..\..\Client\AlefClient\MyEngine.cpp" />
     <ClCompile Include="..\..\Client\AlefClient\MyException.cpp" />
+    <ClCompile Include="LegacyCrtShim.cpp" />
+    <ClCompile Include="..\..\Client\HanGameForClient\AuHanAuth.cpp" />
     <ClInclude Include="..\..\Client\AlefClient\LuaFunc.h" />
     <ClInclude Include="..\..\Client\AlefClient\MainWindow.h" />
     <ClInclude Include="..\..\Client\AlefClient\MyEngine.h" />
