@@ -1420,7 +1420,7 @@ BOOL ServerEngine::OnRegisterModule()
 	return TRUE;
 }
 
-unsigned int ServerEngine::TimerThreadRoutine( void* pArg )
+unsigned int __stdcall ServerEngine::TimerThreadRoutine( void* pArg )
 {
 	ServerEngine* pServer = (ServerEngine*)pArg;
 

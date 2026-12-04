@@ -350,13 +350,13 @@
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_CONSOLE;_WIN32_WINNT=0x0500;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)Include\DX;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>AuDynCodeServerD.lib;AsNetworkLibD.lib;AgsModulesD.lib;dbghelp.lib;angelscriptd.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(SolutionDir)lib\Debug;$(SolutionDir)lib\Debug\Oracle_32bit;$(SolutionDir)lib\Debug\DynCode_32bit;$(SolutionDir)lib\Debug\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>AuDynCodeServerD.lib;ApModulesD.lib;AgpModulesD.lib;AsNetworkLibD.lib;AgsModulesD.lib;dbghelp.lib;angelscriptd.lib;HanGameForServerD.lib;legacy_stdio_definitions.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib\DXLib;$(SolutionDir)lib\Debug;$(SolutionDir)lib\Debug\Oracle_32bit;$(SolutionDir)lib\Debug\DynCode_32bit;$(SolutionDir)lib\Debug\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <LargeAddressAware>true</LargeAddressAware>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <OutputFile>$(SolutionDir)Bin\AlefServerD.exe</OutputFile>
@@ -1012,6 +1012,7 @@
     <ClCompile Include="..\..\Server\AlefServer\MemoryPoolStream.cpp" />
     <ClCompile Include="..\..\Server\AlefServer\ServerEngine.cpp" />
     <ClCompile Include="..\..\Server\AlefServer\ServiceEngine.cpp" />
+    <ClCompile Include="lua_compat.cpp" />
     <ClInclude Include="..\..\Server\AlefServer\MemoryPoolStream.h" />
     <ClInclude Include="..\..\Server\AlefServer\ServerEngine.h" />
     <ClInclude Include="..\..\Server\AlefServer\ServiceEngine.h" />

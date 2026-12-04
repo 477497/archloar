@@ -245,7 +245,7 @@ public:
 	static BOOL CheckRelayStatus(INT32 lCID, PVOID pClass, UINT32 uDelay, PVOID pvData);
 	static BOOL Shutdown(INT32 lCID, PVOID pClass, UINT32 uDelay, PVOID pvData);
 
-	static unsigned int TimerThreadRoutine( void* pArg );
+	static unsigned int __stdcall TimerThreadRoutine( void* pArg );
 };
 
 #endif //__SERVERENGINE_H__
