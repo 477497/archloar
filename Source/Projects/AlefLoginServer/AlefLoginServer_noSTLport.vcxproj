@@ -300,6 +300,7 @@
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
+      <AdditionalOptions>/MANIFEST:NO %(AdditionalOptions)</AdditionalOptions>
       <AdditionalDependencies>AuDynCodeServerD.lib;ApModulesD.lib;AgpModulesD.lib;AsNetworkLibD.lib;AgsmLoginDBD.lib;AgsModulesD.lib;dbghelp.lib;angelscriptd.lib;HanGameForServerD.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <AdditionalLibraryDirectories>$(SolutionDir)lib\Debug;$(SolutionDir)lib\Debug\Oracle_32bit;$(SolutionDir)lib\Debug\DynCode_32bit;$(SolutionDir)lib\Debug\STLPort_32bit;$(SolutionDir)lib\Debug\HanGame\HanGameKorea;$(SolutionDir)lib\DXLib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <GenerateDebugInformation>true</GenerateDebugInformation>
