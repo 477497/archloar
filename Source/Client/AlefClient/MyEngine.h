@@ -533,8 +533,6 @@ protected:
 	VOID				PostInit(void);
 
 public:
-	static BOOL		CBGetMyCharacterName(PVOID pvData, PVOID pClass, PVOID pCustData);
-	static BOOL		CBGameguardAuth( PVOID pData, PVOID pClass, PVOID pCustData	);
 
 	INT32			GetTeleportEmptyIndex();
 	TeleportInfo *	GetTeleportPoint( INT32 nIndex );

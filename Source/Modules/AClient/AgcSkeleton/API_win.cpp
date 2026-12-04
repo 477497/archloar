@@ -73,8 +73,6 @@
 
 #include "rtfsyst.h"
 
-#include "AuNPGameLib.h"
-
 #ifdef _USE_DINPUT_
 #include <basetsd.h>
 #include <dinput.h>
@@ -2178,9 +2176,6 @@ WinMain(HINSTANCE instance,
         }
 		*/
 
-		// 게임가드가 종료되면 클라이언트 종료 
-		if( GetNProtect().Check() == FALSE )
-			RsEventHandler( rsQUITAPP, 0 );
     }
 
     /* 

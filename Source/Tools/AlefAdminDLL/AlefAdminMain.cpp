@@ -13,8 +13,6 @@
 #include "AgcmUIChatting2.h"
 #include "AgpmChatting.h"
 
-#include "AuNPGameLib.h"
-
 
 #define MAX_EDIT_MESSAGE_LENGTH			1024 * 1024 * 3			// 3 Mb. 
 

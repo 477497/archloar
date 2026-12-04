@@ -1634,7 +1634,6 @@ BOOL AgsmZoning::SendPacketCharSync(AgpdCharacter *pcsCharacter, UINT32 ulNID)
 														NULL,																	// remained criminal status time
 														NULL,																	// remained murderer point time
 														pcsCharacter->m_szNickName,												// nick name
-														NULL,																	// gameguard
 														NULL																	// last killed time in battlesquare
 														,NULL
 														);
@@ -1712,7 +1711,6 @@ BOOL AgsmZoning::SendPacketCharRemoveSync(AgpdCharacter *pcsCharacter)
 														NULL,								// remained criminal status time
 														NULL,								// remained murderer point time
 														NULL,								// nick name
-														NULL,								// gameguard
 														NULL								// last killed time in battlesquare
 														,NULL
 														);

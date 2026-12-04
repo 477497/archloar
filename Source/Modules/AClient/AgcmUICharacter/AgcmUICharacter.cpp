@@ -3741,7 +3741,6 @@ BOOL AgcmUICharacter::SendRequestResurrectionToTown()
 																NULL,										// remained criminal status time
 																NULL,										// remained murderer point time
 																NULL,										// nick name
-																NULL,										// gameguard
 																NULL,									// last killed time in battlesquare
 																NULL									// ESCAPE 명령어 최근 사용 날짜.
 																);
@@ -3796,7 +3795,6 @@ BOOL AgcmUICharacter::SendRequestResurrectionNow()
 																NULL,								// remained criminal status time
 																NULL,								// remained murderer point time
 																NULL,								// nick name
-																NULL,								// gameguard
 																NULL,									// last killed time in battlesquare
 																NULL									// ESCAPE 명령어 최근 사용 날짜.
 																);
@@ -3855,7 +3853,6 @@ BOOL AgcmUICharacter::SendRequestResurrectionSiege(BOOL bIsInner)
 																NULL,								// remained criminal status time
 																NULL,								// remained murderer point time
 																NULL,								// nick name
-																NULL,								// gameguard
 																NULL,									// last killed time in battlesquare
 																NULL									// ESCAPE 명령어 최근 사용 날짜.
 																);
@@ -3913,7 +3910,6 @@ BOOL AgcmUICharacter::SendRequestResurrectionByOther(CHAR* szName)
 																NULL,								// remained criminal status time
 																NULL,								// remained murderer point time
 																szName,								// nick name
-																NULL,								// gameguard
 																NULL,									// last killed time in battlesquare
 																NULL									// ESCAPE 명령어 최근 사용 날짜.
 																);

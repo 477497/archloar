@@ -17,8 +17,6 @@
 #include <map>
 #include <vector>
 
-#include "AuNProtectAuth.h"
-
 using namespace std;
 
 #define AGPMCHARACTER_MAX_MURDERER_POINT			99999
@@ -63,7 +61,6 @@ typedef enum AgpmCharacterPacketOperation {
 	AGPMCHAR_PACKET_OPERATION_REQUEST_RESURRECTION_SIEGE_INNER,
 	AGPMCHAR_PACKET_OPERATION_REQUEST_RESURRECTION_SIEGE_OUTER,
 	AGPMCHAR_PACKET_OPERATION_ONLINE_TIME,
-	AGPMCHAR_PACKET_OPERATION_NPROTECT_AUTH,
 	AGPMCHAR_PACKET_OPERATION_UPDATE_SKILLINIT_STRING,
 	AGPMCHAR_PACKET_OPERATION_RESURRECTION_BY_OTHER,
 	AGPMCHAR_PACKET_OPERATION_EVENT_EFFECT_ID,
@@ -241,7 +238,6 @@ typedef enum AgpmCharacterCallbackPoint			// Callback ID in Character Module
 	AGPMCHAR_CB_ID_ACTION_EVENT_GAMBLE,
 	AGPMCHAR_CB_ID_UPDATE_NICKNAME,
 	AGPMCHAR_CB_ID_ONLINE_TIME,
-	AGPMCHAR_CB_ID_GAMEGUARD_AUTH,
 	AGPMCHAR_CB_ID_RESURRECTION_BY_OTHER,
 	AGPMCHAR_CB_ID_EVENT_EFFECT_ID,
 	AGPMCHAR_CB_ID_ACTION_EVENT_GACHA,
@@ -443,8 +439,6 @@ struct AuBoxCollision
 	BOOL CollBox( AuPOS *pStart , AuPOS *pVelocity , float fRadius , AuPOS * pvCollPoint );
 };
 
-struct _GG_AUTH_DATA;
-
 // 종족을 좀 편하게 인덱싱 하기 위해서 만든 공용체.
 // by 마고자
 union AuRace
@@ -498,7 +492,6 @@ public:
 
 	BOOL					OnOperationSocialAnimation(INT32 lCID, UINT8 ucSocialActionIndex);
 	BOOL					OnOperationOnlineTime(INT32 lCID, UINT32 ulOnlineTime, INT32 lAddictStatus);
-	BOOL					OnOperationGameguardAuth(INT32 lCID, PVOID pggAuthData);
 	BOOL					OnOperationResurrectionByOther(INT32 lCID, CHAR* szName, INT32 lFlag);
 	BOOL					OnOperationEventEffectID(INT32 lCID, INT32 lEventEffectID);
 
@@ -1062,7 +1055,6 @@ public:
 	BOOL	SetCallbackUpdateNickName(ApModuleDefaultCallBack pfCallback, PVOID pClass);
 
 	BOOL	SetCallbackOnlineTime(ApModuleDefaultCallBack pfCallback, PVOID pClass);
-	BOOL	SetCallbackGameguardAuth(ApModuleDefaultCallBack pfCallback, PVOID pClass);
 	BOOL	SetCallbackResurrectionByOther(ApModuleDefaultCallBack pfCallback, PVOID pClass);
 	BOOL	SetCallbackEventEffectID(ApModuleDefaultCallBack pfCallback, PVOID pClass);
 
@@ -1290,7 +1282,6 @@ public:
 	BOOL	IsInConsulationOffice(AgpdCharacter* pcsCharacter);
 
 	PVOID	MakePacketOnlineTime(AgpdCharacter* pcsCharacter, INT16* pnPacketLength);
-	PVOID	MakePacketGameguardAuth( AgpdCharacter* pcsCharacter, PVOID pggData, INT16 ggDataLength, INT16* pPacketLength );
 	PVOID	MakePacketResurrectionByOther(INT16* pnPacketLength, INT32 lCID, CHAR* szName, INT32 lFlag);
 	PVOID	MakePacketEventEffectID(INT16* pnPacketLength, INT32 lCID, INT32 lEventEffectID);
 

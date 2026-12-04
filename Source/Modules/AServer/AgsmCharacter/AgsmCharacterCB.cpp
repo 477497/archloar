@@ -402,7 +402,6 @@ BOOL AgsmCharacter::CBUpdateMoney(PVOID pData, PVOID pClass, PVOID pCustData)
 																		  NULL,									// remained criminal status time
 																		  NULL,									// remained murderer point time
 																		  NULL,									// nick name
-																		  NULL,									// gameguard
 																		  NULL									// last killed time in battlesquare
 																		  ,NULL
 																		  );
@@ -479,7 +478,6 @@ BOOL AgsmCharacter::CBUpdateBankMoney(PVOID pData, PVOID pClass, PVOID pCustData
 																	  NULL,											// remained criminal status time
 																	  NULL,											// remained murderer point time
 																	  NULL,											// nick name
-																	  NULL,											// gameguard
 																	  NULL											// last killed time in battlesquare
 																	  ,NULL
 																	  );
@@ -552,7 +550,6 @@ BOOL AgsmCharacter::CBUpdateCash(PVOID pData, PVOID pClass, PVOID pCustData)
 																	  NULL,										// remained criminal status time
 																	  NULL,										// remained murderer point time
 																	  NULL,										// nick name
-																	  NULL,										// gameguard
 																	  NULL										// last killed time in battlesquare
 																	  ,NULL
 																	  );
@@ -672,7 +669,6 @@ BOOL AgsmCharacter::CBUpdateStatus(PVOID pData, PVOID pClass, PVOID pCustData)
 																	  NULL,												// remained criminal status time
 																	  NULL,												// remained murderer point time
 																	  NULL,												// nick name
-																	  NULL,												// gameguard
 																	  NULL												// last killed time in battlesquare
 																	  ,NULL
 																	  );
@@ -784,7 +780,6 @@ BOOL AgsmCharacter::CBUpdateActionStatus(PVOID pData, PVOID pClass, PVOID pCustD
 																	  NULL,												// remained criminal status time
 																	  NULL,												// remained murderer point time
 																	  NULL,												// nick name
-																	  NULL,												// gameguard
 																	  NULL												// last killed time in battlesquare
 																	  ,NULL
 																	  );
@@ -878,7 +873,6 @@ BOOL AgsmCharacter::CBUpdateSpecialStatus(PVOID pData, PVOID pClass, PVOID pCust
 																	  NULL,													// remained criminal status time
 																	  NULL,													// remained murderer point time
 																	  NULL,													// nick name
-																	  NULL,													// gameguard
 																	  NULL													// last killed time in battlesquare
 																	  ,NULL
 																	  );
@@ -932,7 +926,6 @@ BOOL AgsmCharacter::SendPacketUpdateEventStatusFlag(AgpdCharacter* pcsCharacter)
 																	  NULL,													// remained criminal status time
 																	  NULL,													// remained murderer point time
 																	  NULL,													// nick name
-																	  NULL,													// gameguard
 																	  NULL													// last killed time in battlesquare
 																	  ,NULL
 																	  );
@@ -1712,9 +1705,6 @@ BOOL AgsmCharacter::CBRemoveChar(PVOID pData, PVOID pClass, PVOID pCustData)
 				if (pcsAgsdCharacter &&
 					pcsAgsdCharacter->m_ulServerID == pcsThisServer->m_lServerID)
 				{
-					// 일본 릴리즈일때만 해당하지만 NULL로 세팅되어 있으니 상관없다.
-					//delete pcsCharacter->m_pGameguard;
-
 #ifdef _AREA_CHINA_
 					g_agsmGameholic.Offline( pcsAgsdCharacter->m_szAccountID,
 											   pcsCharacter->m_szID,

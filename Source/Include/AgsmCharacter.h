@@ -55,8 +55,6 @@ Last Update: 2002. 05. 02
 
 #include "AgsmInterServerLink.h"
 
-#include "AuNProtectAuth.h"
-
 class AgpmArchlord;
 
 #if _MSC_VER < 1300
@@ -235,9 +233,6 @@ private:
 
 	UINT32				m_ulNextProcessIdleTime;
 	UINT32				m_ulNextProcessIdleTime3;
-#ifdef _USE_NPROTECT_GAMEGUARD_
-	CTime				m_ulNextProcessIdleTimeGameGuard;
-#endif
 
 	ApIOCPDispatcher	m_AuIOCPDispatcher;
 	BOOL				m_bUseIOCPDispatcher;
@@ -928,7 +923,6 @@ public:
 
 	BOOL	IsNotLogoutStatus(AgpdCharacter* pcsCharacter);
 	BOOL	IsResurrectingNow(AgpdCharacter* pcsCharacter);
-	static BOOL CBGameGuardAuth(PVOID pData, PVOID pClass, PVOID pCustData);
 
 	BOOL	ProcessSavedSpecialStatus(AgpdCharacter *pcsCharacter, UINT64 ulSpecialStatus, BOOL bAdd);
 	BOOL	LoadSavedSpecialStatus(AgpdCharacter *pcsCharacter);

@@ -1739,7 +1739,6 @@ BOOL AgsmDeath::CBUpdateCharacter(PVOID pData, PVOID pClass, PVOID pCustData)
 																		NULL,									// remained criminal status time
 																		NULL,									// remained murderer point time
 																		NULL,									// nick name
-																		NULL,									// gameguard
 																		NULL									// last killed time in battlesquare
 																		,NULL
 																		);
@@ -1802,7 +1801,6 @@ BOOL AgsmDeath::SendUpdateRecoveryPoint(AgpdCharacter* pcsCharacter, PVOID pvPac
 																NULL,									// remained criminal status time
 																NULL,									// remained murderer point time
 																NULL,									// nick name
-																NULL,									// gameguard
 																NULL									// last killed time in battlesquare
 																,NULL
 																);

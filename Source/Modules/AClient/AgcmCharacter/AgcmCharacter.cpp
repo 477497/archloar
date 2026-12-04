@@ -27,8 +27,6 @@
 #include "AgcmUIHotkey.h"
 #include "AgcmSkill.h"
 
-#include "AuNPGameLib.h"
-
 #include "AgcmEventEffect.h"
 #include "AgcmGuild.h"
 #include "AgcmUIItem.h"
@@ -669,7 +667,6 @@ BOOL	AgcmCharacter::OnAddModule()
 		if( !m_pcsAgpmCharacter->SetCallbackRemoveRide( CBRemoveRide , this ) )	return FALSE;
 		if( !m_pcsAgpmCharacter->SetCallbackAlreadyExistChar( CBAlreadyExistChar , this ) )	return FALSE;
 		if( !m_pcsAgpmCharacter->SetCallbackStreamReadImportData(CharacterImportDataReadCB, this)) return FALSE;
-		if( !m_pcsAgpmCharacter->SetCallbackGameguardAuth( CBGameguardAuth, this ) ) return FALSE;
 
 	}
 
@@ -5845,7 +5842,6 @@ BOOL AgcmCharacter::SendCancelTransform(INT32 lCID)
 		NULL,							// remained criminal status time
 		NULL,							// remained murderer point time
 		NULL,							// nick name
-		NULL,							// gameguard
 		NULL							// last killed time in battlesquare
 		,NULL												// ESCAPE 명령어 최근 사용 날짜.
 		);
@@ -5991,7 +5987,6 @@ BOOL AgcmCharacter::SendMoveCharacter( AuPOS* posCurrent, AuPOS *posDest, MOVE_D
 			NULL,								// remained criminal status time
 			NULL,								// remained murderer point time
 			NULL,								// nick name
-			NULL,								// gameguard
 			NULL,								// last killed time in battlesquare
 			NULL								// ESCAPE 명령어 최근 사용 날짜.
 			);
@@ -6065,7 +6060,6 @@ BOOL AgcmCharacter::SendMoveFollowCharacter(INT32 lTargetCID, INT32 lFollowDista
 		NULL,									// remained criminal status time
 		NULL,									// remained murderer point time
 		NULL,									// nick name
-		NULL,									// gameguard
 		NULL,									// last killed time in battlesquare
 		NULL									// ESCAPE 명령어 최근 사용 날짜.
 		);
@@ -6139,7 +6133,6 @@ BOOL AgcmCharacter::SendStopCharacter()
 		NULL,								// remained criminal status time
 		NULL,								// remained murderer point time
 		NULL,								// nick name
-		NULL,								// gameguard
 		NULL,									// last killed time in battlesquare
 		NULL									// ESCAPE 명령어 최근 사용 날짜.
 		);
@@ -6226,7 +6219,6 @@ BOOL AgcmCharacter::SendActionInfo(AgpdCharacterActionType nType, INT32 lTargetC
 			NULL,						// remained criminal status time
 			NULL,						// remained murderer point time
 			NULL,						// nick name
-			NULL,						// gameguard
 			NULL,									// last killed time in battlesquare
 			NULL									// ESCAPE 명령어 최근 사용 날짜.
 			);
@@ -6298,7 +6290,6 @@ BOOL AgcmCharacter::SendSocialAnimation	( UINT8 ucSocialAnimation	)
 		NULL,									// remained criminal status time
 		NULL,									// remained murderer point time
 		NULL,									// nick name
-		NULL,									// gameguard
 		NULL,									// last killed time in battlesquare
 		NULL									// ESCAPE 명령어 최근 사용 날짜.
 		);
@@ -8286,7 +8277,6 @@ BOOL AgcmCharacter::SendMoveMoneyFromInventoryToBank(AgpdCharacter *pcsCharacter
 		NULL,									// remained criminal status time
 		NULL,									// remained murderer point time
 		NULL,									// nick name
-		NULL,									// gameguard
 		NULL,									// last killed time in battlesquare
 		NULL									// ESCAPE 명령어 최근 사용 날짜.
 		);
@@ -8346,7 +8336,6 @@ BOOL AgcmCharacter::SendMoveMoneyFromBankToInventory(AgpdCharacter *pcsCharacter
 		NULL,										// remained criminal status time
 		NULL,										// remained murderer point time
 		NULL,										// nick name
-		NULL,										// gameguard
 		NULL,									// last killed time in battlesquare
 		NULL									// ESCAPE 명령어 최근 사용 날짜.
 		);
@@ -8904,16 +8893,6 @@ public:
 private:
 	const AgpdCharacter *pCharacterReAdded_;
 };
-
-BOOL AgcmCharacter::CBGameguardAuth( PVOID pData, PVOID pClass, PVOID pCustData )
-{
-	if ( !pCustData ) 
-		return FALSE;
-
-	GetNProtect().Auth( pCustData );
-
-	return TRUE;
-}
 
 BOOL	AgcmCharacter::CBAlreadyExistChar(PVOID pData, PVOID pClass, PVOID pCustData)
 {
@@ -11703,32 +11682,6 @@ void AgcmCharacter::_UpdateFactorCharacterType( AgpdCharacter* ppdCharacter, INT
 	m_pcsAgpmFactors->SetFactor( ppdFactorResult, ppdNewFactor, AGPD_FACTORS_TYPE_CHAR_TYPE );
 }
 
-#if !defined(USE_MFC) && defined( _USE_NPROTECT_GAMEGUARD_ )
-BOOL CALLBACK NPGameMonSend(DWORD dwMsg)
-{
-	return AgcmCharacter::m_pThisAgcmCharacter->SendGameGuardAuth((PVOID)dwMsg, sizeof(GG_AUTH_DATA));
-}
-
-BOOL AgcmCharacter::SendGameGuardAuth(PVOID pggData, INT16 ggDataLength)
-{
-	AgpdCharacter* pcsCharacter = GetSelfCharacter();
-	if(!pcsCharacter)
-		return FALSE;
-
-	INT16 pPacketLength = 0;
-
-	PVOID pvPacket = m_pcsAgpmCharacter->MakePacketGameguardAuth(pcsCharacter, pggData, ggDataLength, &pPacketLength);
-
-	if(pvPacket)
-	{
-		SendPacket(pvPacket, pPacketLength);
-		m_pcsAgpmCharacter->m_csPacket.FreePacket(pvPacket);
-	}
-
-	return TRUE;
-}
-
-#endif
 BOOL AgcmCharacter::CBUpdateIgnoreStatus( PVOID pData, PVOID pClass, PVOID pCustData )
 {
 	if(!pClass || !pData)

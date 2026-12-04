@@ -262,7 +262,6 @@ AgpmCharacter::AgpmCharacter()
 							AUTYPE_INT32,			1,											// remained criminal status time
 							AUTYPE_INT32,			1,											// remained murderer point time
 							AUTYPE_CHAR,			AGPACHARACTER_MAX_CHARACTER_NICKNAME,		// nick name
-							AUTYPE_MEMORY_BLOCK,	1,											// gameguard auth data
 							AUTYPE_UINT32,			1,											// last killed time in battlesquare
 							AUTYPE_UINT32,			1,											// ESCAPE 명령어 최근 사용 날짜.
 							AUTYPE_END,				0
@@ -3109,11 +3108,6 @@ BOOL AgpmCharacter::SetCallbackOnlineTime(ApModuleDefaultCallBack pfCallback, PV
 	return SetCallback(AGPMCHAR_CB_ID_ONLINE_TIME, pfCallback, pClass);
 }
 
-BOOL AgpmCharacter::SetCallbackGameguardAuth( ApModuleDefaultCallBack pfCallback, PVOID pClass)
-{
-	return SetCallback(AGPMCHAR_CB_ID_GAMEGUARD_AUTH, pfCallback, pClass);
-}
-
 BOOL AgpmCharacter::SetCallbackResurrectionByOther(ApModuleDefaultCallBack pfCallback, PVOID pClass)
 {
 	return SetCallback(AGPMCHAR_CB_ID_RESURRECTION_BY_OTHER, pfCallback, pClass);
@@ -3389,8 +3383,6 @@ BOOL AgpmCharacter::OnReceive(UINT32 ulType, PVOID pvPacket, INT16 nSize, UINT32
 	INT8			cIsTransform	= -1;
 	CHAR			*szSkillInit	= NULL;
 	CHAR			*szNickName		= NULL;
-	PVOID			pggAuthData	= 0;
-	UINT16			unGGLength = 0;
 	
 
 	INT8			cFaceIndex	= -1;
@@ -3440,7 +3432,6 @@ BOOL AgpmCharacter::OnReceive(UINT32 ulType, PVOID pvPacket, INT16 nSize, UINT32
 							&lRemainedCriminalTime,								// remained criminal status time
 							&lRemainedMurdererTime,								// remained murderer point time
 							&szNickName,										// nick name
-							&pggAuthData, &unGGLength,							// gameguard auth data
 							&lLastKilledTimeInBattleSquare,						// last killed time in battlesquare
 							&lLastUsedEscapeCommandDate							// ESCAPE 명령어 최근 사용 날짜.
 							);
@@ -3729,12 +3720,6 @@ BOOL AgpmCharacter::OnReceive(UINT32 ulType, PVOID pvPacket, INT16 nSize, UINT32
 	case AGPMCHAR_PACKET_OPERATION_ONLINE_TIME:
 		{
 			OnOperationOnlineTime(lCID, (UINT32)lRemainedCriminalTime, lRemainedMurdererTime);
-		}
-		break;
-
-	case AGPMCHAR_PACKET_OPERATION_NPROTECT_AUTH:
-		{
-			OnOperationGameguardAuth( lCID, pggAuthData );
 		}
 		break;
 
@@ -4655,13 +4640,6 @@ BOOL AgpmCharacter::OnOperationOnlineTime(INT32 lCID, UINT32 ulOnlineTime, INT32
 	EnumCallback(AGPMCHAR_CB_ID_ONLINE_TIME, pcsCharacter, NULL);
 
 	pcsCharacter->m_Mutex.Release();
-
-	return TRUE;
-}
-
-BOOL AgpmCharacter::OnOperationGameguardAuth( INT32 lCID, PVOID pggAuth )
-{
-	EnumCallback(AGPMCHAR_CB_ID_GAMEGUARD_AUTH, &lCID, pggAuth);
 
 	return TRUE;
 }
@@ -6177,7 +6155,6 @@ PVOID AgpmCharacter::MakePacketOptionFlag(AgpdCharacter *pcsCharacter, INT32 lOp
 											NULL,												// remained criminal status time
 											NULL,												// remained murderer point time
 											NULL,												// nick name
-											NULL,												// gameguard
 											NULL												// last killed time in battlesquare
 											,NULL												// ESCAPE 명령어 최근 사용 날짜.
 											);
@@ -6268,7 +6245,6 @@ PVOID AgpmCharacter::MakePacketCharView(AgpdCharacter *pcsCharacter, INT16 *pnPa
 											NULL,														// remained criminal status time
 											NULL,														// remained murderer point time
 											pcsCharacter->m_szNickName,									// nick name
-											NULL,														// gameguard
 											NULL														// last killed time in battlesquare
 											,NULL												// ESCAPE 명령어 최근 사용 날짜.
 											);
@@ -6821,7 +6797,6 @@ PVOID AgpmCharacter::MakePacketCharLevel(AgpdCharacter *pcsCharacter, INT16 *pnP
 											NULL,												// remained criminal status time
 											NULL,												// remained murderer point time
 											NULL,												// nick name
-											NULL,												// gameguard
 											NULL												// last killed time in battlesquare
 											,NULL												// ESCAPE 명령어 최근 사용 날짜.
 											);
@@ -7662,47 +7637,6 @@ BOOL AgpmCharacter::IsInConsulationOffice(AgpdCharacter* pcsCharacter)
 	return FALSE;
 }
 
-PVOID AgpmCharacter::MakePacketGameguardAuth( AgpdCharacter* pcsCharacter, PVOID pggData, INT16 ggDataLength, INT16* pPacketLength )
-{
-	INT8 cOperation = AGPMCHAR_PACKET_OPERATION_NPROTECT_AUTH;
-
-	PVOID pvPacket = m_csPacket.MakePacket(TRUE, pPacketLength, AGPMCHARACTER_PACKET_TYPE,
-									&cOperation,
-									&pcsCharacter->m_lID,
-									NULL,						// Character Template ID
-									NULL,						// Game ID
-									NULL,						// Character Status
-									NULL,						// Move Packet
-									NULL,						// Action Packet
-									NULL,						// Factor Packet
-									NULL,						// llMoney
-									NULL,						// bank money
-									NULL,						// cash
-									NULL,						// character action status
-									NULL,						// character criminal status
-									NULL,						// attacker id (정당방위 설정에 필요)
-									NULL,						// 새로 생성되서 맵에 들어간넘인지 여부
-									NULL,						// region index
-									NULL,						// social action index
-									NULL,						// special status
-									NULL,						// is transform status
-									NULL,						// skill initialization text
-									NULL,						// face index
-									NULL,						// hair index
-									NULL,						// Option Flag
-									NULL,						// bank size
-									NULL,						// event status flag
-									NULL,						// remained criminal status time
-									NULL,						// remained murderer point time
-									NULL,						// nick name
-									pggData, &ggDataLength,		// gameguard auth data
-									NULL
-									,NULL												// ESCAPE 명령어 최근 사용 날짜.
-									);
-
-	return pvPacket;
-}
-
 PVOID AgpmCharacter::MakePacketOnlineTime(AgpdCharacter* pcsCharacter, INT16* pnPacketLength)
 {
 	if(!pcsCharacter || !pnPacketLength)
@@ -7739,7 +7673,6 @@ PVOID AgpmCharacter::MakePacketOnlineTime(AgpdCharacter* pcsCharacter, INT16* pn
 											&pcsCharacter->m_ulOnlineTime,						// remained criminal status time
 											&pcsCharacter->m_lAddictStatus,						// remained murderer point time
 											NULL,												// nick name
-											NULL,												// gameguard
 											NULL												// last killed time in battlesquare
 											,NULL
 											);
@@ -7782,7 +7715,6 @@ PVOID AgpmCharacter::MakePacketResurrectionByOther(INT16* pnPacketLength, INT32 
 											NULL,												// remained criminal status time
 											NULL,												// remained murderer point time
 											szName,												// nick name
-											NULL,												// gameguard
 											NULL												// last killed time in battlesquare
 											,NULL
 											);
@@ -7825,7 +7757,6 @@ PVOID AgpmCharacter::MakePacketEventEffectID(INT16* pnPacketLength, INT32 lCID, 
 											NULL,												// remained criminal status time
 											NULL,												// remained murderer point time
 											NULL,												// nick name
-											NULL,												// gameguard
 											NULL												// last killed time in battlesquare
 											,NULL
 											);

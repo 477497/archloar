@@ -2534,7 +2534,6 @@ BOOL AgcmUILogin::CBReturnGame(PVOID pClass, PVOID pData1, PVOID pData2, PVOID p
 		NULL,										// remained criminal status time
 		NULL,										// remained murderer point time
 		NULL,										// nick name
-		NULL,										// gameguard
 		NULL,									// last killed time in battlesquare
 		NULL									// ESCAPE 명령어 최근 사용 날짜.
 		);

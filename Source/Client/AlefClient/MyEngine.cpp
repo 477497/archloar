@@ -68,21 +68,11 @@
 
 	HMODULE g_hgpshelp = NULL;
 
-	#ifndef _DEBUG
-		#include "AuNPGameLib.h"
-		#pragma comment(lib, "NPGameLib_MTDLL.lib")
-
-		BOOL CALLBACK NPGameMonCallback(DWORD dwMsg, DWORD dwArg);
-		char* GetNPMessage(DWORD dwResult);
-	#endif
 #endif
 
 #ifdef _AREA_KOREA_
 	#include "AuHanAuth.h"
 #endif
-
-#include "AuNProtectAuth.h"
-#include "AuNPGameLib.h"
 
 #include "AgcAuth.h"
 
@@ -499,43 +489,6 @@ MyEngine::MyEngine() : CMyException( this )
 		pLua->AddFunction( MVLuaGlue[i].name, MVLuaGlue[i].func );
 	}
 
-	#ifdef _USE_HACKSHIELD_
-	// 마고자 (2005-04-20 오전 11:23:20) : 
-	// HackShield 관련 코드 주석 
-	int nResult;
-	nResult = _AhnHS_Initialize(
-		"EHSvc.dll",
-		AhnHS_Callback,
-		2901,
-		"46300B2E4F216FE0",
-		AHNHS_CHKOPT_SPEEDHACK
-		//| AHNHS_CHKOPT_READWRITEPROCESSMEMORY
-		//| AHNHS_CHKOPT_KDTARCER
-		//| AHNHS_CHKOPT_OPENPROCESS
-		| AHNHS_CHKOPT_AUTOMOUSE
-		| AHNHS_CHKOPT_MESSAGEHOOK
-		//| AHNHS_CHKOPT_PROCESSSCAN
-		//| AHNHS_CHKOPT_HSMODULE_CHANGE
-		//| AHNHS_USE_LOG_FILE
-		,
-		AHNHS_SPEEDHACK_SENSING_RATIO_NORMAL );
-
-	switch( nResult )
-	{
-	case HS_ERR_OK:
-		// no error
-
-		break;
-	default:
-		// Error!
-		::MessageBox( NULL , "HShield 초기화 과정에서 문제가 발생했습니다. 클라이언트를 강제 종료합니다." , "Archlord" ,  MB_ICONWARNING );
-		ExitProcess( 1 );
-		break;
-	}
-
-	_AhnHS_StartService	();
-	#endif// _USE_HACKSHIELD_
-
 #ifdef _AREA_JAPAN_
 	g_hgpshelp = LoadLibrary(_T("HGPSHELP.DLL"));
 #endif
@@ -675,16 +628,6 @@ BOOL		MyEngine::OnCreateLight		()	// 광원을 생성해서. 두 변수에 설정해준다. m_pL
 BOOL MyEngine::OnRegisterModule()
 {
 	_set_SSE2_enable(1);
-
-	if ( !GetNProtect().Init() )
-	{
-		// 강제 종료..
-		//::ExitProcess( 1 );
-		RsEventHandler( rsQUITAPP, 0 );
-		return FALSE;
-	}
-
-	GetNProtect().SetWndHandle( g_pEngine->GethWnd() );
 
 	g_AuCircularBuffer.Init(2048 * 1024);
 	g_AuCircularOutBuffer.Init(100 * 1024);
@@ -1157,8 +1100,6 @@ BOOL MyEngine::OnRegisterModule()
 		g_pcsAgpmCharacter->	SetMaxCharacter			( 1500							);
 		g_pcsAgpmCharacter->	SetMaxCharacterRemove	( 1000							);
 		g_pcsAgpmCharacter->	SetProcessMoveFollowInterval	( 200					);
-		
-		g_pcsAgpmCharacter->SetCallbackGameguardAuth( CBGameguardAuth, NULL );
 	}
 
 	if (g_pcsAgcmCharacter)
@@ -1187,8 +1128,6 @@ BOOL MyEngine::OnRegisterModule()
 #ifndef _BIN_EXEC_
 		g_pcsAgcmCharacter->AddFlags(E_AGCM_CHAR_FLAGS_EXPORT);
 #endif
-		
-		g_pcsAgcmCharacter->SetCallbackSettingCharacterOK(CBGetMyCharacterName, NULL);
 	}
 
 	if (g_pcsAgpmItem)
@@ -1357,9 +1296,6 @@ BOOL MyEngine::OnRegisterModule()
 		g_pcsAgcmLogin->SetMainWindow( m_pMainWindow );
 		if (m_szLoginServer)
 			g_pcsAgcmLogin->SetLoginServer(m_szLoginServer);
-		#if defined( _AREA_JAPAN_ ) && !defined( _DEBUG )
-		g_pcsAgcmLogin->SetCallbackCharacterName( CBGetMyCharacterName , NULL );
-		#endif
 	}
 
 	if (g_pcsAgcmUITips)
@@ -2067,27 +2003,6 @@ void MyEngine::PostInit(void)
 	}
 
 	::DeleteFile("ArchlordJPTest.ini");
-}
-
-BOOL		MyEngine::CBGetMyCharacterName(PVOID pvData, PVOID pClass, PVOID pCustData)
-{
-	#if defined( _AREA_JAPAN_ )
-		GetNProtect().Send( (TCHAR*)pvData );
-	#else
-		GetNProtect().Send( (TCHAR*)pCustData );
-	#endif
-
-	return TRUE;
-}
-
-BOOL MyEngine::CBGameguardAuth( PVOID pData, PVOID pClass, PVOID pCustData )
-{
-	if ( /*!pData || !pClass ||*/ !pCustData ) 
-		return FALSE;
-
-	GetNProtect().Auth( pCustData );
-
-	return TRUE;
 }
 
 TeleportInfo *	MyEngine::GetTeleportPoint( INT32 nIndex )

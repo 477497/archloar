@@ -136,7 +136,7 @@
 			/>
 			<Tool
 				Name="VCCLCompilerTool"
-				AdditionalIncludeDirectories="&quot;$(SolutionDir)Include&quot;;&quot;$(SolutionDir)RW\Include&quot;;&quot;$(SolutionDir)Include\STLport\stlport&quot;;&quot;$(SolutionDir)include\Lua&quot;;&quot;$(SolutionDir)Projects\DShowLib&quot;;&quot;$(SolutionDir)Modules\AUtility&quot;;&quot;$(SolutionDir)lib\nprotect\ver_1_0_60&quot;"
+				AdditionalIncludeDirectories="&quot;$(SolutionDir)Include&quot;;&quot;$(SolutionDir)RW\Include&quot;;&quot;$(SolutionDir)Include\STLport\stlport&quot;;&quot;$(SolutionDir)include\Lua&quot;;&quot;$(SolutionDir)Projects\DShowLib&quot;;&quot;$(SolutionDir)Modules\AUtility&quot;"
 				PreprocessorDefinitions="WIN32;_WINDOWS;NDEBUG;_AFXEXT;_AREA_KOREA_"
 				RuntimeLibrary="2"
 				TreatWChar_tAsBuiltInType="true"
@@ -162,7 +162,7 @@
 				AdditionalDependencies="dbghelp.lib"
 				OutputFile="$(SolutionDir)Bin/Release/ApmDialogs.dll"
 				LinkIncremental="1"
-				AdditionalLibraryDirectories="&quot;$(SolutionDir)lib/release&quot;;&quot;$(SolutionDir)rw/lib/release&quot;;&quot;$(SolutionDir)Lib\Release\STLPort_32bit&quot;;&quot;$(SolutionDir)lib\nprotect\ver_1_0_60&quot;;&quot;$(SolutionDir)lib/dxlib&quot;"
+				AdditionalLibraryDirectories="&quot;$(SolutionDir)lib/release&quot;;&quot;$(SolutionDir)rw/lib/release&quot;;&quot;$(SolutionDir)Lib\Release\STLPort_32bit&quot;;&quot;$(SolutionDir)lib/dxlib&quot;"
 				ModuleDefinitionFile=".\ApmDialogs.def"
 				GenerateDebugInformation="true"
 				SubSystem="2"

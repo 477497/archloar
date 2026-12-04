@@ -2093,7 +2093,6 @@ static bool isZPacking( std::string path )
 		nonePakcFiles.push_back( "coption.ini" );
 		nonePakcFiles.push_back( "world\\" );
 		nonePakcFiles.push_back( "autopickup.xml" );
-		nonePakcFiles.push_back( "gameguard\\" );
 		nonePakcFiles.push_back( "images\\" );
 		nonePakcFiles.push_back( ".exe" );
 		nonePakcFiles.push_back( "archlord.ini" );

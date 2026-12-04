@@ -1901,7 +1901,6 @@ PVOID AgpmParty::MakePacketSyncMemberHP(AgpdCharacter *pcsCharacter, INT16 *pnPa
 																		NULL,							// remained criminal status time
 																		NULL,							// remained murderer point time
 																		NULL,							// nick name
-																		NULL,							// gameguard
 																		NULL							// last killed time in battlesquare
 																		,NULL
 																		);
@@ -1951,7 +1950,6 @@ PVOID AgpmParty::MakePacketSyncMemberHPMax(AgpdCharacter *pcsCharacter, INT16 *p
 																		NULL,									// remained criminal status time
 																		NULL,									// remained murderer point time
 																		NULL,									// nick name
-																		NULL,									// gameguard
 																		NULL									// last killed time in battlesquare
 																		,NULL
 																		);

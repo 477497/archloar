@@ -138,7 +138,6 @@ PVOID AgsmCombat::MakePacketAttackResult(AgpdCharacter *pAttackChar, AgpdCharact
 																 NULL,							// remained criminal status time
 																 NULL,							// remained murderer point time
 																 NULL,							// nick name
-																 NULL,							// gameguard
 																 NULL							// last killed time in battlesquare
 																 ,NULL
 																 );

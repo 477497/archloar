@@ -489,9 +489,6 @@ AgpdCharacter* AgpmOptimizedPacket2::ProcessCharacterPacket(PVOID pvPacketChar, 
 	BOOL	bNPCDisplayMap		= TRUE;
 	BOOL	bNPCDisplayForNameBoard = TRUE;
 
-	char	AuthBuffer[128] = {0, };
-	UINT	unAuthLength = 0;
-
 	ZeroMemory(&stCurrentPos, sizeof(AuPOS));
 	ZeroMemory(&stDestPos, sizeof(AuPOS));
 
@@ -520,8 +517,7 @@ AgpdCharacter* AgpmOptimizedPacket2::ProcessCharacterPacket(PVOID pvPacketChar, 
 								&lIsWantedCriminal,						// wanted criminal flag
 								&pszNickName,							// nick
 								&bNPCDisplayMap,
-								&bNPCDisplayForNameBoard,
-								&AuthBuffer, &unAuthLength				// gameguard
+								&bNPCDisplayForNameBoard
 								);
 
 	CHAR	szName[AGPDCHARACTER_MAX_ID_LENGTH + 1];

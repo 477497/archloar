@@ -181,9 +181,6 @@ AgsmCharacter::AgsmCharacter()
 	
 	m_ulNextProcessIdleTime3	= 0;
 
-#ifdef _USE_NPROTECT_GAMEGUARD_
-	m_ulNextProcessIdleTimeGameGuard = (GetGameEnv().IsDebugTest()) ? CTime(2100, 1, 1, 0, 0, 0) : 0;
-#endif
 
 	m_bReloadLua				= TRUE;
 	memset(&m_CheckCharacterValue, 0, sizeof(m_CheckCharacterValue));
@@ -512,8 +509,6 @@ BOOL AgsmCharacter::OnInit()
 		InitIOCPDispatcher(g_lNumberOfProcessors);
 	}
 
-	m_pcsAgpmCharacter->SetCallbackGameguardAuth(CBGameGuardAuth, this);
-
 	AddTimer(1 * 60 * 1000, 0, this, CheckStaticCharacter, NULL);
 
 	EnableIdle3(TRUE);
@@ -753,63 +748,6 @@ BOOL AgsmCharacter::OnIdle3(UINT32 lClock)
 {
 	CTime time = CTime::GetCurrentTime();
 
-#ifdef _USE_NPROTECT_GAMEGUARD_
-	/*if( m_ulNextProcessIdleTimeGameGuard < time)
-	{
-		INT32			lIndex	= 0;
-		
-		for(AgpdCharacter*pcsCharacter = m_pcsAgpmCharacter->GetCharSequence(&lIndex);
-			pcsCharacter;
-			pcsCharacter = m_pcsAgpmCharacter->GetCharSequence(&lIndex))
-		{
-			if(!m_pcsAgpmCharacter->IsPC(pcsCharacter) || pcsCharacter->m_szID[0] == '\0')
-				continue;
-
-			AgsdCharacter *pagsdCharacter = GetADCharacter(pcsCharacter);
-			if(!pagsdCharacter || !pagsdCharacter->csa)
-				continue;
-
-			if(pagsdCharacter->m_GGLastQueryTime + CTimeSpan(0, 0, 5, 0) > time)
-				continue;
-
-			DWORD dwRet = pagsdCharacter->csa->GetAuthQuery();
-			if(dwRet == ERROR_SUCCESS)
-			{
-				GG_AUTH_DATA ggData;
-				memcpy(&ggData, &pagsdCharacter->csa->m_AuthQuery, sizeof(GG_AUTH_DATA));
-
-				INT16 packetLength;
-				PVOID pvPacket = m_pcsAgpmCharacter->MakePacketGameguardAuth( pcsCharacter, &ggData, sizeof(GG_AUTH_DATA), &packetLength );
-				if( pvPacket )
-				{
-					SendPacket(pvPacket, packetLength, GetCharDPNID(pcsCharacter));
-					m_pcsAgpmCharacter->m_csPacket.FreePacket(pvPacket);
-				}
-
-				pagsdCharacter->m_GGLastQueryTime = time;
-			}
-			else
-			{
-				{
-					CHAR strLog[256] = { 0, };
-					sprintf_s(strLog, sizeof(strLog), "GameGuard GetAuthQuery Error - [%s][%d]\n", pcsCharacter->m_szID, dwRet);
-					AuLogFile_s("LOG\\GameGuard.txt", strLog);
-				}
-				
-				switch(dwRet)
-				{
-				case ERROR_GGAUTH_INVALID_PROTOCOL_VERSION:
-				case ERROR_GGAUTH_INVALID_GAMEGUARD_VER:
-					{
-						DestroyClient(pagsdCharacter->m_dpnidCharacter);
-					} break;
-				}
-			}
-		}
-
-		m_ulNextProcessIdleTimeGameGuard = time + CTimeSpan(0, 0, 1, 0);
-	}*/
-#endif
 
 	if(m_ulNextProcessIdleTime3 > lClock)
 		return TRUE;
@@ -1275,10 +1213,6 @@ BOOL AgsmCharacter::ConAgsdCharacter(PVOID pData, PVOID pClass, PVOID pCustData)
 	ZeroMemory(pAgsdCharacter->m_szCRMCode, sizeof(pAgsdCharacter->m_szCRMCode));
 	ZeroMemory(pAgsdCharacter->m_szGrade, sizeof(pAgsdCharacter->m_szGrade));
 
-#ifdef _USE_NPROTECT_GAMEGUARD_
-	pAgsdCharacter->csa = NULL;
-	pAgsdCharacter->m_GGLastQueryTime = 0;
-#endif
 
 	return TRUE;
 }
@@ -1323,12 +1257,6 @@ BOOL AgsmCharacter::DesAgsdCharacter(PVOID pData, PVOID pClass, PVOID pCustData)
 		}
 	}
 
-#ifdef _USE_NPROTECT_GAMEGUARD_
-	if( pAgsdCharacter->csa )
-		delete pAgsdCharacter->csa;
-
-	pAgsdCharacter->m_GGLastQueryTime = 0;
-#endif
 
 	return TRUE;
 }
@@ -1483,8 +1411,8 @@ BOOL AgsmCharacter::OnPreReceive(UINT32 ulType, PVOID pvPacket, INT16 nSize, UIN
 						NULL,											// remained criminal status time
 						NULL,											// remained murderer point time
 						NULL,											// nick name
-						NULL											// gameguard
-						,NULL
+						NULL,	// last killed time in battlesquare
+						NULL	// ESCAPE last used date
 						);
 
 	if (pvActionPacket)
@@ -2523,13 +2451,6 @@ AgpdCharacter *AgsmCharacter::EnterGameWorld(AgpdCharacter *pCharacter, BOOL bZo
 			}
 		}
 
-#ifdef _USE_NPROTECT_GAMEGUARD_
-		if(pcsAgsdCharacter->m_dpnidCharacter > 0)
-		{
-			pcsAgsdCharacter->csa = new CCSAuth2();
-			pcsAgsdCharacter->csa->Init();
-		}
-#endif
 	}
 	else
 	{
@@ -6172,31 +6093,6 @@ VOID AgsmCharacter::SetAutoPickup(AgpdCharacter *pcsCharacter, BOOL bSetValue)
 	pcsAgsdCharacter->m_bIsAutoPickupItem	= bSetValue;
 }
 
-//BOOL AgsmCharacter::GGSendInitialPacket(AgpdCharacter* pcsCharacter)
-//{
-//	g_nProtect.CreateAuthObject( &pcsCharacter->m_pGameguard );
-//	pcsCharacter->m_ggLastSyncTime = GetClockCount();
-//	
-//	return GGSendServerAuth( pcsCharacter );
-//}
-//
-//BOOL AgsmCharacter::GGSendServerAuth(AgpdCharacter* pcsCharacter)
-//{
-//	GG_AUTH_DATA ggData;
-//	g_nProtect.ServerToClient( pcsCharacter->m_pGameguard, &ggData );
-//	
-//	INT16 packetLength;
-//	PVOID pvPacket = m_pcsAgpmCharacter->MakePacketGameguardAuth( pcsCharacter, &ggData, &packetLength );
-//	if( pvPacket && packetLength >= 1)
-//	{
-//		SendPacket(pvPacket, packetLength, GetCharDPNID(pcsCharacter));
-//		m_pcsAgpmCharacter->m_csPacket.FreePacket(pvPacket);
-//
-//		return TRUE;
-//	}
-//
-//	return FALSE;
-//}
 
 BOOL AgsmCharacter::SetCash(AgpdCharacter *pcsCharacter, INT64 llCash)
 {
@@ -6381,41 +6277,6 @@ BOOL AgsmCharacter::IsResurrectingNow(AgpdCharacter* pcsCharacter)
 		return pcsAgsdCharacter->m_bIsResurrectingNow;
 
 	return FALSE;
-}
-
-BOOL AgsmCharacter::CBGameGuardAuth(PVOID pData, PVOID pClass, PVOID pCustData)
-{
-	if(!pData || !pClass || !pCustData)
-		return FALSE;
-
-	AgsmCharacter* pThis	= (AgsmCharacter*)pClass;
-	INT32 lCID				= *(INT32*)pData;
-#ifdef _USE_NPROTECT_GAMEGUARD_
-	GG_AUTH_DATA *pggData	= (GG_AUTH_DATA *)pCustData;
-
-	AgpdCharacter* pcsCharacter = pThis->m_pcsAgpmCharacter->GetCharacter(lCID);
-	if(!pcsCharacter)
-		return FALSE;
-
-	AgsdCharacter* pagsdCharacter = pThis->GetADCharacter(pcsCharacter);
-	if(!pagsdCharacter)
-		return FALSE;
-
-	memcpy(&pagsdCharacter->csa->m_AuthAnswer, pggData, sizeof(GG_AUTH_DATA));
-	DWORD dwRet = pagsdCharacter->csa->CheckAuthAnswer();
-	if(dwRet != ERROR_SUCCESS)
-	{
-		{
-			CHAR strLog[256] = { 0, };
-			sprintf_s(strLog, sizeof(strLog), "GameGuard GetAuthQuery Error - [%s][%d]\n", pcsCharacter->m_szID, dwRet);
-			AuLogFile_s("LOG\\GameGuardCB.txt", strLog);
-		}
-
-		pThis->DestroyClient(pagsdCharacter->m_dpnidCharacter);
-	}
-#endif
-
-	return TRUE;
 }
 
 // 저장되어있는 SpecialStatus를 위한 처리

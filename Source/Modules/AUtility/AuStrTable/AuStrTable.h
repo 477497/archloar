@@ -760,28 +760,6 @@
 #define STI_YELLOW_TEXT									684
 #define STI_RED_TEXT									685
 														
-#define STI_NP_INIT_ERROR								686
-#define STI_NP_SPEEDHACK								687
-#define STI_NP_HACK_KILLED								688
-#define STI_NP_HACK_DETECT								689
-#define STI_NP_HACK_DOUBT								690
-#define STI_NP_EXIST									691
-#define STI_NP_GAME_EXIST								692
-#define STI_NP_ERROR_INIT								693
-#define STI_NP_NOT_FOUND								694
-#define STI_NP_CRYPTOAPI								695
-#define STI_NP_EXECUTE_FAIL								696
-#define STI_NP_ILLEGAL_PRO								697
-#define STI_NP_ABORT_UPDATE								698
-#define STI_NP_CONNECT_FAIL								699
-#define STI_NP_TIMEOUT									700
-#define STI_NP_GAMEGUARD								701
-#define STI_NP_NO_INI									702
-#define STI_NP_NPGMUP									703
-#define STI_NP_DOWNCFG									704
-#define STI_NP_AUTH_FAIL								705
-#define STI_NP_NPSCAN_FAIL								706
-#define STI_NP_DEFAULT									707
 														
 #define STI_REFUSE_GUILD_RELATION_ON					708
 #define STI_REFUSE_GUILD_RELATION_OFF					709

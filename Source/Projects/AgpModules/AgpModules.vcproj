@@ -948,7 +948,7 @@
 				AdditionalOptions="/favor:AMD64"
 				FavorSizeOrSpeed="1"
 				WholeProgramOptimization="true"
-				AdditionalIncludeDirectories="&quot;$(SolutionDir)\include&quot;;&quot;$(SolutionDir)\include\stlport\stlport&quot;;&quot;$(SolutionDir)\Modules\AUtility&quot;;&quot;$(SolutionDir)\Lib\nProtect&quot;;&quot;$(SolutionDir)\include\dx&quot;"
+				AdditionalIncludeDirectories="&quot;$(SolutionDir)\include&quot;;&quot;$(SolutionDir)\include\stlport\stlport&quot;;&quot;$(SolutionDir)\Modules\AUtility&quot;;&quot;$(SolutionDir)\include\dx&quot;"
 				PreprocessorDefinitions="WIN64;NDEBUG;_LIB;APMEMORY_CHECKER;_AREA_GLOBAL_"
 				RuntimeLibrary="0"
 				BufferSecurityCheck="false"

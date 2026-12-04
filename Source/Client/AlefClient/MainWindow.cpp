@@ -33,9 +33,6 @@
 	#include "AuJapaneseClientAuth.h"
 	#include "AuGameInfoJpn.h"
 
-	#ifndef _DEBUG
-		#include "AuNPGameLib.h"
-	#endif
 #endif
 
 #ifdef _AREA_KOREA_
@@ -1540,31 +1537,6 @@ BOOL MainWindow::OnIdle			( UINT32 ulClockCount )
 
 	UpdateLoadState();
 	AutoHuntIdle();
-
-	/*
-	// nprotect 체크..
-	#if !defined(_DEBUG) && defined( _USE_NPROTECT_GAMEGUARD_ )
-	{
-		UINT32	uCurrent	= ::GetTickCount();
-		static	UINT32	_suLastCheckTime = ::GetTickCount();
-		if( uCurrent - _suLastCheckTime > 600000 )
-		{
-			// 10분 경과.. 1000 * 60 * 10
-			_suLastCheckTime = uCurrent;
-
-			// 10분에 한번씩 GameMon 실행여부 확인..
-			bool bAppExit = false;
-			if (GetNProtect().Check() != NPGAMEMON_SUCCESS) bAppExit = true;
-
-			if( bAppExit )
-			{
-				// 게임 강제 종료.
-				m_cMyEngine.OnTerminate();
-			}
-		}
-	}
-	#endif
-	*/
 
 	if( g_eMiniDumpType == MiniDumpWithFullMemory && g_pEngine->GetDebugFlag() & AgcEngine::OBJECT_LOADING_ERROR )
 	{

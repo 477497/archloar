@@ -101,7 +101,6 @@ PVOID AgsmCharacter::MakePacketAddCharacter(AgpdCharacter *pcsCharacter, INT16 *
 														&lRemainedCriminalTime,										// remained criminal status time
 														&lRemainedMurdererTime,										// remained murderer point time
 														pcsCharacter->m_szNickName,									// nick name
-														NULL,														// gameguard
 														&lLastKilledTimeInBattleSquare								// last killed time in battlesquare
 														,&lLastUsedEscapeTime
 														);
@@ -1011,7 +1010,6 @@ BOOL AgsmCharacter::SendPacketCharView(AgpdCharacter *pCharacter, UINT_PTR ulNID
 																	&lRemainedCriminalTime,								// remained criminal status time
 																	&lRemainedMurdererTime,								// remained murderer point time
 																	pCharacter->m_szNickName,							// nick name
-																	NULL,												// gameguard
 																	NULL												// last killed time in battlesquare
 																	,NULL
 																	);
@@ -1097,7 +1095,6 @@ PVOID AgsmCharacter::MakePacketCharRemove(INT32 lCID, INT16 *pnPacketLength)
 															NULL,									// remained criminal status time
 															NULL,									// remained murderer point time
 															NULL,									// nick name
-															NULL,									// gameguard
 															NULL									// last killed time in battlesquare
 															,NULL
 															);
@@ -1181,7 +1178,6 @@ BOOL AgsmCharacter::SendPacketCharRemoveForView(INT32 lCID, UINT_PTR ulNID, BOOL
 															NULL,								// remained criminal status time
 															NULL,								// remained murderer point time
 															NULL,								// nick name
-															NULL,								// gameguard
 															NULL								// last killed time in battlesquare
 															,NULL
 															);
@@ -1248,7 +1244,6 @@ BOOL AgsmCharacter::SendPacketMurdererPoint(AgpdCharacter *pcsCharacter)
 													NULL,										// remained criminal status time
 													&lRemainedMurdererTime,						// remained murderer point time
 													NULL,										// nick name
-													NULL,										// gameguard
 													NULL										// last killed time in battlesquare
 													,NULL
 													);
@@ -1313,7 +1308,6 @@ BOOL AgsmCharacter::SendPacketNickName(AgpdCharacter *pcsCharacter)
 													NULL,										// remained criminal status time
 													NULL,										// remained murderer point time
 													pcsCharacter->m_szNickName,					// nick name
-													NULL,										// gameguard
 													NULL										// last killed time in battlesquare
 													,NULL
 													);
@@ -1376,7 +1370,6 @@ BOOL AgsmCharacter::SendPacketMukzaPoint(AgpdCharacter *pcsCharacter)
 													NULL,										// remained criminal status time
 													NULL,										// remained murderer point time
 													NULL,										// nick name
-													NULL,										// gameguard
 													NULL										// last killed time in battlesquare
 													,NULL
 													);
@@ -1439,7 +1432,6 @@ BOOL AgsmCharacter::SendPacketCharismaPoint(AgpdCharacter *pcsCharacter)
 													NULL,												// remained criminal status time
 													NULL,												// remained murderer point time
 													NULL,												// nick name
-													NULL,												// gameguard
 													NULL												// last killed time in battlesquare
 													,NULL
 													);
@@ -1494,7 +1486,6 @@ BOOL AgsmCharacter::SendAddAttackerID(AgpdCharacter *pcsCharacter, INT32 lAttack
 													NULL,											// remained criminal status time
 													NULL,											// remained murderer point time
 													NULL,											// nick name
-													NULL,											// gameguard
 													NULL											// last killed time in battlesquare
 													,NULL
 													);
@@ -1545,7 +1536,6 @@ BOOL AgsmCharacter::SendPacketTransformAppear(AgpdCharacter *pcsCharacter, INT32
 																NULL,									// remained criminal status time
 																NULL,									// remained murderer point time
 																NULL,									// nick name
-																NULL,									// gameguard
 																NULL									// last killed time in battlesquare
 																,NULL
 																);
@@ -1600,7 +1590,6 @@ BOOL AgsmCharacter::SendPacketEvolutionAppear(AgpdCharacter *pcsCharacter, INT32
 																NULL,									// remained criminal status time
 																NULL,									// remained murderer point time
 																NULL,									// nick name
-																NULL,									// gameguard
 																NULL									// last killed time in battlesquare
 																,NULL
 																);
@@ -1655,7 +1644,6 @@ BOOL AgsmCharacter::SendPacketRestoreTransformAppear(AgpdCharacter *pcsCharacter
 																NULL,									// remained criminal status time
 																NULL,									// remained murderer point time
 																NULL,									// nick name
-																NULL,									// gameguard
 																NULL									// last killed time in battlesquare
 																,NULL
 																);
@@ -1710,7 +1698,6 @@ BOOL AgsmCharacter::SendPacketRestoreEvolutionAppear(AgpdCharacter *pcsCharacter
 																NULL,									// remained criminal status time
 																NULL,									// remained murderer point time
 																NULL,									// nick name
-																NULL,									// gameguard
 																NULL									// last killed time in battlesquare
 																,NULL
 																);
@@ -1765,7 +1752,6 @@ BOOL AgsmCharacter::SendPacketRidableAppear(AgpdCharacter *pcsCharacter)
 																NULL,											// remained criminal status time
 																NULL,											// remained murderer point time
 																NULL,											// nick name
-																NULL,											// gameguard
 																NULL											// last killed time in battlesquare
 																,NULL
 																);
@@ -1820,7 +1806,6 @@ BOOL AgsmCharacter::SendPacketRestoreRidable(AgpdCharacter *pcsCharacter)
 																NULL,									// remained criminal status time
 																NULL,									// remained murderer point time
 																NULL,									// nick name
-																NULL,									// gameguard
 																NULL									// last killed time in battlesquare
 																,NULL
 																);
@@ -1913,7 +1898,6 @@ PVOID AgsmCharacter::MakePacketFactor(AgpdCharacter *pcsCharacter, PVOID pvPacke
 																NULL,									// remained criminal status time
 																NULL,									// remained murderer point time
 																NULL,									// nick name
-																NULL,									// gameguard
 																NULL									// last killed time in battlesquare
 																,NULL
 																);
@@ -1970,7 +1954,6 @@ BOOL AgsmCharacter::SendPacketCharStatus(AgpdCharacter *pcsCharacter, DPNID dpni
 																NULL,										// remained criminal status time
 																NULL,										// remained murderer point time
 																NULL,										// nick name
-																NULL,										// gameguard
 																NULL										// last killed time in battlesquare
 																,NULL
 																);
@@ -2041,7 +2024,6 @@ BOOL AgsmCharacter::SendPacketCharActionStatus(AgpdCharacter *pcsCharacter, DPNI
 																NULL,										// remained criminal status time
 																NULL,										// remained murderer point time
 																NULL,										// nick name
-																NULL,										// gameguard
 																NULL										// last killed time in battlesquare
 																,NULL
 																);
@@ -2106,7 +2088,6 @@ PVOID AgsmCharacter::MakePacketUpdateCriminalStatus(AgpdCharacter *pcsCharacter,
 																&lRemainedCriminalTime,							// remained criminal status time
 																NULL,											// remained murderer point time
 																NULL,											// nick name
-																NULL,											// gameguard
 																NULL											// last killed time in battlesquare
 																,NULL
 																);
@@ -2172,7 +2153,6 @@ PVOID AgsmCharacter::MakePacketAgpdDBData(AgpdCharacter *pcsCharacter, INT16 *pn
 																NULL,														// remained criminal status time
 																NULL,														// remained murderer point time
 																pcsCharacter->m_szNickName,									// nick name
-																NULL,														// gameguard
 																NULL														// last killed time in battlesquare
 																,NULL
 																);
@@ -2284,7 +2264,6 @@ BOOL AgsmCharacter::SendPacketLevelUp(AgpdCharacter *pcsCharacter, PVOID pvPacke
 																	NULL,									// remained criminal status time
 																	NULL,									// remained murderer point time
 																	NULL,									// nick name
-																	NULL,									// gameguard
 																	NULL									// last killed time in battlesquare
 																	,NULL
 																	);
@@ -2413,7 +2392,6 @@ BOOL AgsmCharacter::SendPacketCharPosition(AgpdCharacter *pcsCharacter, DPNID dp
 																	NULL,								// remained criminal status time
 																	NULL,								// remained murderer point time
 																	NULL,								// nick name
-																	NULL,								// gameguard
 																	NULL								// last killed time in battlesquare
 																	,NULL
 																	);
@@ -2662,7 +2640,6 @@ BOOL AgsmCharacter::SendPacketUpdateFactorView(AgpdCharacter *pCharacter)
 															NULL,									// remained criminal status time
 															NULL,									// remained murderer point time
 															NULL,									// nick name
-															NULL,									// gameguard
 															NULL									// last killed time in battlesquare
 															,NULL
 															);
@@ -2720,7 +2697,6 @@ BOOL AgsmCharacter::SendPacketUpdateRegionIndex(AgpdCharacter *pCharacter)
 															NULL,									// remained criminal status time
 															NULL,									// remained murderer point time
 															NULL,									// nick name
-															NULL,									// gameguard
 															NULL									// last killed time in battlesquare
 															,NULL
 															);
@@ -2830,7 +2806,6 @@ BOOL AgsmCharacter::SendDisconnectByAnotherUser( UINT32 ulNID )
 															NULL,								// remained criminal status time
 															NULL,								// remained murderer point time
 															NULL,								// nick name
-															NULL,								// gameguard
 															NULL								// last killed time in battlesquare
 															,NULL
 															);
@@ -2884,7 +2859,6 @@ BOOL AgsmCharacter::SendPacketSocialAnimation(AgpdCharacter *pcsCharacter, UINT8
 															NULL,								// remained criminal status time
 															NULL,								// remained murderer point time
 															NULL,								// nick name
-															NULL,								// gameguard
 															NULL								// last killed time in battlesquare
 															,NULL
 															);
@@ -2995,7 +2969,6 @@ PVOID AgsmCharacter::MakePacketUpdateCustomize(AgpdCharacter *pcsCharacter, INT1
 															NULL,									// remained criminal status time
 															NULL,									// remained murderer point time
 															NULL,									// nick name
-															NULL,									// gameguard
 															NULL									// last killed time in battlesquare
 															,NULL
 															);
@@ -3037,7 +3010,6 @@ PVOID AgsmCharacter::MakePacketUpdateBankSize(AgpdCharacter *pcsCharacter, INT16
 															NULL,										// remained criminal status time
 															NULL,										// remained murderer point time
 															NULL,										// nick name
-															NULL,										// gameguard
 															NULL										// last killed time in battlesquare
 															,NULL
 															);
@@ -3087,7 +3059,6 @@ BOOL AgsmCharacter::SendPacketCharUseEffect(AgpdCharacter *pcsCharacter, AgpdCha
 															NULL,											// remained criminal status time
 															NULL,											// remained murderer point time
 															NULL,											// nick name
-															NULL,											// gameguard
 															NULL											// last killed time in battlesquare
 															,NULL
 															);
@@ -3144,7 +3115,6 @@ BOOL AgsmCharacter::SendPacketSkillInitString(AgpdCharacter* pcsCharacter)
 															NULL,											// remained criminal status time
 															NULL,											// remained murderer point time
 															NULL,											// nick name
-															NULL,											// gameguard
 															NULL											// last killed time in battlesquare
 															,NULL
 															);
@@ -3244,7 +3214,6 @@ BOOL AgsmCharacter::SendPakcetBlockByPenalty(AgpdCharacter *pcsCharacter, INT32 
 											NULL,									// remained criminal status time
 											NULL,									// remained murderer point time
 											NULL,									// nick name
-											NULL,									// gameguard
 											NULL									// last killed time in battlesquare
 											,NULL
 											);

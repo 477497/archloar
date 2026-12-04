@@ -33,8 +33,6 @@ Last Update: 2002. 09. 10
 #include "AgsmGameholic.h"
 #endif
 
-#include "AuNProtectAuth.h"
-
 #define	RELAY_CHECK_COUNT			18
 
 // public module
@@ -528,13 +526,6 @@ BOOL ServerEngine::OnRegisterModule()
 	// 모듈 등록 바로 다음에 스크립트 등록 해야 된다.
 #ifdef _DEBUG
 	RegisterScriptCommand();
-#endif
-
-#ifdef _USE_NPROTECT_GAMEGUARD_
-	if(!NProtectAuth::Init())
-		return FALSE;
-
-	printf("GameGuard Initialize success\n");
 #endif
 
 //#ifdef	_PROFILE_
@@ -1425,16 +1416,6 @@ BOOL ServerEngine::OnRegisterModule()
 
 #ifdef APMEMORY_CHECKER
 	ApMemoryChecker::getInstance().setCountLimit(1024 * 1024 * 4);
-#endif
-#ifdef _AREA_JAPAN_
-	if(FALSE == AuGameEnv().IsAlpha())
-	{
-		printf("Initialize GameGuard module...\n");
-		if ( g_nProtect.Init() )
-			printf("Success Initialize GameGuard module\n");
-		else
-			printf("Fail Initialize GameGuard module\n");
-	}
 #endif
 	return TRUE;
 }

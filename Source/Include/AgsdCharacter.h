@@ -16,8 +16,6 @@ Last Update: 2002. 05. 03
 #include "AgsdAccount.h"
 #include "AgpmEventBinding.h"
 
-#include "AuNProtectAuth.h"
-
 #define AGSD_CHARACTER_HISTORY_NUMBER				31	// 주의 : 이 숫자를 바꾸면 Packet 정의도 바꿔야 한다.
 
 #define AGSD_CHARACTER_HISTORY_DEFAULT_DURATION		30000
@@ -384,10 +382,6 @@ public:
 
 	void	ClearGachaItemUpdate() { vecGachaItemQueue.clear(); }
 
-#ifdef _USE_NPROTECT_GAMEGUARD_
-	CCSAuth2*	csa;
-	CTime		m_GGLastQueryTime;
-#endif
 };
 
 #endif //__AGSDCHARACTER_H__

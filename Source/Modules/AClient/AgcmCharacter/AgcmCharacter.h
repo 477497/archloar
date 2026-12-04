@@ -868,7 +868,6 @@ public:
 	//@} Jaewon
 
 	static BOOL			CBAlreadyExistChar		( PVOID pData, PVOID pClass, PVOID pCustData				);
-	static BOOL			CBGameguardAuth			( PVOID pData, PVOID pClass, PVOID pCustData				);
 
 	static BOOL			CBUpdateIgnoreStatus	( PVOID pData, PVOID pClass, PVOID pCustData				);
 
@@ -1278,10 +1277,6 @@ private :
 	
 	void RemoveDuplicateSiegeWarObject(AgpdCharacter *pcsCharacter);
 	AgpdSkillTemplate*	_GetCurrentEvolutionSkillTemplate( void );
-#if defined( _AREA_GLOBAL_ ) || defined( _AREA_KOREA_ ) || defined( _AREA_TAIWAN_ )
-public:
-	BOOL SendGameGuardAuth(PVOID pggData, INT16 ggDataLength);
-#endif
 };
 
 #endif //_AGCMCHARACTER_H_
