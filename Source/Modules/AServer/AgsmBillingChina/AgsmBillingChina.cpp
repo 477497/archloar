@@ -54,7 +54,7 @@ void CBillingBridge::Add(char* uid, AgsdBilling* billing)
 	Lock lock(m_cs);
 	
 	StrBillingMap::iterator iter = m_map.find(uid);
-	if (iter == m_map.end()) m_map.erase(uid);
+	if (iter != m_map.end()) m_map.erase(uid);
 
 	m_map[uid] = billing;
 }
