@@ -249,7 +249,6 @@
     FT_TRACE1(( " opened `%s' (%d bytes) successfully\n",
                 filepathname, stream->size ));
 
-	fclose(file);
 
     return FT_Err_Ok;
   }

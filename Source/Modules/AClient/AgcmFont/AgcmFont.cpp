@@ -583,7 +583,7 @@ BOOL AgcmFont::OnInit()
 
 	for( int fontIndex = 0; fontIndex < lFontMaxType; ++fontIndex )
 	{
-		error = FT_New_Face( m_pFTLibrary,m_astFonts[fontIndex].szFileName, fontIndex, &m_pFTFaces[fontIndex] );
+		error = FT_New_Face( m_pFTLibrary,m_astFonts[fontIndex].szFileName, 0, &m_pFTFaces[fontIndex] );
 		if ( error == FT_Err_Unknown_File_Format )
 		{
 			ASSERT(!"FT_Err_Unknown_File_Format!");
