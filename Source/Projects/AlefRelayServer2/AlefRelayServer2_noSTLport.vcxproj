@@ -583,8 +583,8 @@
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Psapi.lib;AgsModules_x64.lib;DbgHelp_AMD64.Lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(SolutionDir)lib\Release;$(SolutionDir)lib\Release\STLPort_64bit;$(SolutionDir)lib\DXLib\x64;$(SolutionDir)lib\DXLib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ApModules_x64.lib;AgpModules_x64.lib;AsNetworkLib_x64.lib;Psapi.lib;AgsModules_x64.lib;AgpModules_x64.lib;ApModules_x64.lib;AsNetworkLib_x64.lib;DbgHelp_AMD64.Lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib\DXLib\x64;$(SolutionDir)lib\Release;$(SolutionDir)lib\Release\STLPort_64bit;$(SolutionDir)lib\DXLib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>
