@@ -3443,6 +3443,18 @@ BOOL AgpmFactors::SetOwnerFactor(AgpdFactor *pcsFactor, INT32 lID, PVOID pvOwner
 	return TRUE;
 }
 
+PVOID AgpmFactors::GetOwnerPointer(AgpdFactor *pcsFactor)
+{
+	if (!pcsFactor)
+		return NULL;
+
+	AgpdFactorOwner *pcsFactorOwner = (AgpdFactorOwner *) GetFactor(pcsFactor, AGPD_FACTORS_TYPE_OWNER);
+	if (!pcsFactorOwner)
+		return NULL;
+
+	return (PVOID) pcsFactorOwner->lValue[AGPD_FACTORS_OWNER_TYPE_OWNER];
+}
+
 BOOL AgpmFactors::SetCallbackUpdateFactorParty(ApModuleDefaultCallBack pfCallback, PVOID pClass)
 {
 	return SetCallback(AGPM_FACTORS_CB_UPDATE_FACTOR_PARTY, pfCallback, pClass);

@@ -227,6 +227,7 @@ public:
 	BOOL	CalcResultFactor(AgpdFactor *pcsTargetFactor, AgpdFactor *pcsFactorChar, AgpdFactor *pcsPointFactor, AgpdFactor *pcsPercentFactor);
 
 	BOOL	SetOwnerFactor(AgpdFactor *pcsFactor, INT32 lID, PVOID pvOwner);
+	PVOID	GetOwnerPointer(AgpdFactor *pcsFactor);
 
 	BOOL	SetCallbackUpdateFactorParty(ApModuleDefaultCallBack pfCallback, PVOID pClass);
 	BOOL	SetCallbackUpdateFactorUI(ApModuleDefaultCallBack pfCallback, PVOID pClass);

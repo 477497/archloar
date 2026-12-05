@@ -3349,8 +3349,7 @@ BOOL AgcmUIItem::CBUpdateFactorDurability(PVOID pData, PVOID pClass, PVOID pCust
 	AgcmUIItem	*pThis		= (AgcmUIItem *)	pClass;
 	AgpdFactor	*pcsFactor	= (AgpdFactor *)	pData;
 
-	INT32	lValue	= 0;
-	pThis->m_pcsAgpmFactors->GetValue(pcsFactor, &lValue, AGPD_FACTORS_TYPE_OWNER, AGPD_FACTORS_OWNER_TYPE_OWNER);
+	PVOID	lValue	= pThis->m_pcsAgpmFactors->GetOwnerPointer(pcsFactor);
 
 	AgpdItem	*pcsItem	= (AgpdItem *)	lValue;
 

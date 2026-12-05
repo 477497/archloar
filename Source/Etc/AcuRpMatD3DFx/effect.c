@@ -1758,7 +1758,7 @@ stream: 0x%p. This parameter will be ignored", effect->pSharedD3dXEffect->name, 
 
                     paramName += sizeof(RwChar) * FX_FILE_NAME_LENGTH;
                     if(type[i] == EFFECT_TWEAKABLE_PARAM_TEXTURE)
-						paramData = (RwReal*)((RwUInt32)paramData + offset);
+						paramData = (RwReal*)((RwUInt8*)paramData + offset);
 					else
 						paramData += offset;
                 }

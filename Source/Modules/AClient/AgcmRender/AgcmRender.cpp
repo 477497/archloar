@@ -7305,8 +7305,8 @@ void	AgcmRender::InsertPreListCustom( OcCustomDataList*	customdata )
 	// OcClumpAtomicList -> RpAtomic
 	add_pr->atomicList = (RpAtomic*)customdata->pClass;
 
-	add_pr->isOccluder = (BOOL)customdata->pUpdateCB;
-	add_pr->nOccluder = (INT32)customdata->pData1;
+	add_pr->isOccluder = (INT_PTR)customdata->pUpdateCB;
+	add_pr->nOccluder = (INT_PTR)customdata->pData1;
 	add_pr->arrayOccluder = (FLOAT*)customdata->pData2;
 	add_pr->reserve1 = (PVOID)customdata->pRenderCB;	
 	add_pr->Sphere	=	customdata->BS;
@@ -7891,8 +7891,8 @@ void	AgcmRender::OcTreeModeRender(RwCamera*	pCheckCamera,AgcmRenderTestRenderTer
 				add_pr->atomicList = (RpAtomic*)cur_cr->pClass;
 				//@} Jaewon
 
-				add_pr->isOccluder = (BOOL)cur_cr->CustUpdateCB;
-				add_pr->nOccluder = (INT32)cur_cr->data1;
+				add_pr->isOccluder = (INT_PTR)cur_cr->CustUpdateCB;
+				add_pr->nOccluder = (INT_PTR)cur_cr->data1;
 				add_pr->arrayOccluder = (FLOAT*)cur_cr->data2;
 				add_pr->reserve1 = (PVOID)cur_cr->CustRenderCB;
 				add_pr->Sphere	=	*(cur_cr->BS);

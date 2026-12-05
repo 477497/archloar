@@ -292,8 +292,8 @@ BOOL AgcmTextBoardMng::CB_UpdateFactor( PVOID pData, PVOID pClass, PVOID pCustDa
 
 	if ( pThis->GetAgpmFactors() )
 	{
-		INT32			lOwnerAddr	= 0;
-		pThis->m_pcsAgpmFactors->GetValue(pcsFactor, &lOwnerAddr, AGPD_FACTORS_TYPE_OWNER, AGPD_FACTORS_OWNER_TYPE_OWNER);
+		PVOID			lOwnerAddr	= NULL;
+		lOwnerAddr = pThis->m_pcsAgpmFactors->GetOwnerPointer(pcsFactor);
 		if (lOwnerAddr == 0)
 			return FALSE;
 

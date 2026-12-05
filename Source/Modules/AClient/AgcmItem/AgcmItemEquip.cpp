@@ -894,8 +894,7 @@ BOOL AgcmItem::CBUpdateFactorDurability(PVOID pData, PVOID pClass, PVOID pCustDa
 	AgcmItem	*pThis		= (AgcmItem *)		pClass;
 	AgpdFactor	*pcsFactor	= (AgpdFactor *)	pData;
 
-	INT32	lValue	= 0;
-	pThis->m_pcsAgpmFactors->GetValue(pcsFactor, &lValue, AGPD_FACTORS_TYPE_OWNER, AGPD_FACTORS_OWNER_TYPE_OWNER);
+	PVOID	lValue	= pThis->m_pcsAgpmFactors->GetOwnerPointer(pcsFactor);
 	if( ((ApBase *)lValue)->m_eType != APBASE_TYPE_ITEM )
 		return TRUE;
 

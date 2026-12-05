@@ -405,8 +405,8 @@ public:
 	// atomiclist = pClass, isOccluder = UpdateCB , reserve1 = RenderCB, nOccluder = pData1 , arrayOccluder = pData2 
 	// OcClumpAtomicList -> RpAtomic
 	RpAtomic*					atomicList;			// terrain이나 world에 추가된것들은 1개, object는 atomiclist시작 위치
-	BOOL						isOccluder;
-	INT32						nOccluder;
+	INT_PTR						isOccluder;
+	INT_PTR						nOccluder;
 	FLOAT*						arrayOccluder;		// index+0 - left, index+1 - right, index+2 - top, index+3 - z
 
 	PVOID						reserve1;			
