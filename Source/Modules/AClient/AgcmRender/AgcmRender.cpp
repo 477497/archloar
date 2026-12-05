@@ -5464,8 +5464,8 @@ void	AgcmRender::RemoveAtomicFromSector( RpAtomic* atomic, INT32 deltype )
 		return;
 	}
 
-	ApWorldSector*	pSector;
-	int		lIndex = AcuObject::GetAtomicType(atomic, (INT32 *) &pSector);
+	ApWorldSector*	pSector = NULL;
+	int		lIndex = AcuObject::GetAtomicType(atomic, NULL, (PVOID *) &pSector);
 	int		type = AcuObject::GetType(lIndex);
 
 	if( ACUOBJECT_TYPE_WORLDSECTOR == type )

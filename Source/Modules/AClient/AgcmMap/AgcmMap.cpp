@@ -3500,7 +3500,7 @@ RpDWSector *		AgcmMap::CreateDWSector		( ApWorldSector * pSector ,	int detail , 
 			AcuObject::SetAtomicType(
 				pDWSector->atomic				,
 				ACUOBJECT_TYPE_WORLDSECTOR		,
-				( INT32 ) pSector				); // 해당 섹터의 포인터를 삽입해둔다.
+				(INT32)(INT_PTR) pSector				, (PVOID) pSector); // 해당 섹터의 포인터를 삽입해둔다.
 		}
 		else
 		{
@@ -3514,7 +3514,7 @@ RpDWSector *		AgcmMap::CreateDWSector		( ApWorldSector * pSector ,	int detail , 
 			AcuObject::SetAtomicType(
 				pDWSector->atomic				,
 				ACUOBJECT_TYPE_WORLDSECTOR | ACUOBJECT_TYPE_NO_MTEXTURE	,
-				( INT32 ) pSector				); // 해당 섹터의 포인터를 삽입해둔다.
+				(INT32)(INT_PTR) pSector				, (PVOID) pSector); // 해당 섹터의 포인터를 삽입해둔다.
 		}
 	}
 	else if( detail == SECTOR_LOWDETAIL )
@@ -3522,7 +3522,7 @@ RpDWSector *		AgcmMap::CreateDWSector		( ApWorldSector * pSector ,	int detail , 
 		AcuObject::SetAtomicType(
 			pDWSector->atomic			,
 			ACUOBJECT_TYPE_WORLDSECTOR	| ACUOBJECT_TYPE_SECTOR_ROUGHMAP ,
-			( INT32 ) pSector			); // 해당 섹터의 포인터를 삽입해둔다.
+			(INT32)(INT_PTR) pSector			, (PVOID) pSector); // 해당 섹터의 포인터를 삽입해둔다.
 	}
 
 	// 로딩할때도 같은 방법을 적용한다.
@@ -7413,8 +7413,8 @@ BOOL			AgcmMap::LoadDWSector		( ApWorldSector * pSector , int nDetail )
 			AcuObject::SetAtomicType(
 				pDWSector->atomic				,
 				nType							,
-				( INT32 ) pSector				,
-				NULL							,
+				(INT32)(INT_PTR) pSector				,
+				pSector							,
 				NULL							,
 				NULL							,
 				( void * ) pCollisionAtomic		); // 해당 섹터의 포인터를 삽입해둔다
@@ -11830,8 +11830,8 @@ BOOL	AgcmMap::CreateAllCollisionAtomic	( ProgressCallback pfCallback , void * pD
 				AcuObject::SetAtomicType(
 					pDWSector->atomic				,
 					ACUOBJECT_TYPE_WORLDSECTOR		,
-					( INT32 ) pSector				,
-					NULL							,
+					(INT32)(INT_PTR) pSector				,
+					pSector							,
 					NULL							,
 					NULL							,
 					pAtomic							); // 해당 섹터의 포인터를 삽입해둔다.		
@@ -11865,8 +11865,8 @@ BOOL	AgcmMap::DestroyAllCollisionAtomic	( ProgressCallback pfCallback , void * p
 		AcuObject::SetAtomicType(
 			pDWSector->atomic				,
 			ACUOBJECT_TYPE_WORLDSECTOR		,
-			( INT32 ) pSector				,
-			NULL							,
+			(INT32)(INT_PTR) pSector				,
+			pSector							,
 			NULL							,
 			NULL							,
 			NULL							); // 해당 섹터의 포인터를 삽입해둔다.		

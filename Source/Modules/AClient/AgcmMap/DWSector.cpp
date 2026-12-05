@@ -274,13 +274,14 @@ ApWorldSector * AcuGetWorldSectorFromAtomicPointer( RpAtomic * pAtomic )
 	// 아토믹 유저데이타에서 월드의 정보를 얻어낸다.
 
 	INT32				nIndex		;
-	INT32				nType		= AcuObject::GetAtomicType( pAtomic , &nIndex );
+	PVOID pvSectorObject = NULL;
+	INT32				nType		= AcuObject::GetAtomicType( pAtomic , &nIndex , (PVOID *) &pvSectorObject );
 	ApWorldSector	*	pWorldSector;
 
 	switch( AcuObject::GetType( nType ) )
 	{
 	case ACUOBJECT_TYPE_WORLDSECTOR:
-		pWorldSector = ( ApWorldSector * ) nIndex;
+		pWorldSector = ( ApWorldSector * ) pvSectorObject;
 		return pWorldSector;
 	default:
 		return NULL;
