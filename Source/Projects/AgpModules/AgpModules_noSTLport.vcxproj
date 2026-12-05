@@ -730,6 +730,7 @@ attrib +r ..\..\include\*.h
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">
     <ClCompile>
+      <RemoveUnreferencedCodeData>false</RemoveUnreferencedCodeData>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
