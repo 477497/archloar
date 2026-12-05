@@ -82,8 +82,8 @@
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>ApModules.lib;AgcModules_MFC.lib;PatchZipLib.lib;rtfsyst.lib;rpmorph.lib;rplodatm.lib;rtanim.lib;rpspline.lib;rtquat.lib;rpskinmatfx.lib;rttiff.lib;rtras.lib;rphanim.lib;rpusrdat.lib;rtgcond.lib;rtwing.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rpworld.lib;rwcore.lib;rpmatfx.lib;rtpitexd.lib;rtray.lib;winmm.lib;libfreetype.lib;mpr.lib;angelscript.lib;rprandom.lib;rppvs.lib;rtbary.lib;rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(SolutionDir)RW\lib\release;$(SolutionDir)Lib\$(Configuration);$(SolutionDir)Lib\Release\STLPort_32bit;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ApModules.lib;AgcModules_MFC.lib;AgpModules.lib;legacy_stdio_definitions.lib;PatchZipLib.lib;rtfsyst.lib;rpmorph.lib;rplodatm.lib;rtanim.lib;rpspline.lib;rtquat.lib;rpskinmatfx.lib;rttiff.lib;rtras.lib;rphanim.lib;rpusrdat.lib;rtgcond.lib;rtwing.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rpworld.lib;rwcore.lib;rpmatfx.lib;rtpitexd.lib;rtray.lib;winmm.lib;libfreetype.lib;mpr.lib;angelscript.lib;rprandom.lib;rppvs.lib;rtbary.lib;rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)RW\lib\release;$(SolutionDir)Lib\$(Configuration);$(SolutionDir)Lib\Release\STLPort_32bit;$(SolutionDir)SoundLibrary\FMOD\Lib;$(SolutionDir)Lib\DXLib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>
