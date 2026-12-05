@@ -98,7 +98,7 @@ class CPackingFile
 public:
 	bool				m_bPacking;				//패킹되는 파일인가?
 	int					m_lOperation;
-	size_t				m_lFileNameSize;
+	int				m_lFileNameSize;
 	char*				m_pstrFileName;
 	int					m_lFileSize;
 
@@ -139,7 +139,7 @@ public:
 	int			m_lBlockSize;
 	char*		m_pstrBlock;
 
-	size_t		m_lFolderNameSize;
+	int		m_lFolderNameSize;
 	char*		m_pstrFolderName;
 
 	FILE*		m_fpFile;
@@ -222,7 +222,7 @@ public:
 class CIgnoreFileInfo
 {
 public:
-    size_t		m_lFileNameSize;
+    int		m_lFileNameSize;
 	char		*m_pstrFileName;
 
 	CIgnoreFileInfo()
@@ -234,7 +234,7 @@ public:
 class CCrackedFolderInfo
 {
 public:
-    size_t		m_lFolderNameSize;
+    int		m_lFolderNameSize;
 	char		*m_pstrFolderName;
 
 	CCrackedFolderInfo()
