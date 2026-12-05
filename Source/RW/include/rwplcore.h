@@ -482,7 +482,7 @@ MACRO_STOP
  */
 #pragma function( acos, asin, cosh, fmod, pow, sinh , tanh ) 
 
-#if (!defined(RWINT32FROMFLOAT))
+#if (!defined(RWINT32FROMFLOAT) && !defined(_M_X64))
 
 static __inline RwInt32
 int32fromreal(RwReal x)
@@ -511,7 +511,19 @@ int32fromreal(RwReal x)
 
 #endif /* (!defined(RWINT32FROMFLOAT)) */
 
-#if (!defined(NOASM))
+#if defined(_M_X64)
+#include <emmintrin.h>
+static __inline RwUInt32
+RwFastRealToUInt32Inline(RwReal x)
+{
+    return (RwUInt32)_mm_cvtss_si32(_mm_set_ss(x));
+}
+
+#define RwFastRealToUInt32 RwFastRealToUInt32Inline
+
+#endif /* x64 */
+
+#if (!defined(NOASM) && !defined(_M_X64))
 static __inline RwUInt32 
 RwFastRealToUInt32Inline(RwReal x)
 {
