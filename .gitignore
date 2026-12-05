@@ -31,3 +31,7 @@ Release Global/
 # Server runtime output
 Server/DUMP/
 Server/LOG/
+
+!Source/Bin/
+Source/Bin/*
+!Source/Bin/*.dll
