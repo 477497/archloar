@@ -580,8 +580,23 @@ void
 //}
 
 #include <fstream>
+// Serialize writers: several DB worker threads log to the same file concurrently.
+static CRITICAL_SECTION* GetAuLogLock()
+{
+	static CRITICAL_SECTION* s_pcs = []() { CRITICAL_SECTION* p = new CRITICAL_SECTION; InitializeCriticalSection(p); return p; }();
+	return s_pcs;
+}
+
+struct AuLogLockGuard
+{
+	CRITICAL_SECTION* m_pcs;
+	AuLogLockGuard() : m_pcs(GetAuLogLock()) { EnterCriticalSection(m_pcs); }
+	~AuLogLockGuard() { LeaveCriticalSection(m_pcs); }
+};
+
 int AuLogFile_s(char* strFileName, char* pData)
 {
+	AuLogLockGuard csGuard;
 	CTime cur = CTime::GetCurrentTime();
 
 	std::ofstream m_LogFile;
