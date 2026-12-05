@@ -21,7 +21,7 @@
 
 #include "Terrain_linear_FadeOut.h"
 
-#define ACURPMTEXTURE	3000000
+#define ACURPMTEXTURE	5000000
 
 /* Multi-Texture Pipeline */
 static RxPipeline	*MTextureAtomicPipe;
@@ -846,14 +846,14 @@ MTextureRenderCallBack(RwResEntry *repEntry, void *object, RwUInt8 type, RwUInt3
 			nw_data = ( RenderData * ) ( ( char * ) MemoryPool + MemoryOffset );
 
 			#ifdef _DEBUG			
-			assert( MemoryOffset + 24 < ACURPMTEXTURE && "메모리 풀 초과" ); 
+			assert( MemoryOffset + sizeof(RenderData) < ACURPMTEXTURE && "메모리 풀 초과" ); 
 			#endif
 
-			if( MemoryOffset + 24 >= ACURPMTEXTURE )
+			if( MemoryOffset + sizeof(RenderData) >= ACURPMTEXTURE )
 				break;
 				// 메모리 풀 초과 상태라서 더이상 그리지 않음
 
-			MemoryOffset += 24;
+			MemoryOffset += sizeof(RenderData);
 
 			nw_data->instancedData	= instancedData	;
 			nw_data->resEntryHeader	= resEntryHeader;

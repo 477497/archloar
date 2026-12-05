@@ -78,7 +78,7 @@ BOOL AgcmWorld::SendPacketGetWorld(TCHAR* pszWorld, UINT32 ulNID)
 	INT8	cOperation = AGPMWORLD_PACKET_OPERATION_GETWOLRD;
 	INT16	nStatus = AGPDWORLD_STATUS_UNKNOWN;
 
-	PVOID	pvPacket = m_pAgpmWorld->m_csPacket.MakePacket(TRUE, &nLength, AGPMWORLD_PACKET_TYPE, &cOperation, pszWorld, &nStatus, NULL );
+	PVOID	pvPacket = m_pAgpmWorld->m_csPacket.MakePacket(TRUE, &nLength, AGPMWORLD_PACKET_TYPE, &cOperation, pszWorld, &nStatus, NULL, NULL );
 	if( pvPacket && SendPacket(pvPacket, nLength, ACDP_SEND_LOGINSERVER, PACKET_PRIORITY_NONE, ulNID) )
 		bResult = TRUE;
 	m_pAgpmWorld->m_csPacket.FreePacket(pvPacket);
@@ -92,7 +92,7 @@ BOOL AgcmWorld::SendPacketGetCharCount(TCHAR *pszAccount, UINT32 ulNID)
 	INT16	nLength;
 	INT8	cOperation = AGPMWORLD_PACKET_OPERATION_GET_CHAR_COUNT;
 
-	PVOID	pvPacket = m_pAgpmWorld->m_csPacket.MakePacket(TRUE, &nLength, AGPMWORLD_PACKET_TYPE, &cOperation, pszAccount, NULL, NULL );
+	PVOID	pvPacket = m_pAgpmWorld->m_csPacket.MakePacket(TRUE, &nLength, AGPMWORLD_PACKET_TYPE, &cOperation, pszAccount, NULL, NULL, NULL );
 	if( pvPacket && SendPacket(pvPacket, nLength, ACDP_SEND_LOGINSERVER, PACKET_PRIORITY_NONE, ulNID) )
 		bResult = TRUE;
 	m_pAgpmWorld->m_csPacket.FreePacket(pvPacket);

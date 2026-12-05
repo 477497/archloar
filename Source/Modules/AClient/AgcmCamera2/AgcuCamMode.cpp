@@ -24,6 +24,8 @@ extern RwReal	g_offsetMin	;
 extern RwReal	g_offsetMax	;
 extern RwReal	g_zoomcoef	;
 
+static AgcuCamMode* g_pCamModeBuilding = NULL;
+
 inline void	ADD_CAMERA_SETTING( INT32 tid , FLOAT characterheight , FLOAT faceheight , 
 							   FLOAT minlen1 , FLOAT maxlen1 , FLOAT minPitch1 , FLOAT maxPitch1 , // Free Camera
 							   FLOAT minlen2 = 1100.f, FLOAT maxlen2 = 2750.f, FLOAT minPitch2 = 79.f, FLOAT maxPitch2 = 89.f, // Top
@@ -55,7 +57,10 @@ inline void	ADD_CAMERA_SETTING( INT32 tid , FLOAT characterheight , FLOAT facehe
 	stInfo.m_stInfo[ AgcuCamMode::eMode_1stPerson ].m_fMinPitch	= minPitch4	;
 	stInfo.m_stInfo[ AgcuCamMode::eMode_1stPerson ].m_fMaxPitch	= maxPitch4	;
 
-	AgcuCamMode::bGetInst().AddCameraInfo( &stInfo );
+	if( g_pCamModeBuilding )
+		g_pCamModeBuilding->AddCameraInfo( &stInfo );
+	else
+		AgcuCamMode::bGetInst().AddCameraInfo( &stInfo );
 }
 
 
@@ -66,7 +71,9 @@ AgcuCamMode::AgcuCamMode()
 , m_accumOnePlusSin(90.f, 270.f, 0.f, 0.5f)
 {
 
+	g_pCamModeBuilding = this;
 	ReadXMLData("ini\\CamSetting.xml");
+	g_pCamModeBuilding = NULL;
 
 	m_vEyeSubAt.x	= 
 		m_vEyeSubAt.y	= 
