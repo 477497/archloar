@@ -89,7 +89,7 @@ static LRESULT WINAPI AcClientSocketProc(HWND hWnd, UINT iMsg, WPARAM wParam, LP
 {
 	if( AC_ASYNCSELECT == iMsg )
 	{
-		AcClientSocket *pSocket	= (AcClientSocket*)::GetWindowLong( hWnd, GWL_USERDATA );
+		AcClientSocket *pSocket	= (AcClientSocket*)::GetWindowLongPtr( hWnd, GWLP_USERDATA );
 		ASSERT(pSocket);
 
 		INT32	lEvent		= LOWORD(lParam);
@@ -165,7 +165,7 @@ BOOL AcClientSocket::CreateAsyncWindow()
 	ASSERT( m_hWindow && "Window 생성 실패" );
 
 	::SetLastError(0);
-	::SetWindowLong( m_hWindow, GWL_USERDATA, (LONG)this ); // 현재 AcClientSocket의 주소를 윈도우의 저장소에 저장
+	::SetWindowLongPtr( m_hWindow, GWLP_USERDATA, (LONG_PTR)this ); // 현재 AcClientSocket의 주소를 윈도우의 저장소에 저장
 	if( ::WSAAsyncSelect( m_hSocket, m_hWindow, AC_ASYNCSELECT, FD_READ | FD_WRITE | FD_CONNECT | FD_ACCEPT | FD_CLOSE ) )
 	{
 		INT32 lResult = ::WSAGetLastError();

@@ -104,7 +104,7 @@ HWND GetWindowHandleFromProcessId( DWORD dwProcId )
 HINSTANCE GetCurrentWindowInstance()
 {
 	HWND hwnd = GetWindowHandleFromProcessId( GetCurrentProcessId() );
-	return (HINSTANCE)GetWindowLong( hwnd, GWL_HINSTANCE ); 
+	return (HINSTANCE)GetWindowLongPtr( hwnd, GWLP_HINSTANCE ); 
 }
 
 //////////////////////////////////////////////////////////////////////////

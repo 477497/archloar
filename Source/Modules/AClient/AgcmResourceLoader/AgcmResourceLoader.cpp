@@ -134,7 +134,9 @@ umtl::static_pool::wstring ReadFromZpack( CHAR const* szName, RwMemory & memory,
 		packName[length] = 0;
 	}
 
-	memory.start = GetZpackStream( packName, filename.c_str(), memory.length );
+	size_t zpackLen = memory.length;
+	memory.start = GetZpackStream( packName, filename.c_str(), zpackLen );
+	memory.length = (RwUInt32)zpackLen;
 
 	return packName;
 }

@@ -3686,7 +3686,7 @@ BOOL		AgcmUIMain::CBSetFocusMovableItem(PVOID pClass, PVOID pData1, PVOID pData2
 
 			HINSTANCE		hInstance	;
 
-			VERIFY( hInstance = ( HINSTANCE ) ::GetWindowLong( g_pEngine->GethWnd() , GWL_HINSTANCE ) );
+			VERIFY( hInstance = ( HINSTANCE ) ::GetWindowLongPtr( g_pEngine->GethWnd() , GWLP_HINSTANCE ) );
 			HCURSOR			hCursor	= ::LoadCursor( hInstance , "CURSOR_MOVEITEM1.CUR");
 			if( hCursor )
 			{

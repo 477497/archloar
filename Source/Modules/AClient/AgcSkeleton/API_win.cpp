@@ -36,6 +36,7 @@
 #include "ApLockManager.h"
 
 #include <mmsystem.h>
+#include <intrin.h>
 #include <shellapi.h>
 
 /*
@@ -302,7 +303,10 @@ psCameraShowRaster(RwCamera *camera)
             RwChar              buffer[256];
 
             /* *INDENT-OFF* */
-            _asm
+            #if defined(_M_X64)
+{ unsigned __int64 clk = __rdtsc(); ClocksEnd.msb = (RwInt32)(clk >> 32); ClocksEnd.lsb = (RwUInt32)clk; }
+#else
+_asm
             {
                 ;              /* RDTSC - get ending timestamp to edx:eax */
                 ;              /* (13 cycles) */
@@ -312,6 +316,7 @@ psCameraShowRaster(RwCamera *camera)
                 mov            ClocksEnd.msb, edx;
                 mov            ClocksEnd.lsb, eax;
             }
+#endif
             /* *INDENT-ON* */      
 
             WinInt64Sub(ClocksElapsed, ClocksEnd, ClocksStart);
@@ -1008,7 +1013,7 @@ dialogDevSelect(HWND hDlg,
 /*
  *****************************************************************************
  */
-static BOOL CALLBACK
+static INT_PTR CALLBACK
 DialogProc(HWND hDlg, UINT message, WPARAM wParam, LPARAM lParam)
 {
     switch (message)
@@ -1686,7 +1691,10 @@ psSelectDevice(RwBool useDefault __RWUNUSED__)
     RWGETWINREGDWORD(DisplayClocks, _T("DisplayClocks"));
 
     /* *INDENT-OFF* */
-    _asm
+    #if defined(_M_X64)
+{ unsigned __int64 clk = __rdtsc(); ClocksStart.msb = (RwInt32)(clk >> 32); ClocksStart.lsb = (RwUInt32)clk; }
+#else
+_asm
     {
         ;              /* pre-load memory variables into data cache */
         mov            edx, ClocksStart.msb;
@@ -1699,6 +1707,7 @@ psSelectDevice(RwBool useDefault __RWUNUSED__)
         mov             ClocksStart.msb, edx;
         mov             ClocksStart.lsb, eax;
     }
+#endif
     /* *INDENT-ON* */
 
 #endif /* (_MSC_VER>=1000) */

@@ -21,6 +21,28 @@
 #include "stdstring.h"
 #include <cassert>
 #include <stdio.h>
+#ifdef AU_ANGELSCRIPT_STUB
+// x64: no AngelScript library is available, so the engine is a no-op.
+AuAngelScriptEngine::AuAngelScriptEngine() : pASEngine_(NULL), pASContext_(NULL), haveToBuild_(false) {}
+AuAngelScriptEngine::~AuAngelScriptEngine() {}
+bool AuAngelScriptEngine::addScriptFile(const std::string&) { return false; }
+bool AuAngelScriptEngine::addScriptString(const std::string&) { return false; }
+bool AuAngelScriptEngine::execute(const std::string&) { errorLog_ = "script engine is not available on x64"; return false; }
+asDWORD AuAngelScriptEngine::getReturnDWord() { return 0; }
+asQWORD AuAngelScriptEngine::getReturnQWord() { return 0; }
+float AuAngelScriptEngine::getReturnFloat() { return 0.0f; }
+double AuAngelScriptEngine::getReturnDouble() { return 0.0; }
+void *AuAngelScriptEngine::getReturnObject() { return NULL; }
+bool AuAngelScriptEngine::registerGlobalVariable(const std::string&, void *) { return true; }
+bool AuAngelScriptEngine::registerGlobalFunctionCdecl(const std::string&, void *) { return true; }
+bool AuAngelScriptEngine::registerGlobalFunctionStdcall(const std::string&, void *) { return true; }
+bool AuAngelScriptEngine::registerObjectType(const std::string&, int) { return true; }
+bool AuAngelScriptEngine::registerObjectVariable(const std::string&, const std::string&, int) { return true; }
+bool AuAngelScriptEngine::registerObjectMethod(const std::string&, const std::string&, asUPtr) { return true; }
+bool AuAngelScriptEngine::getVariableDeclarationByName(std::string&, const std::string&) { return false; }
+bool AuAngelScriptEngine::getFunctionDeclarationByName(std::string&, const std::string&) { return false; }
+#else
+
 
 // -----------------------------------------------------------------------------
 AuAngelScriptEngine::AuAngelScriptEngine()
@@ -242,3 +264,4 @@ bool AuAngelScriptEngine::getFunctionDeclarationByName(std::string& declaration,
 // -----------------------------------------------------------------------------
 // AuAngelScriptEngine.cpp - End of file
 // -----------------------------------------------------------------------------
+#endif // AU_ANGELSCRIPT_STUB

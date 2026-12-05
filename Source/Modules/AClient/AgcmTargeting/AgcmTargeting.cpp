@@ -1966,7 +1966,7 @@ BOOL	AgcmTargeting::StreamReadTemplate(CHAR* szFile, BOOL bDecryption)
 	}
 
 	HINSTANCE		hInstance	;
-	hInstance = ( HINSTANCE ) ::GetWindowLong( g_pEngine->GethWnd() , GWL_HINSTANCE );
+	hInstance = ( HINSTANCE ) ::GetWindowLongPtr( g_pEngine->GethWnd() , GWLP_HINSTANCE );
 	BOOL	b16bitCursor = TRUE;
 
 	// Get the Windows version. highbyte가 1이면 98이더라..

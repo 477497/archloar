@@ -1145,8 +1145,8 @@ BOOL AgcmItem::AutoPickupItem()
 	// 현재 위치에서 가장 가까운 거리에 있는 아템을 가져와서 집어든다.
 
 	// 일단 맵에서 아템 리스트를 가져온다.
-	INT32	lItemList[64];
-	ZeroMemory( lItemList, sizeof(INT32) * 64 );
+	INT_PTR	lItemList[64];
+	ZeroMemory( lItemList, sizeof(INT_PTR) * 64 );
 
 	INT32 lItemCount	= m_pcsApmMap->GetItemList( pcsSelfCharacter->m_nDimension , pcsSelfCharacter->m_stPos, AGCDITEM_MAX_AUTO_LOOTING_RANGE, lItemList, 64);
 
@@ -1157,7 +1157,7 @@ BOOL AgcmItem::AutoPickupItem()
 
 	for (int i = 0; i < lItemCount; ++i)
 	{
-		AgpdItem* pcsItem = m_pcsAgpmItem->GetItem(lItemList[i]);
+		AgpdItem* pcsItem = m_pcsAgpmItem->GetItem((INT32)lItemList[i]);
 		if (pcsItem)
 		{
 			FLOAT	fx = pcsSelfCharacter->m_stPos.x - pcsItem->m_posItem.x;

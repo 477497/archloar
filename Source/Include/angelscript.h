@@ -76,8 +76,15 @@ union asUPtr
 
 #define asFUNCTION(f) asFunctionPtr((void (*)())(f))
 #define asFUNCTIONPR(f,p,r) asFunctionPtr((void (*)())((r (*)p)(f)))
+#if defined(_M_X64)
+// x64: no AngelScript x64 library exists; see AuAngelScriptEngine.cpp
+#define AU_ANGELSCRIPT_STUB
+#define asMETHOD(c,m) asUPtr()
+#define asMETHODPR(c,m,p,r) asUPtr()
+#else
 #define asMETHOD(c,m) asSMethodPtr<sizeof(void (c::*)())>::Convert((void (c::*)())(&c::m))
 #define asMETHODPR(c,m,p,r) asSMethodPtr<sizeof(void (c::*)())>::Convert((r (c::*)p)(&c::m))
+#endif
 
 // API functions
 

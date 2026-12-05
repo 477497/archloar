@@ -1724,7 +1724,7 @@ BOOL AgcmSkill::CastSkill(INT32 lSkillID, ApBase *pcsTargetBase, AuPOS *pposTarg
 		stBox.sup.y = 1000;
 		stBox.sup.z = z;
 
-		INT32 alCID[32];
+		INT_PTR alCID[32];
 		memset(alCID, 0, sizeof(alCID));
 		
 		g_BoxContainer.clear();

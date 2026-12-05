@@ -3373,7 +3373,9 @@ BOOL AgcmUIManager2::SetControlDisplayMap( AgcdUIControl *pcsControl, AgcdUIUser
 {
 	if( IsBadReadPtr( pcsControl, sizeof( AgcdUIControl ) ) )
 	{
+		#ifndef _M_X64
 		_asm nop;
+#endif
 	}
 
 	INT32 lValue = 0;

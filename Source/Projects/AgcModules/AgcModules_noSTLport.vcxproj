@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -56,6 +56,10 @@
     <ProjectConfiguration Include="Release Global|Win32">
       <Configuration>Release Global</Configuration>
       <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Global|x64">
+      <Configuration>Release Global</Configuration>
+      <Platform>x64</Platform>
     </ProjectConfiguration>
     <ProjectConfiguration Include="Debug China|Win32">
       <Configuration>Debug China</Configuration>
@@ -166,6 +170,12 @@
     <CharacterSet>MultiByte</CharacterSet>
     <UseOfMfc>false</UseOfMfc>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug China|Win32'" Label="Configuration">
     <ConfigurationType>StaticLibrary</ConfigurationType>
     <PlatformToolset>v143</PlatformToolset>
@@ -250,6 +260,10 @@
     <OutDir>$(Configuration)\</OutDir>
     <IntDir>$(Configuration)\</IntDir>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug China|Win32'">
     <OutDir>$(Configuration)\</OutDir>
     <IntDir>$(Configuration)\</IntDir>
@@ -319,7 +333,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -374,7 +388,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug MFC|Win32'">
@@ -430,7 +444,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release MFC|Win32'">
@@ -484,7 +498,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugMFC_Efftool|Win32'">
@@ -539,7 +553,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug(Profile)|Win32'">
@@ -595,7 +609,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release(Profile)|Win32'">
@@ -650,7 +664,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMFC_EffTool|Win32'">
@@ -703,7 +717,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_GM|Win32'">
@@ -758,7 +772,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_GM|Win32'">
@@ -813,7 +827,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Japan|Win32'">
@@ -869,7 +883,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_Japan|Win32'">
@@ -924,7 +938,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'">
@@ -981,7 +995,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">
@@ -1037,7 +1051,63 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">
+    <ClCompile>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WINVER=0x0601;_WIN32_WINNT=0x0601;WIN32;WIN64;NDEBUG;_LIB;USE_API;_AREA_GLOBAL_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Include\DX;$(SolutionDir)UiLibrary\Include;$(SolutionDir)SoundLibrary\FMOD\Include;$(SolutionDir)SoundLibrary\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Lib>
+      <AdditionalLibraryDirectories>$(SolutionDir)Lib\DXLib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <OutputFile>$(SolutionDir)lib\Release\$(ProjectName)_x64.lib</OutputFile>
+    </Lib>
+    <PreBuildEvent>
+      <Command>rem IncrediBuild_AllowOverlap
+
+attrib -r ..\..\include\*.h
+
+copy "..\..\Client\AcClientSocket\*.h" "..\..\include"
+copy "..\..\Etc\AcuCreateClump\*.h" "..\..\include"
+copy "..\..\Etc\AcuDeviceCheck\*.h" "..\..\include"
+copy "..\..\Etc\AcuFrameMemory\*.h" "..\..\include"
+copy "..\..\Etc\AcuIMDraw\*.h" "..\..\include"
+copy "..\..\Etc\AcuIMDraw\*.inl" "..\..\include"
+copy "..\..\Etc\AcuMyFirewall\*.h" "..\..\include"
+copy "..\..\Etc\AcuObject\*.h" "..\..\include"
+copy "..\..\Etc\AcuRpMatD3DFx\AcuRpMatD3DFx.h" "..\..\include"
+copy "..\..\Etc\AcuRpMatD3DFx\effect.h" "..\..\include"
+copy "..\..\Etc\AcuRpMatFxEx\*.h" "..\..\include"
+copy "..\..\Etc\AcuRpMTexture\AcuRpMTexture.h" "..\..\include"
+copy "..\..\Etc\AcuRpUVAnimData\*.h" "..\..\include"
+copy "..\..\Etc\AcuTexture\*.h" "..\..\include"
+copy "..\..\Etc\AcuMath\*.h" "..\..\include"
+copy "..\..\Etc\AcuParticleDraw\*.h" "..\..\include"
+copy "..\..\Etc\AcuRtAmbOcclMap\*.h" "..\..\include"
+copy "..\..\Etc\AcuFileAdmin\*.h" "..\..\include"
+copy "..\..\Etc\AcuExportDFF\*.h" "..\..\include"
+copy "..\..\Etc\AcuRWUtil\*.h" "..\..\include"
+
+dir /ad /b "..\..\Modules\AClient" | find /v ".svn" &gt; subdir.txt
+for /F %%i in (subdir.txt) do copy "..\..\Modules\AClient\%%i\*.h" "..\..\include"
+del subdir.txt
+
+del "..\..\include\stdafx.h"
+del "..\..\include\resource.h"
+
+attrib +r ..\..\include\*.h
+</Command>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug China|Win32'">
@@ -1093,7 +1163,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release China|Win32'">
@@ -1148,7 +1218,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">
@@ -1204,7 +1274,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Taiwan|Win32'">
@@ -1259,7 +1329,7 @@ del "..\..\include\resource.h"
 
 attrib +r ..\..\include\*.h
 </Command>
-      <Message>헤더 파일들을 복사합니다...</Message>
+      <Message>?? ???? ?????...</Message>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
@@ -1354,6 +1424,7 @@ attrib +r ..\..\include\*.h
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release_Japan|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Global|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Global|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release Global|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug China|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release China|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">true</ExcludedFromBuild>
