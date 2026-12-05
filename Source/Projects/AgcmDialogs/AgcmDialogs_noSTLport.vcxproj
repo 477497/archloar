@@ -99,13 +99,13 @@
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;WIN32;_WINDOWS;_DEBUG;_AFXEXT;USE_MFC;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)SoundLibrary\FMOD\Include;$(SolutionDir)SoundLibrary\Include;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)SoundLibrary\FMOD\Include;$(SolutionDir)SoundLibrary\Include;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <Culture>0x412</Culture>
     </ResourceCompile>
     <Link>
@@ -164,13 +164,13 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>Use</PrecompiledHeader>
       <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;WIN32;_WINDOWS;NDEBUG;_AFXEXT;_MAPTOOL_BUILD_ONLY_;USE_MFC;__D_MODELTOOL__;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)SoundLibrary\FMOD\Include;$(SolutionDir)SoundLibrary\Include;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)SoundLibrary\FMOD\Include;$(SolutionDir)SoundLibrary\Include;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <Culture>0x412</Culture>
     </ResourceCompile>
     <Link>
@@ -226,13 +226,13 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>Use</PrecompiledHeader>
       <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;WIN32;_WINDOWS;_DEBUG;_AFXEXT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <Culture>0x412</Culture>
     </ResourceCompile>
     <Link>
@@ -289,13 +289,13 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>Use</PrecompiledHeader>
       <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;WIN32;_WINDOWS;NDEBUG;_AFXEXT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <Culture>0x412</Culture>
     </ResourceCompile>
     <Link>
@@ -354,13 +354,13 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>Use</PrecompiledHeader>
       <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;WIN32;_WINDOWS;NDEBUG;_AFXEXT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include;$(SolutionDir)RW\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WINVER=0x0501;_WIN32_WINNT=0x0501;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <Culture>0x412</Culture>
     </ResourceCompile>
     <Link>

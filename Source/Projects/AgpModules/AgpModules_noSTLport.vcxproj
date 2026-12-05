@@ -357,7 +357,7 @@
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -396,7 +396,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -431,7 +431,7 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
@@ -468,7 +468,7 @@ attrib +r ..\..\include\*.h
       <TreatWarningAsError>false</TreatWarningAsError>
       <WholeProgramOptimization>true</WholeProgramOptimization>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;NDEBUG;_LIB;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -513,7 +513,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;_AREA_KOREA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:EM64T %(AdditionalOptions)</AdditionalOptions>
@@ -557,7 +557,7 @@ attrib +r ..\..\include\*.h
       <TreatWarningAsError>false</TreatWarningAsError>
       <WholeProgramOptimization>true</WholeProgramOptimization>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;NDEBUG;_LIB;_AREA_KOREA_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:EM64T %(AdditionalOptions)</AdditionalOptions>
@@ -591,7 +591,7 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_JAPAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
@@ -628,7 +628,7 @@ attrib +r ..\..\include\*.h
       <TreatWarningAsError>false</TreatWarningAsError>
       <WholeProgramOptimization>true</WholeProgramOptimization>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;NDEBUG;_LIB;_AREA_JAPAN_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -664,7 +664,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_JAPAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -703,7 +703,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;_AREA_JAPAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -737,7 +737,7 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_GLOBAL_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
@@ -774,7 +774,7 @@ attrib +r ..\..\include\*.h
       <TreatWarningAsError>false</TreatWarningAsError>
       <WholeProgramOptimization>true</WholeProgramOptimization>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;NDEBUG;_LIB;APMEMORY_CHECKER;_AREA_GLOBAL_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -810,7 +810,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_GLOBAL_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -849,7 +849,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;_AREA_GLOBAL_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -885,7 +885,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_CHINA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -925,7 +925,7 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_CHINA_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
@@ -966,7 +966,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_LIB;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -1005,7 +1005,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN64;_DEBUG;_LIB;APMEMORY_CHECKER;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)\include;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -1039,7 +1039,7 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_LIB;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Include;$(SolutionDir)RW\Include;$(SolutionDir)Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>

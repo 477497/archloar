@@ -277,7 +277,7 @@
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -326,7 +326,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN64;_WIN64;_DEBUG;_CONSOLE;_AREA_KOREA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -373,7 +373,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN32;NDEBUG;_LIB;_AREA_KOREA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
@@ -418,7 +418,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <WholeProgramOptimization>true</WholeProgramOptimization>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN64;_WIN64;NDEBUG;_CONSOLE;_AREA_KOREA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)include;$(SolutionDir)include\oci;$(SolutionDir)include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)include;$(SolutionDir)include\oci;$(SolutionDir)include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -461,7 +461,7 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN32;NDEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
@@ -507,7 +507,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <WholeProgramOptimization>true</WholeProgramOptimization>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN64;NDEBUG;_CONSOLE;_AREA_JAPAN_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -553,7 +553,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
@@ -601,7 +601,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN64;_DEBUG;_CONSOLE;_AREA_JAPAN_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -649,7 +649,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -696,7 +696,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN64;_WIN64;_DEBUG;_CONSOLE;_AREA_CHINA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -739,7 +739,7 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN32;NDEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
@@ -787,7 +787,7 @@ attrib +r ..\..\include\*.h
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <WholeProgramOptimization>true</WholeProgramOptimization>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN64;_WIN64;NDEBUG;_CONSOLE;_AREA_CHINA_;ORACLE_THROUGH_OCI;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)include;..\..\include\oci;..\..\include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)include;..\..\include\oci;..\..\include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -831,7 +831,7 @@ attrib +r ..\..\include\*.h
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <PreprocessorDefinitions>_AREA_GLOBAL_;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN32;NDEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
@@ -876,7 +876,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>false</BufferSecurityCheck>
       <WholeProgramOptimization>true</WholeProgramOptimization>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN64;_WIN64;NDEBUG;_CONSOLE;_AREA_GLOBAL_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)include;$(SolutionDir)include\oci;$(SolutionDir)include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)include;$(SolutionDir)include\oci;$(SolutionDir)include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -923,7 +923,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_AREA_GLOBAL_;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -971,7 +971,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN64;_WIN64;_DEBUG;_CONSOLE;_AREA_GLOBAL_;APMEMORY_CHECKER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
@@ -1016,7 +1016,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN32;_DEBUG;_CONSOLE;ORACLE_THROUGH_OCI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)Include;$(SolutionDir)Include\oci;$(SolutionDir)Include\Billing\HannEver;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
@@ -1065,7 +1065,7 @@ attrib +r ..\..\include\*.h
       <BufferSecurityCheck>true</BufferSecurityCheck>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
       <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;WIN64;_WIN64;_DEBUG;_CONSOLE;APMEMORY_CHECKER;_AREA_TAIWAN_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>F:\Archlord\New\Source\Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)Projects\ApModules\shim;$(SolutionDir)Modules\AUtility;$(SolutionDir)Include\DX;$(SolutionDir)\include;..\..\Include\oci;..\..\Include\Billing\HannEver;$(SolutionDir)\Modules\AUtility;$(SolutionDir)\include\dx;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
       <AdditionalOptions>/favor:AMD64 %(AdditionalOptions)</AdditionalOptions>
