@@ -1696,7 +1696,7 @@ AgcdUIControl* AgcmUIManager2::AddControl(AgcdUI *pcsUI, INT32 lType, INT32 lX, 
 	++( pcsUI->m_lMaxChildID );
 
 	pcsControl->m_lID = ( INT32 )pcsControlBase;
-	pcsControlBase->m_lControlID = ( INT32 )pcsControlBase;
+	pcsControlBase->m_lControlPtr = ( INT_PTR )pcsControlBase;
 
 	pcsUI->m_listChild.AddTail( pcsControl );
 	if( pcsWindow )
@@ -2235,7 +2235,7 @@ AgcdUIControl *	AgcmUIManager2::CopyControl(AgcdUIControl *pcsControl, AgcdUI *p
 	if( pcsControl->m_pcsParentUI != pcsUI )
 	{
 		pcsDstControl->m_lID					= pcsControl->m_lID;
-		pcsDstControl->m_pcsBase->m_lControlID	= pcsControl->m_pcsBase->m_lControlID;
+		pcsDstControl->m_pcsBase->m_lControlPtr	= pcsControl->m_pcsBase->m_lControlPtr;
 	}
 
 	if( pcsControl->m_pcsParentControl == pcsDstControl->m_pcsParentControl )

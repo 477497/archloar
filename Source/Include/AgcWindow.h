@@ -123,7 +123,7 @@ public:
 	AgcWindowList	m_listSetTop		;	// Set Top을 설정하기 위한 스택.
 	AgcWindowList	m_listAdd			;	// 추가할 큐..
 
-	INT32			m_lControlID		;	// ID!!! 윈도우가 필요할경우 따로 등록한다.
+	union { INT32 m_lControlID; INT_PTR m_lControlPtr; };	// ID!!! 윈도우가 필요할경우 따로 등록한다.
 
 	INT16			x, y, w, h;
 	INT32			m_lUserData_1;		// User가 자체적으로 사용한다. 

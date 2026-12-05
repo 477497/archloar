@@ -55,7 +55,7 @@ AgcWindow::AgcWindow()
 	m_bNeedWindowListUpdate	= false;
 
 	m_pFocusedChild	= NULL	;
-	m_lControlID	=	0	;
+	m_lControlPtr	=	0	;
 	m_lUserData_1	=	0	;
 
 	// Parn Added pParent = NULL
@@ -797,7 +797,7 @@ BOOL AgcWindow::AddChild	( AgcWindow * pWindow , INT32 nid , BOOL bInit )
 	WindowListLinkTail(&m_listAdd,pWindow);
 
 	// ID »ðÀÔ..
-	pWindow->m_lControlID	= (INT32) pWindow	;
+	pWindow->m_lControlPtr	= (INT_PTR) pWindow	;
 	pWindow->pParent		= this	;
 
 	m_bNeedWindowListUpdate	= TRUE	;
