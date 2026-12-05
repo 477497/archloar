@@ -1,30 +1,20 @@
 -----------------------------------------------------------------
--- 아크로드 더블 데이 설정파일 - arycoat 2008.04.
+-- Archlord DoubleEvent config (time-table format required by INI\Lua\EventConfig.lua)
 --
--- use = 1 (이벤트 사용)
---       0 (이벤트 미사용)
--- wday = 1 (일요일)
---        2 (월요일)
---        3 (화요일)
---        4 (수요일)
---        5 (목요일)
---        6 (금요일)
---        7 (토요일)
--- hour = 시(24시간 기준)
--- min  = 분
---
+-- use  = 1 (enabled) / 0 (disabled)
+-- wday = 1 (Sun) 2 (Mon) 3 (Tue) 4 (Wed) 5 (Thu) 6 (Fri) 7 (Sat)
+-- hour = 0-24, min = 0-59
+-- ratio: 100 = 1x, 200 = 2x, 2000 = 20x
+-- Each entry in time = { ... } is one event; all ratio fields must be present.
+-----------------------------------------------------------------
 
 DoubleEvent = 
 {
 	use = 1;
-	
-	exp_ratio = 2000;
-	drop_ratio = 2000;
-	gheld_drop_ratio = 1000; -- 겔드드랍은 제외
-	
-	stime1 = { wday = 1, hour = 24, min = 0; };
-	etime1 = { wday = 7, hour = 24, min = 0; };
 
-	stime2 = { wday = 0, hour = 0, min = 0; };
-	etime2 = { wday = 0, hour = 0, min = 0; };
+	time = {
+		{eventnumber = 1, stime = {wday = 1, hour = 0, min = 0;}, etime = {wday = 7, hour = 24, min = 0;}, 
+		ratio = {exp_ratio = 2000, drop_ratio = 2000, gheld_drop_ratio = 1000, charisma_drop_ratio = 100, pvp_item_drop = true, pvp_exp_drop = true, pvp_enable = true;};},
+		};
+
 };

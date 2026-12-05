@@ -45,3 +45,7 @@ Source/Bin/*D.dll
 Server/OCI.dll
 Server/DORIAN3_Connector_Base.dll
 Server/SpawnError.txt-*.txt
+
+# Local config backups
+Server/CONFIG/*.bak_*
+Server/INI/*.bak_*
