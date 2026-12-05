@@ -654,7 +654,7 @@ BOOL AgcmUIChannel::CBCloneUI(PVOID pData, PVOID pClass, PVOID pCustData)
 			//. ESCÅ° ÀÚµ¿ ´ÝÈûÀ» ¸·À½.
 			pClone->m_bAutoClose = FALSE;
 
-			INT32 lIndex = 0;
+			INT_PTR lIndex = 0;
 			for (pControl = pThis->m_pcsAgcmUIManager2->GetSequenceControl(pClone, &lIndex); pControl; pControl = pThis->m_pcsAgcmUIManager2->GetSequenceControl(pClone, &lIndex))
 			{
 				if (pControl->m_pstUserData == pThis->m_pstDummyUDChatList)

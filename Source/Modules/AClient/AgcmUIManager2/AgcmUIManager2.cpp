@@ -780,7 +780,7 @@ BOOL AgcmUIManager2::DestroyUI( AgcdUI *pcsUI )
 {
 	// 일단, Leak을 잡기 위해서 열라 지저분하게 코딩함... -_-; 나중에 시간나면 고치자... (Parn, 04/10/19 15:17)
 	// 과연 시간이 날까?
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl* pcsControl = NULL;
 	AgcdUI* pcsUIChild;
 
@@ -817,8 +817,8 @@ BOOL AgcmUIManager2::DestroyUI( AgcdUI *pcsUI )
 	// 흐음.. 위의 두 코드를 보자면.. 리스트나 트리타입의 컨트롤을 먼저 지우더니..
 	// 아래 내려와서는 몽땅 다 지운다.. 이유가 뭐지?;; 그냥 첨부터 몽땅 다 지우지 않는 이유는?
 
-	lIndex = 0;
-	for( pcsUIChild = GetSequenceUI( &lIndex ) ; pcsUIChild ; pcsUIChild = GetSequenceUI( &lIndex ) )
+	INT32 lIndexUI = 0;
+	for( pcsUIChild = GetSequenceUI( &lIndexUI ) ; pcsUIChild ; pcsUIChild = GetSequenceUI( &lIndexUI ) )
 	{
 		if( pcsUIChild->m_pcsParentUI == pcsUI )
 		{
@@ -977,7 +977,7 @@ BOOL AgcmUIManager2::OpenUI( AgcdUI *pcsUI, BOOL bGroup, BOOL bEditMode, BOOL bS
 
 		{
 			// 닫히는 중에 다시 열리면 포커스 주기.
-			INT32 lIndex;
+			INT_PTR lIndex;
 			AgcdUIControl* pcsControl = NULL;
 			BOOL bFirstEditControl = TRUE;
 
@@ -1054,7 +1054,7 @@ BOOL AgcmUIManager2::OpenUI( AgcdUI *pcsUI, BOOL bGroup, BOOL bEditMode, BOOL bS
 	// 동적으로 UI Image를 읽어들인다.
 	pcsUI->m_pcsUIWindow->m_csTextureList.LoadTextures();
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl* pcsControl = NULL;
 	INT32 lCoordX = -1000;
 	INT32 lCoordY = 0;
@@ -1281,7 +1281,7 @@ BOOL AgcmUIManager2::CloseUI( AgcdUI *pcsUI, BOOL bDeleteMemory, BOOL bGroup, BO
 
 	pcsUI->m_eStatus = AGCDUI_STATUS_ADDED;
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl* pcsControl;
 	INT32 lCoordX = -1000;
 	INT32 lCoordY = 0;
@@ -1467,7 +1467,7 @@ AgcdUI*	AgcmUIManager2::CopyUI( AgcdUI *pcsUI, CHAR *szName, BOOL bTransControl 
 	AgcdUIActionUI*			pstActionUI;
 	AgcdUIActionControl*	pstActionControl;
 
-	INT32 lIndex;
+	INT_PTR lIndex;
 	INT32 lIndex2;
 	INT32 lIndex3;
 	INT32 lIndex4;
@@ -1760,7 +1760,7 @@ AgcdUIControl* AgcmUIManager2::GetControl( AgcdUI *pcsUI, AcUIBase *pcsUIBase )
 {
 	if( !pcsUI ) return NULL;
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl* pcsControl;
 
 	for( pcsControl = GetSequenceControl( pcsUI, &lIndex ) ; pcsControl ; pcsControl = GetSequenceControl( pcsUI, &lIndex ) )
@@ -1778,7 +1778,7 @@ AgcdUIControl* AgcmUIManager2::GetControl( AgcdUI *pcsUI, CHAR *szName )
 {
 	if( !pcsUI ) return NULL;
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl *	pcsControl;
 
 	for( pcsControl = GetSequenceControl( pcsUI, &lIndex ) ; pcsControl ; pcsControl = GetSequenceControl( pcsUI, &lIndex ) )
@@ -1796,7 +1796,7 @@ AgcdUIControl* AgcmUIManager2::GetControl( AgcdUI *pcsUI, INT32 lID )
 {
 	if( !pcsUI ) return NULL;
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl *	pcsControl;
 
 	for( pcsControl = GetSequenceControl( pcsUI, &lIndex ) ; pcsControl ; pcsControl = GetSequenceControl( pcsUI, &lIndex ) )
@@ -1814,7 +1814,7 @@ AgcdUIControl* AgcmUIManager2::GetControl( AgcdUIControl *pcsParentControl, AcUI
 {
 	if( !pcsParentControl )	return NULL;
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl *	pcsControl;
 
 	for( pcsControl = GetSequenceControl( pcsParentControl, &lIndex ) ; pcsControl ; pcsControl = GetSequenceControl( pcsParentControl, &lIndex ) )
@@ -1832,7 +1832,7 @@ AgcdUIControl* AgcmUIManager2::GetControl( AgcdUIControl *pcsParentControl, CHAR
 {
 	if( !pcsParentControl ) return NULL;
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl *	pcsControl;
 
 	for( pcsControl = GetSequenceControl( pcsParentControl, &lIndex) ;  pcsControl ; pcsControl = GetSequenceControl( pcsParentControl, &lIndex ) )
@@ -1850,7 +1850,7 @@ AgcdUIControl *	AgcmUIManager2::GetControl(AgcdUIControl *pcsParentControl, INT3
 {
 	if( !pcsParentControl )	return NULL;
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl *	pcsControl;
 
 	for( pcsControl = GetSequenceControl( pcsParentControl, &lIndex ) ; pcsControl ; pcsControl = GetSequenceControl( pcsParentControl, &lIndex ) )
@@ -1868,7 +1868,7 @@ BOOL AgcmUIManager2::RemoveControl( AgcdUIControl *pcsControl, BOOL bTraverse, B
 {
 	PROFILE( "AgcmUIManager2::RemoveControl1" );
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl* pcsChildControl;
 
 	// List는 Streaming할때 FormatControl을 실제 Window Hierarchy에는 저장하지 않는다. 그렇기 때문에, Remove를 위해서는 Window Hierarchy에 추가한다.
@@ -1988,7 +1988,7 @@ BOOL AgcmUIManager2::RemoveControl( AgcdUI *pcsUI, AcUIBase *pcsUIBase, BOOL bTr
 	return RemoveControl( pcsControl, bTraverse );
 }
 
-AgcdUIControl* AgcmUIManager2::GetSequenceControl( AgcdUI *pcsUI, INT32 *plIndex )
+AgcdUIControl* AgcmUIManager2::GetSequenceControl( AgcdUI *pcsUI, INT_PTR *plIndex )
 {
 	if( !pcsUI )
 	{
@@ -2019,13 +2019,13 @@ AgcdUIControl* AgcmUIManager2::GetSequenceControl( AgcdUI *pcsUI, INT32 *plIndex
 	}
 	else
 	{
-		*plIndex = ( INT32 )pNode;
+		*plIndex = ( INT_PTR )pNode;
 	}
 
 	return pcsControl;
 }
 
-AgcdUIControl* AgcmUIManager2::GetSequenceControl( AgcdUIControl *pcsParentControl, INT32 *plIndex )
+AgcdUIControl* AgcmUIManager2::GetSequenceControl( AgcdUIControl *pcsParentControl, INT_PTR *plIndex )
 {
 	if( !pcsParentControl )	return NULL;
 	if( *plIndex == -1 ) return NULL;
@@ -2053,7 +2053,7 @@ AgcdUIControl* AgcmUIManager2::GetSequenceControl( AgcdUIControl *pcsParentContr
 	}
 	else
 	{
-		*plIndex = ( INT32 )pNode;
+		*plIndex = ( INT_PTR )pNode;
 	}
 
 	return pcsControl;
@@ -2215,7 +2215,7 @@ VOID AgcmUIManager2::CopyBaseProperty( AcUIBase *pcsSource, AcUIBase *pcsTarget 
 
 AgcdUIControl *	AgcmUIManager2::CopyControl(AgcdUIControl *pcsControl, AgcdUI *pcsUI, AgcWindow *pcsParentWindow, BOOL bCopyChild, INT32 lDataIndex, AgcdUIControl *pcsDstControl, BOOL bDynamic)
 {
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	if( !pcsUI )
 	{
 		pcsUI = m_pcsUIDummy;
@@ -2324,7 +2324,7 @@ AgcdUIControl *	AgcmUIManager2::CopyControl(AgcdUIControl *pcsControl, AgcdUI *p
 
 VOID AgcmUIManager2::RefreshUI( AgcdUI *pcsUI, BOOL bForce )
 {
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	AgcdUIControl* pcsControl;
 
 	for( pcsControl = GetSequenceControl( pcsUI, &lIndex ) ; pcsControl ; pcsControl = GetSequenceControl( pcsUI, &lIndex ) )
@@ -2338,7 +2338,7 @@ VOID AgcmUIManager2::RefreshControl( AgcdUIControl *pcsControl, BOOL bForce, BOO
 	if( !pcsControl || pcsControl->m_lType == AcUIBase::TYPE_NONE || ( !pcsControl->m_bNeedRefresh && !bForce ) ) return;
 	ASSERT( ( PVOID )pcsControl != ( PVOID )0xcdcdcdcd );
 
-	INT32 lIndex = 0;
+	INT_PTR lIndex = 0;
 	INT32 lUserDataCount = 0;
 
 	AgcdUIControl* pcsChildControl;
@@ -2910,7 +2910,7 @@ AgcdUIUserData* AgcmUIManager2::GetControlUserData( AgcdUIControl *pcsControl )
 VOID AgcmUIManager2::CountUserData( void )
 {
 	INT32 lIndex;
-	INT32 lIndex2;
+	INT_PTR lIndex2;
 	AgcdUI* pcsUI;
 	AgcdUIControl* pcsControl;
 	AgcdUIUserData* pstUserData;
@@ -3006,7 +3006,7 @@ VOID AgcmUIManager2::CountUserData( AgcdUIUserData *pstUserData, AgcdUIControl *
 
 VOID AgcmUIManager2::CountUserData( AgcdUIControl *pcsControl, BOOL bTraverse, BOOL bUncount )
 {
-	INT32 lIndex;
+	INT_PTR lIndex;
 	AgcdUIControl* pcsChildControl;
 
 	if( GetControlUserData( pcsControl ) )
@@ -3858,7 +3858,7 @@ BOOL AgcmUIManager2::ProcessAction( AuList< AgcdUIAction >* plistActions, AgcdUI
 					AgcdUIControl* pcsControlTemp;
 
 					INT32 lCurrentStatus;
-					INT32 lIndex2;
+					INT_PTR lIndex2;
 
 					if( !pcsTargetControl )	return FALSE;
 
@@ -4043,7 +4043,7 @@ BOOL AgcmUIManager2::ParseMessage( CHAR *szParsedMessage, CHAR *szMessage )
 VOID AgcmUIManager2::SetupActions( void )
 {
 	INT32 lIndex;
-	INT32 lIndex2;
+	INT_PTR lIndex2;
 
 	AgcdUIEventMap*	pstEventMap;
 	AgcdUI* pcsUI;
@@ -4076,7 +4076,7 @@ VOID AgcmUIManager2::SetupActions( void )
 
 VOID AgcmUIManager2::SetupActions( AgcdUIControl* pcsControl, BOOL bTraverse )
 {
-	INT32 lIndex;
+	INT_PTR lIndex;
 	INT32 lIndex2;
 
 	AgcdUIControl* pcsChildControl;
@@ -4222,7 +4222,7 @@ VOID AgcmUIManager2::RemoveFromActions( AgcdUI *pcsUI, AgcdUIControl *pcsControl
 	PROFILE( "AgcmUIManager2::RemoveFromActions1" );
 
 	INT32 lIndex;
-	INT32 lIndex2;
+	INT_PTR lIndex2;
 	AgcdUIEventMap* pstEventMap;
 	AgcdUI* pcsSourceUI;
 	AgcdUIControl* pcsSourceControl;
@@ -4261,7 +4261,7 @@ VOID AgcmUIManager2::RemoveFromActions( AgcdUI *pcsUI, AgcdUIControl *pcsControl
 {
 	PROFILE( "AgcmUIManager2::RemoveFromActions2" );
 
-	INT32 lIndex;
+	INT_PTR lIndex;
 	INT32 lIndex2;
 
 	AgcdUIControl* pcsChildControl;
@@ -4381,7 +4381,7 @@ BOOL AgcmUIManager2::CBListItemConstructor( AcUIList* pUIList, AcUIListItem* pUI
 	// Tree Control인 경우에 Open/Close Button Setting
 	if( pcsListControl->m_lType == AcUIBase::TYPE_TREE && pcsItemControl->m_lType == AcUIBase::TYPE_TREE_ITEM )
 	{
-		INT32 lIndex = 0;
+		INT_PTR lIndex = 0;
 		AgcdUIControl*	pcsControl;
 		AcUIButton*	pcsButtonClose = NULL;
 		AcUIButton*	pcsButtonOpen = NULL;

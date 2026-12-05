@@ -524,7 +524,7 @@ BOOL AgcmUIWorldmap::SetGrouping()
 	m_vecCtrlGroup.resize( iGroupCount  + 1);
 
 	AgcdUIControl *pControl = NULL;
-	INT32		i=0;
+	INT_PTR		i=0;
 	for ( pControl = m_pcsUIMgr->GetSequenceControl(m_pUIWorldMap, &i); pControl; pControl = m_pcsUIMgr->GetSequenceControl(m_pUIWorldMap, &i) )
 	{
 		if( pControl )

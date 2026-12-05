@@ -470,7 +470,7 @@ BOOL AgcmUICharacterSelect::CB_OnBtnCharacterDelete( void* pClass, void* pData1,
 	if( pData1 )
 	{
 		AgcdUI* pcdUI = ( AgcdUI* )pData1;
-		INT32 nIndex = 0;
+		INT_PTR nIndex = 0;
 
 		AgcdUIControl* pcdUIControl = pcmUIManager->GetSequenceControl( pcdUI, &nIndex );
 		while( pcdUIControl )

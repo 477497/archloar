@@ -325,7 +325,7 @@ BOOL			AgcmUIManager2::StreamWriteCB(PVOID pData, ApModule *pClass, ApModuleStre
 
 	AgcmUIManager2 *	pThis = (AgcmUIManager2 *) pClass;
 	AgcdUI *			pcsUI = (AgcdUI *) pData;
-	INT32				lIndex;
+	INT_PTR				lIndex;
 	AcUIBase *			pcsBase = pcsUI->m_pcsUIWindow;
 	AgcdUIControl *		pcsControl;
 	CHAR				szValue[128];

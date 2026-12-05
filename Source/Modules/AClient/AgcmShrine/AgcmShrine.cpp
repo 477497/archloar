@@ -713,7 +713,7 @@ BOOL AgcmShrine::SetTapControl()
 	m_vecTapbutton.resize( E_TAP_MAX );
 
 	AgcdUIControl *pControl = NULL;
-	INT32		i=0;
+	INT_PTR		i=0;
 	for ( pControl = m_pUIMgr->GetSequenceControl(pUIShrine, &i); pControl; pControl = m_pUIMgr->GetSequenceControl(pUIShrine, &i) )
 	{
 		if( pControl )
@@ -742,7 +742,7 @@ BOOL AgcmShrine::SetTapControl()
 	if( pUIMiniMap )
 	{
 		AgcdUIControl *pControl = NULL;
-		INT32		i=0;
+		INT_PTR		i=0;
 		for ( pControl = m_pUIMgr->GetSequenceControl(pUIMiniMap, &i); pControl; pControl = m_pUIMgr->GetSequenceControl(pUIMiniMap, &i) )
 		{
 			if( strcmp( pControl->m_szName, "CONTROL_MINIMAP_SHRINE") == 0 )
@@ -1344,7 +1344,7 @@ BOOL AgcmShrine::CBAllShrinePointUpdateInfo(PVOID pData, PVOID pClass, PVOID pCu
 	//find icon control
 	if( pThis->m_vecShrineIconUI.size() == 0 )
 	{
-		INT32 i = 0;
+		INT_PTR i = 0;
 		AgcdUI* pUI = pThis->m_pUIMgr->GetUI( "UI_Shrine_info" );
 		pThis->m_pUI = pUI;
 		if( pUI )

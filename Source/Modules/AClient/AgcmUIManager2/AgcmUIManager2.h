@@ -345,8 +345,8 @@ public:
 
 	VOID						CopyBaseProperty				( AcUIBase *pcsSource, AcUIBase *pscTarget );
 	AgcdUIControl*				CopyControl						( AgcdUIControl *pcsControl, AgcdUI *pcsUI, AgcWindow *pcsParentWindow = NULL, BOOL bCopyChild = TRUE, INT32 lDataIndex = -1, AgcdUIControl *pcsDstControl = NULL, BOOL bDynamic = FALSE );
-	AgcdUIControl*				GetSequenceControl				( AgcdUI *pcsUI, INT32 *plIndex );
-	AgcdUIControl*				GetSequenceControl				( AgcdUIControl *pcsParentControl, INT32 *plIndex );
+	AgcdUIControl*				GetSequenceControl				( AgcdUI *pcsUI, INT_PTR *plIndex );
+	AgcdUIControl*				GetSequenceControl				( AgcdUIControl *pcsParentControl, INT_PTR *plIndex );
 
 	VOID						RefreshControl					( AgcdUIControl *pcsControl, BOOL bForce = FALSE, BOOL bTraverse = TRUE, BOOL bUpdateList = TRUE, INT32 lUserDataIndex = -1 );
 	VOID						SetControlAlpha					( AgcWindow *pcsWindow, FLOAT *pfAlpha );

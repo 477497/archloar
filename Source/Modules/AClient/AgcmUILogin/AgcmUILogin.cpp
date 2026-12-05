@@ -2123,7 +2123,7 @@ BOOL AgcmUILogin::CBLoginMainDeleteButtonClick(PVOID pClass, PVOID pData1, PVOID
 	{
 		AgcdUI	*pcsUI	= (AgcdUI *) pData1;
 
-		INT32	lIndex	= 0;
+		INT_PTR	lIndex	= 0;
 
 		AgcdUIControl	*pcsUIControl	= pcmUIManager->GetSequenceControl(pcsUI, &lIndex);
 		while (pcsUIControl)

@@ -309,9 +309,9 @@ PVOID __atoiCB__(PVOID pvData1, PVOID pvData2)
 	return NULL;
 }
 
-VOID __ParseChar__(CHAR *pszSrc, CHAR szDiv, CHAR szSkip, UINT32 ulRef, UINT8 unDataSize, UINT32 ulNumData, AcCallbackData2 pfCallback)
+VOID __ParseChar__(CHAR *pszSrc, CHAR szDiv, CHAR szSkip, UINT_PTR ulRef, UINT8 unDataSize, UINT32 ulNumData, AcCallbackData2 pfCallback)
 {
-	UINT32	ulPointer	= 0;
+	UINT_PTR	ulPointer	= 0;
 	UINT32	ulOffset	= 0;
 	UINT32	ulNumParse	= 0;
 	UINT32	ulLen		= strlen(pszSrc);
@@ -451,7 +451,7 @@ BOOL AgcmEventEffectData::ReadConvertedArmourEffectData(CHAR *szPathName, BOOL b
 				if (!pszData)
 					continue;
 
-				__ParseChar__(pszData, ',', '"', (UINT32)(aulTemp), sizeof (UINT32), 3, __atoiCB__);
+				__ParseChar__(pszData, ',', '"', (UINT_PTR)(aulTemp), sizeof (UINT32), 3, __atoiCB__);
 				stVector4.x	= (FLOAT)(aulTemp[0]) / 255.0f;
 				stVector4.y	= (FLOAT)(aulTemp[1]) / 255.0f;
 				stVector4.z	= (FLOAT)(aulTemp[2]) / 255.0f;
@@ -477,7 +477,7 @@ BOOL AgcmEventEffectData::ReadConvertedArmourEffectData(CHAR *szPathName, BOOL b
 				if (!pszData)
 					continue;
 
-				__ParseChar__(pszData, ',', '"', (UINT32)(aulTemp), sizeof (UINT32), 3, __atoiCB__);
+				__ParseChar__(pszData, ',', '"', (UINT_PTR)(aulTemp), sizeof (UINT32), 3, __atoiCB__);
 				stVector4.x	= (FLOAT)(aulTemp[0]) / 255.0f;
 				stVector4.y	= (FLOAT)(aulTemp[1]) / 255.0f;
 				stVector4.z	= (FLOAT)(aulTemp[2]) / 255.0f;
@@ -499,7 +499,7 @@ BOOL AgcmEventEffectData::ReadConvertedArmourEffectData(CHAR *szPathName, BOOL b
 				if (!pszData)
 					continue;
 
-				__ParseChar__(pszData, ',', '"', (UINT32)(aulTemp), sizeof (UINT32), 3, __atoiCB__);
+				__ParseChar__(pszData, ',', '"', (UINT_PTR)(aulTemp), sizeof (UINT32), 3, __atoiCB__);
 				stVector4.x	= (FLOAT)(aulTemp[0]) / 255.0f;
 				stVector4.y	= (FLOAT)(aulTemp[1]) / 255.0f;
 				stVector4.z	= (FLOAT)(aulTemp[2]) / 255.0f;
@@ -520,7 +520,7 @@ BOOL AgcmEventEffectData::ReadConvertedArmourEffectData(CHAR *szPathName, BOOL b
 				pszData		= csAuExcelTxtLib.GetData(lCol, lRow);
 				if (!pszData)	continue;
 
-				__ParseChar__(pszData, ',', '"', (UINT32)(afTemp), sizeof (FLOAT), 4, __atofCB__);
+				__ParseChar__(pszData, ',', '"', (UINT_PTR)(afTemp), sizeof (FLOAT), 4, __atofCB__);
 				stVector4.x	= afTemp[0];
 				stVector4.y	= afTemp[1];
 				stVector4.z	= afTemp[2];
@@ -541,7 +541,7 @@ BOOL AgcmEventEffectData::ReadConvertedArmourEffectData(CHAR *szPathName, BOOL b
 				if (!pszData)
 					continue;
 
-				__ParseChar__(pszData, ',', '"', (UINT32)(afTemp), sizeof (FLOAT), 4, __atofCB__);
+				__ParseChar__(pszData, ',', '"', (UINT_PTR)(afTemp), sizeof (FLOAT), 4, __atofCB__);
 				stVector4.x	= afTemp[0];
 				stVector4.y	= afTemp[1];
 				stVector4.z	= afTemp[2];
@@ -599,7 +599,7 @@ BOOL AgcmEventEffectData::ReadConvertedArmourEffectData(CHAR *szPathName, BOOL b
 				if (!pszData)
 					continue;
 
-				__ParseChar__(pszData, ',', '"', (UINT32)(afTemp), sizeof (FLOAT), 4, __atofCB__);
+				__ParseChar__(pszData, ',', '"', (UINT_PTR)(afTemp), sizeof (FLOAT), 4, __atofCB__);
 				stVector4.x	= afTemp[0];
 				stVector4.y	= afTemp[1];
 				stVector4.z	= afTemp[2];
@@ -620,7 +620,7 @@ BOOL AgcmEventEffectData::ReadConvertedArmourEffectData(CHAR *szPathName, BOOL b
 				pszData		= csAuExcelTxtLib.GetData(lCol, lRow);
 				if (!pszData)		continue;
 
-				__ParseChar__(pszData, ',', '"', (UINT32)(afTemp), sizeof (FLOAT), 4, __atofCB__);
+				__ParseChar__(pszData, ',', '"', (UINT_PTR)(afTemp), sizeof (FLOAT), 4, __atofCB__);
 				stVector4.x	= afTemp[0];
 				stVector4.y	= afTemp[1];
 				stVector4.z	= afTemp[2];
@@ -1140,7 +1140,7 @@ BOOL AgcmEventEffectData::ReadCommonFXData(AuExcelLib *pcsAuExcelTxtLib, RpMater
 
 		case E_FX_DATA_TYPE_VECTOR:
 			{
-				__ParseChar__(szDataValue, ',', '"', (UINT32)(afTemp), sizeof (FLOAT), 4, __atofCB__);
+				__ParseChar__(szDataValue, ',', '"', (UINT_PTR)(afTemp), sizeof (FLOAT), 4, __atofCB__);
 				stVector4.x	= afTemp[0];
 				stVector4.y	= afTemp[1];
 				stVector4.z	= afTemp[2];
