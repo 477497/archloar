@@ -1357,6 +1357,22 @@ BOOL AgsmRelay2::CBFailOperation(PVOID pData, PVOID pClass, PVOID pCustData)
 	AgsmRelay2 *pThis = (AgsmRelay2 *) pClass;
 	AgsdDBParam *pAgsdRelay2 = (AgsdDBParam *) pCustData;
 
+	if (AGSMDATABASE_OPERATION_INSERT == pAgsdRelay2->m_eOperation &&
+		AGSMRELAY_PARAM_SIEGE_OBJECT == pAgsdRelay2->m_nParam)
+		{
+		// SIEGEOBJECT row already exists (PK = CASTLEID + OBJECTNO): redo as UPDATE (353).
+		AgsdRelay2SiegeObject *pAgsdRelay2SiegeObject = (AgsdRelay2SiegeObject *) pAgsdRelay2;
+
+		char strCharBuff[256] = { 0, };
+		sprintf_s(strCharBuff, sizeof(strCharBuff), "[%s][%d]SiegeObject Insert fail, retry as Update\n",
+						pAgsdRelay2SiegeObject->m_szCastleID,
+						pAgsdRelay2SiegeObject->m_lObjectID);
+		AuLogFile_s(AGMSRELAY2_LOG_FILENAME1, strCharBuff);
+
+		pAgsdRelay2->m_eOperation = AGSMDATABASE_OPERATION_UPDATE;
+		return CBOperation((PVOID) pAgsdRelay2, (PVOID) pThis, (PVOID) AGSMRELAY_PARAM_SIEGE_OBJECT);
+		}
+
 	if (AGSMDATABASE_OPERATION_UPDATE == pAgsdRelay2->m_eOperation)
 		{
 		if (AGSMRELAY_PARAM_ITEM == pAgsdRelay2->m_nParam)
