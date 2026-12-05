@@ -557,7 +557,9 @@ BOOL AuStmtODBC::ResetParameters()
 //
 BOOL AuStmtODBC::Execute()
 	{
-	if (SQL_SUCCESS != SQLExecute(m_hStatement))
+	// SQL_NO_DATA: UPDATE/DELETE matched 0 rows. Not a failure; callers check GetAffectedRows().
+	SQLRETURN nRet = SQLExecute(m_hStatement);
+	if (SQL_SUCCESS != nRet && SQL_NO_DATA != nRet)
 		{	
 		AuGetErrorInfoODBC(m_szError, SQL_HANDLE_STMT, m_hStatement);
 		TRACE("!!! Error : Statement execution failed in AuStmtODBC::Execute()\n");
