@@ -3,7 +3,7 @@
 #include "ApMemoryManager.h"
 #include "MagDebug.h"
 #ifdef _CPPRTTI
-#include <typeinfo.h>
+#include <typeinfo>
 #endif
 
 template <class TObject, INT32 lArraySize = DEFAULT_ARRAY_SIZE>

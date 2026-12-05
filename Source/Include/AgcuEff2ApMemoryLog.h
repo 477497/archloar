@@ -28,7 +28,7 @@
 
 #include "ApDefine.h"
 #include <list>
-#include <typeinfo.h>
+#include <typeinfo>
 
 class AgcmUIConsole;
 struct	StApMemoryLog

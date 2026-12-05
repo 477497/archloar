@@ -35,3 +35,9 @@ Server/LOG/
 !Source/Bin/
 Source/Bin/*
 !Source/Bin/*.dll
+# Generated build-output DLLs under Source/Bin (do not commit)
+Source/Bin/Agcm*.dll
+Source/Bin/Apm*.dll
+Source/Bin/AuKbHook*.dll
+Source/Bin/HanAuth*.dll
+Source/Bin/*D.dll

@@ -109,8 +109,8 @@
       <Culture>0x412</Culture>
     </ResourceCompile>
     <Link>
-      <AdditionalDependencies>ApmDialogsD.lib;AgpModulesD.lib;AgcModulesD_MFC.lib;ApModulesD.lib;rtfsyst.lib;RtRay.lib;RtRAS.lib;RpSpline.lib;RpMorph.lib;RtWing.lib;RtGCond.lib;RpLODAtm.lib;RtPITexD.lib;RtQuat.lib;RpSkin.lib;RtAnim.lib;RpHAnim.lib;rpusrdat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rpworld.lib;rwcore.lib;rplogo.lib;winmm.lib;rtdict.lib;rpuvanim.lib;libfreetype.lib;PatchZipLibD.lib;imagehlp.lib;angelscriptd.lib;rprandom.lib;rppvs.lib;rtbary.lib;rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;dbghelp.lib;fmodex_vc.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(SolutionDir)rw/lib/debug;$(SolutionDir)lib/debug;$(SolutionDir)lib/debug/STLPort_32bit;$(SolutionDir)SoundLibrary\FMOD\Lib;$(SolutionDir)lib/dxlib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>legacy_stdio_definitions.lib;ApmDialogsD.lib;AgpModulesD.lib;AgcModulesD_MFC.lib;ApModulesD.lib;rtfsyst.lib;RtRay.lib;RtRAS.lib;RpSpline.lib;RpMorph.lib;RtWing.lib;RtGCond.lib;RpLODAtm.lib;RtPITexD.lib;RtQuat.lib;RpSkin.lib;RtAnim.lib;RpHAnim.lib;rpusrdat.lib;rpmatfx.lib;rtimport.lib;rtintsec.lib;rtpick.lib;rpcollis.lib;rtcharse.lib;rtbmp.lib;rtpng.lib;rttiff.lib;rpworld.lib;rwcore.lib;rplogo.lib;winmm.lib;rtdict.lib;rpuvanim.lib;libfreetype.lib;PatchZipLibD.lib;imagehlp.lib;angelscriptd.lib;rprandom.lib;rppvs.lib;rtbary.lib;rttoon.lib;rptoon.lib;rpskinmatfxtoon.lib;dbghelp.lib;fmodex_vc.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)rw/lib/debug_v143;$(SolutionDir)rw/lib/debug;$(SolutionDir)lib/debug;$(SolutionDir)lib/debug/STLPort_32bit;$(SolutionDir)SoundLibrary\FMOD\Lib;$(SolutionDir)lib/dxlib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <ImportLibrary>$(SolutionDir)lib\debug\$(ProjectName)D.lib</ImportLibrary>
       <ModuleDefinitionFile>.\AgcmDialogs.def</ModuleDefinitionFile>
@@ -413,6 +413,10 @@ attrib +r ..\..\include\*.h
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include=".\AgcmDialogs.cpp" />
+    <ClCompile Include=".\crtshim.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'!='Debug|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
     <None Include=".\AgcmDialogs.def" />
     <ClCompile Include=".\stdafx.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>

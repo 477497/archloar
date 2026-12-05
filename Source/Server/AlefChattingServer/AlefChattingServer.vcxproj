@@ -52,40 +52,44 @@
       <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
       <WarningLevel>Level3</WarningLevel>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
-      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;_WIN32_WINNT=0x0500;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;_DEBUG;_CONSOLE;_WIN32_WINNT=0x0500;%(PreprocessorDefinitions)</PreprocessorDefinitions><AdditionalIncludeDirectories>..\..\Include;..\..\Include\DX;..\..\Modules\AUtility;..\AgsEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>AgsModulesD.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>delayimp.lib;AgsModulesD.lib;AgpModulesD.lib;ApModulesD.lib;AsNetworkLibD.lib;HanGameForServerD.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib\Debug;$(SolutionDir)lib\Debug\Oracle_32bit;$(SolutionDir)lib\Debug\DynCode_32bit;$(SolutionDir)lib\Debug\HanGame\HanGameKorea;$(SolutionDir)lib\DXLib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <OutputFile>$(SolutionDir)Bin\AlefChattingServerD.exe</OutputFile>
+      <OutputFile>$(SolutionDir)Bin\AlefChattingServerD.exe</OutputFile><ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
       <ProgramDatabaseFile>$(OutDir)/AlefChattingServer.pdb</ProgramDatabaseFile>
       <SubSystem>Console</SubSystem>
       <TargetMachine>MachineX86</TargetMachine>
-    </Link>
+    <DelayLoadDLLs>DORIAN3_Connector_Base.dll;OCI.dll;%(DelayLoadDLLs)</DelayLoadDLLs></Link><PostBuildEvent><Command>xcopy /y /d "$(SolutionDir)Bin\DORIAN3_Connector_Base*.dll" "$(TargetDir)" &amp; xcopy /y /d "$(SolutionDir)Bin\OCI.dll" "$(TargetDir)"</Command></PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <ClCompile>
-      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
       <WarningLevel>Level3</WarningLevel>
-      <PrecompiledHeader>Use</PrecompiledHeader>
-      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PreprocessorDefinitions>_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <MultiProcessorCompilation>false</MultiProcessorCompilation>
       <MinimalRebuild>false</MinimalRebuild>
-    </ClCompile>
+    <AdditionalIncludeDirectories>..\..\Include;..\..\Include\DX;..\..\Modules\AUtility;..\AgsEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile>
     <Link>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <OutputFile>$(SolutionDir)Bin\AlefChattingServer.exe</OutputFile>
+      <OutputFile>$(SolutionDir)Bin\AlefChattingServer.exe</OutputFile><ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
       <SubSystem>Console</SubSystem>
       <TargetMachine>MachineX86</TargetMachine>
-    </Link>
+    <DelayLoadDLLs>DORIAN3_Connector_Base.dll;OCI.dll;%(DelayLoadDLLs)</DelayLoadDLLs><AdditionalDependencies>delayimp.lib;AgsModules.lib;AgpModules.lib;ApModules.lib;AsNetworkLib.lib;HanGameForServer.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies><AdditionalLibraryDirectories>$(SolutionDir)lib\Release;$(SolutionDir)lib\Release\Oracle_32bit;$(SolutionDir)lib\Release\DynCode_32bit;$(SolutionDir)lib\Release\HanGame\HanGameKorea;$(SolutionDir)lib\DXLib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories></Link><PostBuildEvent><Command>xcopy /y /d "$(SolutionDir)Bin\DORIAN3_Connector_Base*.dll" "$(TargetDir)" &amp; xcopy /y /d "$(SolutionDir)Bin\OCI.dll" "$(TargetDir)"</Command></PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include=".\AlefChattingServer.cpp" />
+    <ClCompile Include="..\..\Projects\AgcmDialogs\crtshim.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
     <ClCompile Include=".\ServerEngine.cpp" />
     <ClCompile Include=".\stdafx.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
@@ -99,3 +103,5 @@
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
 </Project>
+
+
