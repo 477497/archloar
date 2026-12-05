@@ -97,7 +97,7 @@ AuExcelBinaryLib::AuExcelBinaryLib(AuExcelTxtLib &txtlib)
 
 BOOL AuExcelBinaryLib::ReadExcelFile	( const char *pstrFileName)
 {
-#ifndef WIN64
+#if 1 // x64: aP_* provided by AuAplibCompat.c
 	FILE	* pFile	= fopen( pstrFileName , "rb" );
 	if( !pFile ) return FALSE;
 
@@ -175,7 +175,7 @@ BOOL AuExcelBinaryLib::ReadExcelFile	( const char *pstrFileName)
 
 BOOL AuExcelBinaryLib::WriteExcelFile	( const char *pstrFileName)
 {
-#ifndef WIN64
+#if 1 // x64: aP_* provided by AuAplibCompat.c
 
 	ASSERT( m_iColumn * m_iRow == vecElement.size() );
 

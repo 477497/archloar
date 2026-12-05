@@ -77,8 +77,8 @@ LPCTSTR __stdcall
 
 // The internal SymGetLineFromAddr function
 BOOL InternalSymGetLineFromAddr ( IN  HANDLE          hProcess        ,
-                                  IN  DWORD           dwAddr          ,
-                                  OUT PDWORD          pdwDisplacement ,
+                                  IN  DWORD_PTR           dwAddr          ,
+                                  OUT PDWORD_PTR          pdwDisplacement ,
                                   OUT PIMAGEHLP_LINE  Line            );
 
 // Initializes the symbol engine if needed
@@ -316,7 +316,7 @@ LONG __stdcall CrashHandlerExceptionFilter (EXCEPTION_POINTERS* pExPtrs)
             {
                 HINSTANCE hBaseAddr = (HINSTANCE)
                       SymGetModuleBase((HANDLE)GetCurrentProcessId ( ) ,
-                                       (DWORD)pExPtrs->
+                                       (DWORD_PTR)pExPtrs->
                                             ExceptionRecord->
                                                       ExceptionAddress);
                 if ( NULL != hBaseAddr )
@@ -393,7 +393,7 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
         int iCurr = 0 ;
         // A temporary value holder. This holder keeps the stack usage to a
         // minimum.
-        DWORD dwTemp ;
+        DWORD_PTR dwTemp ;
 		
 		// 将基本的崩溃信息留在第一行，便于程序读取。
 		// 崩溃进程,崩溃模块,崩溃函数 
@@ -408,7 +408,7 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
 
 			dwTemp =
 				SymGetModuleBase ( (HANDLE)GetCurrentProcessId ( ) ,
-								   (DWORD)pExPtrs->ExceptionRecord->
+								   (DWORD_PTR)pExPtrs->ExceptionRecord->
 														ExceptionAddress ) ;
 			ASSERT ( NULL != dwTemp ) ;
 
@@ -433,10 +433,10 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
 			pSym->SizeOfStruct = sizeof ( IMAGEHLP_SYMBOL ) ;
 			pSym->MaxNameLength = SYM_BUFF_SIZE - sizeof ( IMAGEHLP_SYMBOL);
 
-			DWORD dwDisp ;
+			DWORD_PTR dwDisp ;
 			if ( ( BOOL ) TRUE ==
 				  SymGetSymFromAddr ( (HANDLE)GetCurrentProcessId ( )     ,
-									  (DWORD)pExPtrs->ExceptionRecord->
+									  (DWORD_PTR)pExPtrs->ExceptionRecord->
 														 ExceptionAddress ,
 									  &dwDisp                             ,
 									  pSym                                ))
@@ -510,7 +510,7 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
 
         dwTemp =
             SymGetModuleBase ( (HANDLE)GetCurrentProcessId ( ) ,
-                               (DWORD)pExPtrs->ExceptionRecord->
+                               (DWORD_PTR)pExPtrs->ExceptionRecord->
                                                     ExceptionAddress ) ;
         ASSERT ( NULL != dwTemp ) ;
 
@@ -545,10 +545,10 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
         pSym->SizeOfStruct = sizeof ( IMAGEHLP_SYMBOL ) ;
         pSym->MaxNameLength = SYM_BUFF_SIZE - sizeof ( IMAGEHLP_SYMBOL);
 
-        DWORD dwDisp ;
+        DWORD_PTR dwDisp ;
         if ( ( BOOL ) TRUE ==
               SymGetSymFromAddr ( (HANDLE)GetCurrentProcessId ( )     ,
-                                  (DWORD)pExPtrs->ExceptionRecord->
+                                  (DWORD_PTR)pExPtrs->ExceptionRecord->
                                                      ExceptionAddress ,
                                   &dwDisp                             ,
                                   pSym                                ))
@@ -604,7 +604,7 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
         if ( ( BOOL ) TRUE ==
               InternalSymGetLineFromAddr ((HANDLE)
                                             GetCurrentProcessId ( )    ,
-                                          (DWORD)pExPtrs->
+                                          (DWORD_PTR)pExPtrs->
                                                     ExceptionRecord->
                                                       ExceptionAddress ,
                                           &dwDisp                      ,
@@ -705,6 +705,13 @@ LPCTSTR  __stdcall
     g_stFrame.AddrStack.Mode      = AddrModeFlat                ;
     g_stFrame.AddrFrame.Offset    = pExPtrs->ContextRecord->Ebp ;
     g_stFrame.AddrFrame.Mode      = AddrModeFlat                ;
+    #elif defined(_M_X64)
+    g_stFrame.AddrPC.Offset       = pExPtrs->ContextRecord->Rip ;
+    g_stFrame.AddrPC.Mode         = AddrModeFlat ;
+    g_stFrame.AddrStack.Offset    = pExPtrs->ContextRecord->Rsp ;
+    g_stFrame.AddrStack.Mode      = AddrModeFlat ;
+    g_stFrame.AddrFrame.Offset    = pExPtrs->ContextRecord->Rbp ;
+    g_stFrame.AddrFrame.Mode      = AddrModeFlat ;
     #else
     g_stFrame.AddrPC.Offset       = (DWORD)pExPtrs->ContextRecord->Fir ;
     g_stFrame.AddrPC.Mode         = AddrModeFlat ;
@@ -738,11 +745,10 @@ BOOL __stdcall CH_ReadProcessMemory ( HANDLE                      ,
                                       DWORD   nSize               ,
                                       LPDWORD lpNumberOfBytesRead  )
 {
-    return ( ReadProcessMemory ( GetCurrentProcess ( ) ,
-                                 lpBaseAddress         ,
-                                 lpBuffer              ,
-                                 nSize                 ,
-                                 lpNumberOfBytesRead    ) ) ;
+    SIZE_T stRead = 0 ;
+    BOOL bRpm = ReadProcessMemory ( GetCurrentProcess ( ) , lpBaseAddress , lpBuffer , nSize , &stRead ) ;
+    if ( NULL != lpNumberOfBytesRead ) { *lpNumberOfBytesRead = (DWORD)stRead ; }
+    return ( bRpm ) ;
 }
 
 // The internal function that does all the stack walking
@@ -764,17 +770,19 @@ LPCTSTR __stdcall
     LPCTSTR szRet ;
     // A temporary variable for all to use. This variable saves
     // stack space.
-    DWORD dwTemp ;
+    DWORD_PTR dwTemp ;
     // The module base address. I look this up right after the stack
     // walk to ensure that the module is valid.
-    DWORD dwModBase ;
+    DWORD_PTR dwModBase ;
 
     __try
     {
         // Initialize the symbol engine in case it isn't initialized.
         InitSymEng ( ) ;
 
-#ifdef _WIN64
+#if defined(_M_X64)
+#define CH_MACHINE IMAGE_FILE_MACHINE_AMD64
+#elif defined(_WIN64)
 #define CH_MACHINE IMAGE_FILE_MACHINE_IA64
 #else
 #define CH_MACHINE IMAGE_FILE_MACHINE_I386
@@ -848,7 +856,7 @@ LPCTSTR __stdcall
         }
 
         ASSERT ( iCurr < ( BUFF_SIZE - MAX_PATH ) ) ;
-        DWORD dwDisp ;
+        DWORD_PTR dwDisp ;
 
         // Output the symbol name?
         if ( GSTSO_SYMBOL == ( dwOpts & GSTSO_SYMBOL ) )
@@ -1207,8 +1215,8 @@ LPCTSTR ConvertSimpleException ( DWORD dwExcept )
 }
 
 BOOL InternalSymGetLineFromAddr ( IN  HANDLE          hProcess        ,
-                                  IN  DWORD           dwAddr          ,
-                                  OUT PDWORD          pdwDisplacement ,
+                                  IN  DWORD_PTR           dwAddr          ,
+                                  OUT PDWORD_PTR          pdwDisplacement ,
                                   OUT PIMAGEHLP_LINE  Line            )
 {
 #ifdef WORK_AROUND_SRCLINE_BUG
@@ -1241,10 +1249,12 @@ BOOL InternalSymGetLineFromAddr ( IN  HANDLE          hProcess        ,
     return ( TRUE ) ;
 
 #else  // WORK_AROUND_SRCLINE_BUG
-    return ( SymGetLineFromAddr ( hProcess         ,
-                                  dwAddr           ,
-                                  pdwDisplacement  ,
-                                  Line              ) ) ;
+    {
+        DWORD dwLineDisp = 0 ;
+        BOOL bLineRet = SymGetLineFromAddr ( hProcess , dwAddr , &dwLineDisp , Line ) ;
+        *pdwDisplacement = dwLineDisp ;
+        return ( bLineRet ) ;
+    }
 #endif
 }
 

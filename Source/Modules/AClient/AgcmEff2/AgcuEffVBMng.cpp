@@ -112,8 +112,10 @@ VOID AgcuEffVBMng::Clear()
 	}
 }
 
+#ifndef _M_X64
 #include <dxerr9.h>
 #pragma comment (lib, "dxerr9.lib" )
+#endif
 HRESULT AgcuEffVBMng::InitVB(DWORD dwMaxParticle, DWORD dwMaxTail)
 {
 	Clear();

@@ -839,8 +839,14 @@ int	Eff2Ut_TimeStampToFile(const char* fname)
 		return -1;
 }
 
+#ifdef _M_X64
+#include <DxErr.h>
+#pragma comment(lib, "DxErr.lib")
+#define DXGetErrorString9 DXGetErrorStringA
+#else
 #include <dxerr9.h>
 #pragma comment(lib, "Dxerr9.lib")
+#endif
 void Eff2Ut_DbgToFile( const char* outputfile, const char* srcfile, int srcline, const char* msg, const char* func )
 {
 	AuAutoFile fp( outputfile, "a" );

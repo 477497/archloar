@@ -178,7 +178,7 @@ DWORD  __stdcall
                                           hFile                  ,
                                           szModName              ,
                                           NULL                   ,
-                                         (DWORD)paMods[ uiCurr ] ,
+                                         (DWORD_PTR)paMods[ uiCurr ] ,
                                           0                       ) )
             {
                 // Check the last error value.  If it is zero, then all

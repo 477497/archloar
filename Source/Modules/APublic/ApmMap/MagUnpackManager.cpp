@@ -375,7 +375,7 @@ BOOL CMagUnpackManager::GetFile(UINT num, char *pdirdest)
 		return FALSE;
 	}
 
-#ifndef WIN64
+#if 1 // x64: aP_* provided by AuAplibCompat.c
 	// Depack
 	int depacked_length = aP_depack_asm_fast( pPackedBuffer , pOutputBuffer );
 	if( depacked_length != ( int ) uPackedSize )
@@ -515,7 +515,7 @@ UINT CMagUnpackManager::GetFileBinary(UINT num, BYTE *&ptr)
 		return FALSE;
 	}
 
-#ifndef WIN64
+#if 1 // x64: aP_* provided by AuAplibCompat.c
 	// Depack
 	int depacked_length = aP_depack_asm_fast( pPackedBuffer , pOutputBuffer );
 	if( depacked_length != ( int ) uPackedSize )

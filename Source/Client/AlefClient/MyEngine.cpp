@@ -627,7 +627,9 @@ BOOL		MyEngine::OnCreateLight		()	// 创建光源，并设置到两个变量中。m_pLightAmbie
 
 BOOL MyEngine::OnRegisterModule()
 {
+	#ifndef _M_X64
 	_set_SSE2_enable(1);
+#endif
 
 	g_AuCircularBuffer.Init(2048 * 1024);
 	g_AuCircularOutBuffer.Init(100 * 1024);

@@ -2072,6 +2072,7 @@ attrib +r ..\..\include\*.h
     <ClCompile Include="..\..\Modules\AUtility\AuConsole\AuConsole.cpp" />
     <ClInclude Include="..\..\Modules\AUtility\AuConsole\AuConsole.h" />
     <ClCompile Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelBinaryLib.cpp" />
+    <ClCompile Include="..\..\Modules\AUtility\AuExcelTxtLib\AuAplibCompat.c" />
     <ClCompile Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelTxtLib.cpp" />
     <ClInclude Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelBinaryLib.h" />
     <ClInclude Include="..\..\Modules\AUtility\AuExcelTxtLib\AuExcelTxtLib.h" />

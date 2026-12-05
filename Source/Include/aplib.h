@@ -10,7 +10,9 @@
 #ifndef __APLIB_H_INCLUDED
 #define __APLIB_H_INCLUDED
 
+#ifndef _M_X64
 #pragma comment ( lib , "aplib.lib" )
+#endif
 
 #ifdef __cplusplus
 extern "C" {

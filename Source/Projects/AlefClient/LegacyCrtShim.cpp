@@ -17,6 +17,20 @@ static FILE* __cdecl LegacyIobFunc(void)
     return s_legacyIob;
 }
 
+#ifdef _M_X64
+// lua5.1.2.Win64.static.MT.lib was built against the old CRT (48-byte FILE) and calls __iob_func() directly.
+static unsigned char s_legacyIob64[3][48];
+
+FILE* __cdecl __iob_func(void)
+{
+    memset(s_legacyIob64, 0, sizeof(s_legacyIob64));
+    memcpy(s_legacyIob64[0], stdin, sizeof(FILE));
+    memcpy(s_legacyIob64[1], stdout, sizeof(FILE));
+    memcpy(s_legacyIob64[2], stderr, sizeof(FILE));
+    return (FILE*)s_legacyIob64;
+}
+#endif
+
 // x86 C decoration adds a leading underscore: _imp____iob_func -> __imp____iob_func
 FILE* (__cdecl* _imp____iob_func)(void) = LegacyIobFunc;
 

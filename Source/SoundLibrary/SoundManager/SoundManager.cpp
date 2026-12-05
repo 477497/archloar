@@ -81,7 +81,11 @@ bool SoundManager::Initialize( void )
 	unsigned int version;
 	_check_error_( m_pSystem->getVersion( &version ), "fail to check version" );
 
-	if( version < FMOD_VERSION )
+	#ifdef _M_X64
+if( version < 0x00042636 )
+#else
+if( version < FMOD_VERSION )
+#endif
 	{
 		char str[1024];
 		sprintf_s( str, sizeof(str),  "Error!  You are using an old version of FMOD %08x.  This program requires %08x\n", version, FMOD_VERSION );

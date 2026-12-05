@@ -269,7 +269,7 @@ public      :
                                       ModuleInfo     ) ) ;
     }
 
-    DWORD SymGetModuleBase ( IN DWORD dwAddr )
+    DWORD_PTR SymGetModuleBase ( IN DWORD_PTR dwAddr )
     {
         return ( ::SymGetModuleBase ( m_hProcess , dwAddr ) ) ;
     }
@@ -290,8 +290,8 @@ public      :
                                          UserContext          ) ) ;
     }
 
-    BOOL SymGetSymFromAddr ( IN  DWORD               dwAddr          ,
-                             OUT PDWORD              pdwDisplacement ,
+    BOOL SymGetSymFromAddr ( IN  DWORD_PTR               dwAddr          ,
+                             OUT PDWORD_PTR              pdwDisplacement ,
                              OUT PIMAGEHLP_SYMBOL    Symbol           )
     {
         return ( ::SymGetSymFromAddr ( m_hProcess       ,
@@ -323,7 +323,7 @@ public      :
 ----------------------------------------------------------------------*/
 public      :
 
-    BOOL SymGetLineFromAddr ( IN  DWORD          dwAddr          ,
+    BOOL SymGetLineFromAddr ( IN  DWORD_PTR          dwAddr          ,
                               OUT PDWORD         pdwDisplacement ,
                               OUT PIMAGEHLP_LINE Line             )
     {
@@ -403,7 +403,7 @@ public      :
 ----------------------------------------------------------------------*/
 public      :
 
-    LPVOID SymFunctionTableAccess ( DWORD AddrBase )
+    LPVOID SymFunctionTableAccess ( DWORD_PTR AddrBase )
     {
         return ( ::SymFunctionTableAccess ( m_hProcess , AddrBase ) ) ;
     }
@@ -421,13 +421,18 @@ public      :
         return ( ::SymSetSearchPath ( m_hProcess , SearchPath ) ) ;
     }
 
+#ifdef _WIN64
+#define BS_SYMCTX ULONG_PTR
+#else
+#define BS_SYMCTX PVOID
+#endif
     BOOL SymRegisterCallback ( IN PSYMBOL_REGISTERED_CALLBACK
                                                        CallbackFunction,
                                IN PVOID                UserContext    )
     {
         return ( ::SymRegisterCallback ( m_hProcess         ,
                                          CallbackFunction   ,
-                                         UserContext         ) ) ;
+                                         (BS_SYMCTX)UserContext         ) ) ;
     }
 
 
