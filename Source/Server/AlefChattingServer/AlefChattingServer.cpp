@@ -68,6 +68,10 @@ int	i	= _set_SSE2_enable(1);
 			break;
 	}
 
+	serverEngine.SetServerStatus(GF_SERVER_STOP);
+
+	serverEngine.StopProcess();
+
 	serverEngine.OnTerminate();
 	
     CoUninitialize();
