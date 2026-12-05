@@ -1,5 +1,0 @@
-[12:25:57] SetBattleGroundState : 01
-[12:46:57] SetBattleGroundState : 01
-[12:49:49] SetBattleGroundState : 01
-[13:12:57] SetBattleGroundState : 01
-[13:35:20] SetBattleGroundState : 01
