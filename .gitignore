@@ -41,3 +41,7 @@ Source/Bin/Apm*.dll
 Source/Bin/AuKbHook*.dll
 Source/Bin/HanAuth*.dll
 Source/Bin/*D.dll
+# Server runtime copies of DLLs (tracked copies live in Source/Bin)
+Server/OCI.dll
+Server/DORIAN3_Connector_Base.dll
+Server/SpawnError.txt-*.txt
