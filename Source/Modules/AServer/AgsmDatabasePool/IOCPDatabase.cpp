@@ -216,8 +216,8 @@ BOOL DBWorker::Execute(AgsdQuery* pQuery)
 	{
 		pQuery->Dump();
 
-		char strCharBuff[256] = { 0, };
-		sprintf_s(strCharBuff, sizeof(strCharBuff), "DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:%d\n", pQuery->m_nIndex);
+		char strCharBuff[1024] = { 0, };
+		sprintf_s(strCharBuff, sizeof(strCharBuff), "DBWorker::Execute(), m_pStatement->Execute() returned FALSE. QueryIndex:%d Error:%s\n", pQuery->m_nIndex, m_pStatement->GetError());
 		AuLogFile_s(RELAY_ERROR_LOG, strCharBuff);
 		if(pQuery->m_pfCallbackFail)
 			pQuery->m_pfCallbackFail(NULL, pQuery->m_pClass, pQuery->m_pData);
