@@ -1,7 +1,0 @@
-There is               21 percent of memory in use.
-There are     17178853376 total physical memory.
-There are     13467430912 free physical memory.
-There are     19728990208 total paging file.
-There are     15603798016 free paging file.
-There are 140737488224256 total virtual memory.
-There are 140737025720320 free virtual memory.
