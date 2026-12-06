@@ -748,6 +748,7 @@
     <PostBuildEvent>
       <Command>if exist "$(SolutionDir)..\Client\AlefClient.exe" attrib -r "$(SolutionDir)..\Client\AlefClient.exe"
 copy /Y "$(SolutionDir)Bin\x64\AlefClient.exe" "$(SolutionDir)..\Client\AlefClient.exe"
+copy /Y "$(SolutionDir)Bin\x64\fmodex64.dll" "$(SolutionDir)..\Client\fmodex64.dll"
 </Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
