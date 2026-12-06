@@ -745,6 +745,11 @@
       <Command>rem IncrediBuild_AllowOverlap
 </Command>
     </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>if exist "$(SolutionDir)..\Client\AlefClient.exe" attrib -r "$(SolutionDir)..\Client\AlefClient.exe"
+copy /Y "$(SolutionDir)Bin\x64\AlefClient.exe" "$(SolutionDir)..\Client\AlefClient.exe"
+</Command>
+    </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Taiwan|Win32'">
     <ClCompile>
