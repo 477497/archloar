@@ -1036,9 +1036,18 @@ BOOL AgpmCharacter::StreamReadCharGrowUpTxt(CHAR *szFile, BOOL bDecryption)
 			++nCurRow;
 		}
 
-		++nCurRow;
-
-		szData = csExcelTxtLib.GetData(0, nCurRow++);
+		// Next template: its ID row is right above the next "LV" header row
+		szData = NULL;
+		for (INT16 nScanRow = nCurRow; nScanRow < csExcelTxtLib.GetRow(); ++nScanRow)
+		{
+			CHAR *szHeader = csExcelTxtLib.GetData(0, nScanRow);
+			if (szHeader && !strcmp(szHeader, "LV"))
+			{
+				szData = csExcelTxtLib.GetData(0, nScanRow - 1);
+				nCurRow = nScanRow;
+				break;
+			}
+		}
 	}
 
 	csExcelTxtLib.CloseFile();
