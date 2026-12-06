@@ -480,7 +480,7 @@ LPCTSTR __stdcall GetFaultReason ( EXCEPTION_POINTERS * pExPtrs , int iVersion )
 
         iCurr += wsprintf ( g_szBuff + iCurr , _T ( " caused an " ) ) ;
 
-        dwTemp = (DWORD)
+        dwTemp = (DWORD_PTR)
             ConvertSimpleException(pExPtrs->ExceptionRecord->
                                                          ExceptionCode);
 
