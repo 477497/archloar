@@ -350,6 +350,21 @@ BOOL AgsmAccountManager::AddCharacterToAccount(CHAR *szAccountID, INT32 lCID, CH
 	if (!pcsAccount)
 		return FALSE;
 
+	// drop an older entry of the same character name so a repeated login does not leave a stale CID in front
+	for (int i = 0; i < pcsAccount->m_nNumChar; ++i)
+	{
+		if (strncmp(pcsAccount->m_szCharName[i], szCharName, AGPACHARACTER_MAX_ID_STRING) == 0)
+		{
+			for (int j = i; j < pcsAccount->m_nNumChar - 1; ++j)
+			{
+				pcsAccount->m_lCID[j] = pcsAccount->m_lCID[j + 1];
+				memcpy(pcsAccount->m_szCharName[j], pcsAccount->m_szCharName[j + 1], sizeof(pcsAccount->m_szCharName[j]));
+			}
+			--pcsAccount->m_nNumChar;
+			--i;
+		}
+	}
+
 	if (pcsAccount->m_nNumChar >= AGSMACCOUNT_MAX_ACCOUNT_CHARACTER)
 	{
 		pcsAccount->m_Mutex.Release();
