@@ -3998,7 +3998,7 @@ ApChannelingService AgcmUILogin::ParseChannelingCodeString( char* pString )
 	}
 
 	//이곳에서 인증 스트링을 구분하여 채널링인지 아닌지 확인한다.
-	if(strcmp(pString, CHANNEL_TAHADI_COMMAND_STRING))
+	if( pString && 0 == strcmp( pString, CHANNEL_TAHADI_COMMAND_STRING ) )
 		return AP_SERVICE_CHANNELING_TAHADI_PATH;
 
 	return AP_SERVICE_CHANNELING_ORIGINAL_PATH;

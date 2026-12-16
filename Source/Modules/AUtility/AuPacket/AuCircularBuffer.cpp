@@ -65,6 +65,9 @@ PVOID AuCircularBuffer::Alloc(LONG lAllocSize)
 	AuAutoLock Lock(m_Mutex);
 	if (!Lock.Result()) return NULL;
 
+	if (NULL == m_pBuffer || lAllocSize >= m_lSize - 8)	// not initialized yet, or request larger than the buffer
+		return NULL;
+
 	if (lAllocSize > 1024 * 1024)
 	{
 		char strCharBuff[256] = { 0, };

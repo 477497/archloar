@@ -36,18 +36,34 @@ extern DWORD g_DebugHashTableNext[R_HASH_SIZE];
 LONG __stdcall CMyException::ExceptionHandler( EXCEPTION_POINTERS* pExPtrs )
 {
 	// 先还原模式
-	((MyEngine*)m_pEngine)->m_pMainWindow->ReturnScreenMode();
-
-	// some network-related clean-ups
-	INT16	nSize;
-	PVOID	pvPacket = m_pEngine->MakeSPClientExit(&nSize);
-	if ( pvPacket )
+	__try
 	{
-		m_pEngine->SendPacket(pvPacket, nSize);
-		m_pEngine->FreeSystemPacket(pvPacket);
+		if( m_pEngine && m_pEngine->m_pMainWindow )
+			m_pEngine->m_pMainWindow->ReturnScreenMode();
+	}
+	__except( EXCEPTION_EXECUTE_HANDLER )
+	{
 	}
 
-	m_pEngine->m_SocketManager.DisconnectAll();
+	// some network-related clean-ups (guarded: must not raise a nested exception)
+	__try
+	{
+		if( m_pEngine )
+		{
+			INT16	nSize		= 0;
+			PVOID	pvPacket	= m_pEngine->MakeSPClientExit(&nSize);
+			if ( pvPacket )
+			{
+				m_pEngine->SendPacket(pvPacket, nSize);
+				m_pEngine->FreeSystemPacket(pvPacket);
+			}
+
+			m_pEngine->m_SocketManager.DisconnectAll();
+		}
+	}
+	__except( EXCEPTION_EXECUTE_HANDLER )
+	{
+	}
 
 	// additional log for graphics card
 	char buf[65536];
